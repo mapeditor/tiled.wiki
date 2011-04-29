@@ -2,9 +2,8 @@ This page lists games that are known for using Tiled to edit their maps. If you 
 
 ## Bounce On
 
-[[Bounceon.jpg|right|width=100px]]
-
 A side scrolling roll & jump game with 5 worlds. Levels made with Tiled.
+[[images/Bounceon.jpg|frame|width=200px]]
 
 * **Website:** http://itunes.apple.com/us/app/bounce-on/id300438180?mt=8
 * **Video:** http://www.youtube.com/watch?v=6Y5B2iF9tXU
@@ -12,9 +11,8 @@ A side scrolling roll & jump game with 5 worlds. Levels made with Tiled.
 
 ## Bounce On 2: Drallo's Demise
 
-[[Bounceon2.jpg|right|width=100px]]
-
 The sequel to the Bounce On with many new features such as 2D/3D graphics and levels with branching paths.
+[[images/Bounceon2.jpg|frame|width=200px]]
 
 * **Website:** http://itunes.apple.com/us/app/bounce-on-2-drallos-demise/id363718040?mt=8
 * **Video:** http://www.youtube.com/watch?v=0a7bzutnxFU
@@ -22,9 +20,8 @@ The sequel to the Bounce On with many new features such as 2D/3D graphics and le
 
 ## Freeeq
 
-[[screen020.png|right|width=100px]]
-
 A remake of the Amiga game "Skweek" in C++. Support the Tiled map format natively with a small library based on tinyxml.
+[[images/screen020.png|frame|width=200px]]
 
 * **Website:** http://home.gna.org/freeeq/
 * **Video:** http://www.youtube.com/watch?v=7213iF7m0k0
@@ -32,9 +29,8 @@ A remake of the Amiga game "Skweek" in C++. Support the Tiled map format nativel
 
 ## GravBot
 
-[[Gravbot.png|right|width=100px]]
-
 A game where players navigate a robot around a map and rotate gravity to solve puzzles and find all the batteries.
+[[images/Gravbot.png|frame|width=200px]]
 
 * **Website:** http://itunes.apple.com/us/app/gravbot/id383450069?mt=8
 * **Video:** http://www.youtube.com/watch?v=tI9iZ9OPakg
@@ -42,9 +38,8 @@ A game where players navigate a robot around a map and rotate gravity to solve p
 
 ## FLARE
 
-[[Osare.jpg|right|width=100px]]
-
 A free software action roleplaying engine. Uses maps in isometric projection.
+[[images/Osare.jpg|frame|width=200px]]
 
 * **Website:** http://clintbellanger.net/rpg/
 * **Video:** http://www.youtube.com/watch?v=qAJ7ogpcsj4
@@ -52,9 +47,8 @@ A free software action roleplaying engine. Uses maps in isometric projection.
 
 ## Stendhal
 
-[[Stendhal.png|right|width=100px]]
-
 Stendhal is a free 2D MMORPG in Java. Supports the Tiled map format natively.
+[[images/Stendhal.png|frame|width=200px]]
 
 * **Website:** http://arianne.sourceforge.net/?arianne_url=games/game_stendhal
 * **Video:** http://www.youtube.com/watch?v=EKjxwcvH42g
@@ -62,9 +56,8 @@ Stendhal is a free 2D MMORPG in Java. Supports the Tiled map format natively.
 
 ## The Mana World
 
-[[The Mana World Screenshot.png|right|width=100px]]
-
 The Mana World is a free 2D MMORPG implemented using C++ and SDL. It supports the Tiled map format natively, and loads them using libxml2.
+[[images/The_Mana_World_Screenshot.png|frame|width=200px]]
 
 * **Website:** http://themanaworld.org/
 * **Video:** http://www.youtube.com/watch?v=StbqxmSJekY
@@ -72,9 +65,8 @@ The Mana World is a free 2D MMORPG implemented using C++ and SDL. It supports th
 
 ## Tunnel Shoot
 
-[[Tunnelshoot.jpg|right|width=100px]]
-
 Tunnel Shoot is a game where you avoid and shoot enemies at increasing speeds. The enemies come in a random order of predefined waves made with Tiled object layers, which are wrapped around the Tube.
+[[images/Tunnelshoot.jpg|frame|width=200px]]
 
 * **Website:** http://itunes.apple.com/us/app/tunnel-shoot/id376449570?mt=8
 * **Video:** http://www.youtube.com/watch?v=TQp3YEaXYJM
@@ -82,9 +74,8 @@ Tunnel Shoot is a game where you avoid and shoot enemies at increasing speeds. T
 
 ## Undead Island
 
-[[Undeadislandscreen.png|right|width=100px]]
-
 An action adventure game following a ninja that must fight her way through zombies and other undead as she explores a mysterious island.
+[[images/Undeadislandscreen.png|frame|width=200px]]
 
 * **Website:** http://www.teamphobic.com/UndeadIsland
 * **Video:** http://www.youtube.com/watch?v=-mf3cTFogoM
