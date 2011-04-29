@@ -1,0 +1,91 @@
+This page lists games that are known for using Tiled to edit their maps. If you use Tiled to be more productive in producing maps for your game, feel free to add your game! Of course, some mention of the Tiled map editor on your website would be appreciated.
+
+## Bounce On
+
+[[Bounceon.jpg|right|width=100px]]
+
+A side scrolling roll & jump game with 5 worlds. Levels made with Tiled.
+
+* **Website:** http://itunes.apple.com/us/app/bounce-on/id300438180?mt=8
+* **Video:** http://www.youtube.com/watch?v=6Y5B2iF9tXU
+* **License:** Proprietary
+
+## Bounce On 2: Drallo's Demise
+
+[[Bounceon2.jpg|right|width=100px]]
+
+The sequel to the Bounce On with many new features such as 2D/3D graphics and levels with branching paths.
+
+* **Website:** http://itunes.apple.com/us/app/bounce-on-2-drallos-demise/id363718040?mt=8
+* **Video:** http://www.youtube.com/watch?v=0a7bzutnxFU
+* **License:** Proprietary
+
+## Freeeq
+
+[[screen020.png|right|width=100px]]
+
+A remake of the Amiga game "Skweek" in C++. Support the Tiled map format natively with a small library based on tinyxml.
+
+* **Website:** http://home.gna.org/freeeq/
+* **Video:** http://www.youtube.com/watch?v=7213iF7m0k0
+* **License:** GPL
+
+## GravBot
+
+[[Gravbot.png|right|width=100px]]
+
+A game where players navigate a robot around a map and rotate gravity to solve puzzles and find all the batteries.
+
+* **Website:** http://itunes.apple.com/us/app/gravbot/id383450069?mt=8
+* **Video:** http://www.youtube.com/watch?v=tI9iZ9OPakg
+* **License:** Proprietary
+
+## FLARE
+
+[[Osare.jpg|right|width=100px]]
+
+A free software action roleplaying engine. Uses maps in isometric projection.
+
+* **Website:** http://clintbellanger.net/rpg/
+* **Video:** http://www.youtube.com/watch?v=qAJ7ogpcsj4
+* **License:** GPL
+
+## Stendhal
+
+[[Stendhal.png|right|width=100px]]
+
+Stendhal is a free 2D MMORPG in Java. Supports the Tiled map format natively.
+
+* **Website:** http://arianne.sourceforge.net/?arianne_url=games/game_stendhal
+* **Video:** http://www.youtube.com/watch?v=EKjxwcvH42g
+* **License:** GPL
+
+## The Mana World
+
+[[The Mana World Screenshot.png|right|width=100px]]
+
+The Mana World is a free 2D MMORPG implemented using C++ and SDL. It supports the Tiled map format natively, and loads them using libxml2.
+
+* **Website:** http://themanaworld.org/
+* **Video:** http://www.youtube.com/watch?v=StbqxmSJekY
+* **License:** GPL
+
+## Tunnel Shoot
+
+[[Tunnelshoot.jpg|right|width=100px]]
+
+Tunnel Shoot is a game where you avoid and shoot enemies at increasing speeds. The enemies come in a random order of predefined waves made with Tiled object layers, which are wrapped around the Tube.
+
+* **Website:** http://itunes.apple.com/us/app/tunnel-shoot/id376449570?mt=8
+* **Video:** http://www.youtube.com/watch?v=TQp3YEaXYJM
+* **License:** Proprietary
+
+## Undead Island
+
+[[Undeadislandscreen.png|right|width=100px]]
+
+An action adventure game following a ninja that must fight her way through zombies and other undead as she explores a mysterious island.
+
+* **Website:** http://www.teamphobic.com/UndeadIsland
+* **Video:** http://www.youtube.com/watch?v=-mf3cTFogoM
+* **License:** Proprietary
