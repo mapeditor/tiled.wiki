@@ -1,0 +1,122 @@
+The TMX (Tile Map XML) map format used by Tiled is a flexible way to describe a tile based map. It can describe maps with any tile size, any amount of layers, any number of tile sets and it allows custom properties to be set on most elements. Beside tile layers, it can also contain groups of objects that can be placed freely.
+
+In this document we'll go through each element found in this map format. The elements are mentioned in the headers and the list of attributes of the elements are listed right below, followed by a short explanation. Attributes that are deprecated or unsupported by the current version of Tiled are formatted in italics.
+
+# \<map> #
+
+* <b>version:</b> The TMX format version, generally 1.0.
+* <b>orientation:</b> Map orientation. Tiled supports "orthogonal" and "isometric" at the moment.
+* <b>width:</b> The map width in tiles.
+* <b>height:</b> The map height in tiles.
+* <b>tilewidth:</b> The width of a tile.
+* <b>tileheight:</b> The height of a tile.
+
+The <code>tilewidth</code> and <code>tileheight</code> properties determine the general grid size of the map. The individual tiles may have different sizes. Larger tiles will extend at the top and right (anchored to the bottom left).
+
+Can contain: properties, tileset, layer, objectgroup
+
+## \<tileset> ##
+
+* <b>firstgid:</b> The first global tile ID of this tileset (this global ID maps to the first tile in this tileset).
+* <b>source:</b> If this tileset is stored in an external TSX (Tile Set XML) file, this attribute refers to that file.
+* <b>name:</b> The name of this tileset.
+* <b>tilewidth:</b> The (maximum) width of the tiles in this tileset.
+* <b>tileheight:</b> The (maximum) height of the tiles in this tileset.
+* <b>spacing:</b> The spacing in pixels between the tiles in this tileset (applies to the tileset image).
+* <b>margin:</b> The margin around the tiles in this tileset (applies to the tileset image).
+
+Can contain: image, tile
+
+### \<image> ####
+
+* <i>format:</i> To be used when embedding images. Deprecated and unsupported in Tiled Qt.
+* <i>id:</i> Used by some versions of Tiled Java. Deprecated and unsupported by Tiled Qt.
+* <b>source:</b> The reference to the tileset image file (Tiled supports most common image formats).
+* <b>trans:</b> Defines a specific color that is treated as transparent (example value: "FF00FF" for magenta).
+
+As of the current version of Tiled Qt, each tileset has a single image associated with it, which is cut into smaller tiles based on the attributes defined on the tileset element. Later versions may add support for adding multiple images to a single tileset, as is possible in Tiled Java.
+
+### \<tile> ###
+
+* <b>id:</b> The local tile ID within its tileset.
+
+Can contain: properties, <i>image</i>
+
+## \<layer> ##
+
+* <b>name:</b> The name of the layer.
+* <i>x:</i> The x coordinate of the layer in tiles. Defaults to 0 and can no longer be changed in Tiled Qt.
+* <i>y:</i> The y coordinate of the layer in tiles. Defaults to 0 and can no longer be changed in Tiled Qt.
+* <i>width:</i> The width of the layer in tiles. Traditionally required, but as of Tiled Qt always the same as the map width.
+* <i>height:</i> The height of the layer in tiles. Traditionally required, but as of Tiled Qt always the same as the map height.
+* <b>opacity:</b> The opacity of the layer as a value from 0 to 1. Defaults to 1.
+* <b>visible:</b> Whether the layer is shown (1) or hidden (0). Defaults to 1.
+
+Can contain: properties, data
+
+### \<data> ###
+
+* <b>encoding:</b> The encoding used to encode the tile layer data. When used, it can be "base64" and "csv" at the moment.
+* <b>compression:</b> The compression used to compress the tile layer data. Tiled Qt supports "gzip" and "zlib".
+
+When no encoding or compression is given, the tiles are stored as individual XML <code>tile</code> elements. Next to that, the easiest format to parse is the "csv" (comma separated values) format. The base64-encoded compressed layer data is somewhat explained in [[Examining the map format]].
+
+Can contain: tile
+
+### \<tile\> ###
+
+* <b>gid:</b> The global tile ID.
+
+Not to be confused with the <tile> element inside a <tileset>, this element defines the value of a single tile on a tile layer. This is however the most inefficient way of storing the tile layer data, and should generally be avoided.
+
+Can contain: properties, <i>image</i>
+
+## \<objectgroup> ##
+
+* <b>name:</b> The name of the object group.
+* <i>x:</i> The x coordinate of the object group in tiles. Defaults to 0 and can no longer be changed in Tiled Qt.
+* <i>y:</i> The y coordinate of the object group in tiles. Defaults to 0 and can no longer be changed in Tiled Qt.
+* <i>width:</i> The width of the object group in tiles. Meaningless.
+* <i>height:</i> The height of the object group in tiles. Meaningless.
+
+The object group is in fact a map layer, and is hence called "object layer" in Tiled Qt.
+
+Can contain: object
+
+### \<object> ###
+
+* <b>name:</b> The name of the object. An arbitrary string.
+* <b>type:</b> The type of the object. An arbitrary string.
+* <b>x:</b> The x coordinate of the object in pixels.
+* <b>y:</b> The y coordinate of the object in pixels.
+* <b>width:</b> The width of the object in pixels.
+* <b>height:</b> The height of the object in pixels.
+* <b>gid:</b> An reference to a tile (optional).
+
+While tile layers are very suitable for anything repetitive aligned to the tile grid, sometimes you want to annotate your map with other information, not necessarily aligned to the grid. Hence the objects have their coordinates and size in pixels, but you can still easily align that to the grid when you want to.
+
+You generally use objects to add custom information to your tile map, such as spawn points, warps, exits, etc. In the future, it is also planned that the objects allow placing tile images in arbitrary places.
+
+When the object has a <code>gid</code> set, then it is represented by the image of the tile with that global ID. Currently that means <code>width</code> and <code>height</code> are ignored for such objects. The image alignment currently depends on the map orientation. In orthogonal orientation it's aligned to the bottom-left while in isometric it's aligned to the bottom-center.
+
+Can contain: properties, <i>image</i>
+
+## \<properties> ##
+
+Can contain: property
+
+Wraps any number of custom properties. Can be used as a child of the <code>map</code>, <code>tile</code> (when part of a <code>tileset</code>), <code>layer</code>, <code>objectgroup</code> and <code>object</code> elements.
+
+### \<property> ###
+
+* <b>name:</b> The name of the property.
+* <b>value:</b> The value of the property.
+
+When the property spans contains newlines, the current versions of Tiled Java and Tiled Qt will write out the value as characters contained inside the <code>property</code> element rather than as the <code>value</code> attribute. However, it is at the moment not really possible to edit properties consisting of multiple lines with Tiled.
+
+It is possible that a future version of the TMX format will switch to always saving property values inside the element rather than as an attribute.
+
+---
+[[CC-BY-SA.png|alt=Creative Commons License]]
+
+TMX Map Format by http://mapeditor.org/ is licensed under a [Creative Commons Attribution-ShareAlike 3.0 Unported License](http://creativecommons.org/licenses/by-sa/3.0/).
