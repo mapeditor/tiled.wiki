@@ -1,4 +1,4 @@
-If you already know a bit of C++, contributing to the Qt version of Tiled is not hard! All you need to do is learn how to use the [ [[icons/git.png]] Git version control system](http://git-scm.com/) and the [ [[icons/qt.png]] Qt application framework](http://qt.nokia.com/). But you can do either as you go along.
+If you already know a bit of C++, contributing to the Qt version of Tiled is not hard! All you need to do is learn how to use the [Git version control system](http://git-scm.com/) and the [Qt application framework](http://qt.nokia.com/). But you can do either as you go along.
 
 ## Checking Out the Source Using Git
 
