@@ -67,7 +67,7 @@ Can contain: tile
 
 * <b>gid:</b> The global tile ID.
 
-Not to be confused with the <tile> element inside a <tileset>, this element defines the value of a single tile on a tile layer. This is however the most inefficient way of storing the tile layer data, and should generally be avoided.
+Not to be confused with the <code>tile</code> element inside a <code>tileset</code>, this element defines the value of a single tile on a tile layer. This is however the most inefficient way of storing the tile layer data, and should generally be avoided.
 
 Can contain: properties, <i>image</i>
 
