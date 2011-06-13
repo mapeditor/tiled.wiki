@@ -1,0 +1,39 @@
+## Support for TMX map files
+
+### cocos2d-iphone
+
+* [cocos2d-iphone](http://www.cocos2d-iphone.org/) supports loading TMX maps through [CCTMXTiledMap](http://www.cocos2d-iphone.org/api-ref/1.0.0/interface_c_c_t_m_x_tiled_map.html)
+
+### Corona SDK
+
+* The [Lime extension](http://justaddli.me/) by Graham Ranson adds support for TMX maps and physics to Corona
+
+### Microsoft XNA/.NET
+
+* [XNA TiledLib](http://tiledlib.codeplex.com/) by Nick Gravelyn and Jesse Chounard loads TMX maps
+* [XNA map loader](http://www.nerdculture.org/2009/07/14/tiled-maps-for-xna-full-support-for-the-tiled-map-xml-specification/) by Kevin Gadd, extended by Stephen Belanger
+* [TiledMax](http://tiledmax.xpod.be/) by Aimee Bailey, a .NET library for parsing TMX maps without dependencies on Windows or XNA 
+
+### Pygame
+
+* [Pygame map loader](http://www.pygame.org/project/1158/) by dr0id
+
+### AndEngine
+
+* [AndEngine](http://www.andengine.org/) by Nicolas Gramlich supports [rendering TMX maps](http://www.andengine.org/blog/2010/07/andengine-tiledmaps-in-the-tmx-format/)
+
+### Slick2D
+
+* [Slick2D](http://slick.cokeandcode.com/) supports loading TMX maps with the [org.newdawn.slick.tiled](http://slick.cokeandcode.com/javadoc/org/newdawn/slick/tiled/package-summary.html) package.
+
+### cocos2d
+
+* [tiled2cocos](http://bitbucket.org/maikg/tiled2cocos/src/) converts TMX files to a cocos2d MapLayer
+
+### Flash/Flixel
+
+* Lithander demonstrated his [Flash TMX parser combined with Flixel rendering](http://pixelpracht.wordpress.com/2010/03/31/flash-tmx-parser/)
+
+### C++
+
+* [C++/TinyXML based loader](http://usefulgamedev.weebly.com/c-tiled-map-loader.html) example by Rohin Knight (limited functionality)
