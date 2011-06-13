@@ -1,5 +1,3 @@
-## Support for TMX map files
-
 ### cocos2d-iphone
 
 * [cocos2d-iphone](http://www.cocos2d-iphone.org/) supports loading TMX maps through [CCTMXTiledMap](http://www.cocos2d-iphone.org/api-ref/1.0.0/interface_c_c_t_m_x_tiled_map.html)
