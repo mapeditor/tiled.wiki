@@ -26,7 +26,7 @@
 
 ### cocos2d
 
-* [tiled2cocos](http://bitbucket.org/maikg/tiled2cocos/src/) converts TMX files to a cocos2d MapLayer
+* [tiled2cocos](http://bitbucket.org/maikg/tiled2cocos/src/) converts TMX files to a [cocos2d](http://cocos2d.org/) MapLayer
 
 ### Flash/Flixel
 
