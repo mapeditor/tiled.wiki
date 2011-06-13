@@ -2,6 +2,14 @@ Welcome to the Tiled wiki! Here you'll find tutorials, documentation of the [[TM
 
 * [[Contributing to Tiled]] - How to check out Tiled from git, compile it, and send changes back.
 * [[Best Practices]] - How you can work with Tiled.
-* [[Keyboard Shortcuts]] - Get to know your way around Tiled. 
+* [[Keyboard Shortcuts]] - Get to know your way around Tiled.
+
+## External articles
+
+* [Tiled starters tutorial by Pokefans.net](http://fanart.pokefans.net/tutorials/mapping/tiled) (German)
+
+## Related tools
+
+* [tileset_baker](https://github.com/falanxia/tileset_baker/wiki) physically merges overlapping tiles, creating a new tileset with the unique combinations for any number of maps. This can make rendering the map a lot faster.
 
 Currently the wiki content is in process of being ported over from the [MediaWiki hosted at SourceForge](http://sourceforge.net/apps/mediawiki/tiled/index.php?title=Main_Page).
