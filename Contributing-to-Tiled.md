@@ -44,7 +44,7 @@ Note that Tiled Qt uses Qt 4. If you have both Qt 3 and Qt 4 installed, the qmak
 
 ### Edit Code and Commit
 
-Edit the code using your favourite editor (I really recommend using Qt Creator, though as one of its developers, I'm biased). While you're at it, always feel free to ask questions on the mailing list or on the IRC channel, see the relevant links on [the website](http://mapeditor.org/).
+Edit the code using your favourite editor. While you're at it, always feel free to ask questions on the mailing list or on the IRC channel, see the relevant links on [the website](http://mapeditor.org/).
 
 Once you think your change is ready, you need to create a commit. Before you create your first commit, you should tell Git who you are. You can do so as follows:
 
