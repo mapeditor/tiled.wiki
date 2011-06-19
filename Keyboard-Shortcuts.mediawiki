@@ -16,7 +16,7 @@ On Mac, replace Ctrl with the Command key.
 
 === When a tile layer is selected ===
 
-* '''B''' - Activate Stamp Brush tool 
+* '''B''' - Activate Stamp Brush tool
 * '''F''' - Activate Bucket Fill tool
 * '''E''' - Activate Eraser tool
 * '''R''' - Activate Rectangular Select tool
@@ -33,3 +33,5 @@ On Mac, replace Ctrl with the Command key.
 
 * '''Shift + Click''' - Line Tool, auto place tiles between two cells.
 * '''Ctrl + Shift + Click''' - Circle Tool, auto place tiles around a radius.
+* '''x''' - Flip Selection horizontally (since 0.7.0)
+* '''y''' - Flip Selection vertically (since 0.7.0)
