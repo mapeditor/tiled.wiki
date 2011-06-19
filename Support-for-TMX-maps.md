@@ -36,4 +36,4 @@
 
 * [C++/TinyXML based loader](http://usefulgamedev.weebly.com/c-tiled-map-loader.html) example by Rohin Knight (limited functionality)
 
-* [C++/TinyXML] http://code.google.com/p/tmx-parser/ by 
+* [C++/TinyXML](http://code.google.com/p/tmx-parser/) by KonoM
