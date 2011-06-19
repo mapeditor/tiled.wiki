@@ -4,6 +4,7 @@ Welcome to the Tiled wiki! Here you'll find tutorials, documentation of the [[TM
 * [[Best Practices]] - How you can work with Tiled.
 * [[Keyboard Shortcuts]] - Get to know your way around Tiled.
 * [[Support for TMX maps]] - A lot of frameworks can already load your tile maps!
+* [[Import from Image]] - Generating Tiled maps from bitmaps
 
 ## External articles
 
