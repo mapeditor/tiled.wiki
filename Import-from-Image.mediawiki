@@ -7,14 +7,14 @@ followed by your root password. Additionally, you should download the scripts [h
 <div style="margin: 10px; padding: 5px; background-color: rgb(245, 245, 170); border: 1px solid rgb(170, 170, 0);"><b>Note:</b> The script was tested with NetworkX version 0.36! It currently does not work with the latest version (0.99).</div>
 
 == An quick example ==
-[[Image:JansHouse.png|Screenshots stitched together to create a bitmap|right]]
+[[images/JansHouse.png|thumb|Screenshots stitched together to create a bitmap|float|frame|align=right]]
 Without further ado, let's try to apply the scripts to obtain a tile map from the picture shown on the right, which has the file name <tt>JansHouse.png</tt>. Closely examining the picture in an image editor will reveal that the tiles in this map are 8 by 8 pixels.
 
 === Generating a tile set ===
 The first step is to create a tile set from this image, by running the command
  python Image2Map.py 8 8 JansHouse.png
 
-[[Image:JansHouse-Tileset.png|A tile set image generate from a map bitmap|right]]
+[[image/JansHouse-Tileset.png|thumb|A tile set image generate from a map bitmap|float|frame|align=right]]
 from the directory where you have both the map bitmap <tt>JansHouse.png</tt> and the script <tt>Image2Map.py</tt>. The parameters <tt>8 8</tt> correspond to the size of the tiles in the bitmap. Because the original file name was <tt>JansHouse.png</tt>, this script will create a tile set image with the name <tt>JansHouse-Tileset.png</tt>, which is shown here on the right.
 
 === Generating a tile map ===
@@ -26,11 +26,11 @@ again from the directory where you have both scripts and both bitmaps. This comm
 Notice that before one generates the tile map, it is possible to manually adjust the arrangement of the tile set. As a matter of fact, this is the only reason why there are two separate scripts. The algorithm will never give a 100% satisfactory result (and sometimes quite a bad result), but will at least do the bulk of the work. Especially when you want to replace the tiles later with a better graphic, it is very convenient to have an intuitive arrangement of the tiles in the tile set.
 
 == A real life example ==
-[[Image:Knightmare-Stage3.png|Stage 3 from the Knightmare map bitmap on MSX Solutions|right]]
+[[images/Knightmare-Stage3.png|thumb|Stage 3 from the Knightmare map bitmap on MSX Solutions|float|frame|align=right]]
 In this example we will remake the maps from the MSX game "Knightmare". On the way I will point at some of the pitfalls one can encounter, and how to deal with them.
 
 === Finding a map bitmap ===
-[[Image:OriginalMap.png|A miniature of the map bitmap found on MSX Solutions|left|thumb|320px]]
+[[images/OriginalMap.png|thumb|A miniature of the map bitmap found on MSX Solutions|left|thumb|320px]]
 First of all we need to find a bitmap of the world map. Googling around yields several such images, but we need one that has some nice properties:
 
 # The map bitmap should be losslessly compressed. This is an absolute necessity, because the scripts need to identify equal tiles occurring at different places. Lossy compression will generally cause many such tiles to differ slightly, rendering the scripts useless. Note that lossless compression rules out formats like JPEG and JPEG 2000, but Lossless JPEG, PNG, TIFF and BMP are good to use. GIF is good enough if your original maps don't contain more than 256 different colours combined.
@@ -64,10 +64,10 @@ By now we have created a bitmap of the map which is more or less the way we want
  python Image2Map.py 16 16 Stage3.png
 from the directory where we have both the script <tt>Image2Map.py</tt> and the map bitmap <tt>Stage3.png</tt>. The parameter <tt>16 16</tt> corresponds to the tile size. After the script is completed, we find the file <tt>Stage3-Tileset.png</tt> in our directory, which is a bitmap of a tile set corresponding to the map bitmap <tt>Stage3.png</tt>.
 
-[[Image:Stage3-Tileset-Bad.png|A tile set directly generated from the map bitmap of Stage 3|left]]
+[[images/Stage3-Tileset-Bad.png|thumb|A tile set directly generated from the map bitmap of Stage 3|left]]
 But as you can see in the figure on the left, something has gone awry. There are way too many sand tiles, and they all look alike! The explanation for this is that the map was not as flawless as it seemed to be. The person that created this map probably moved sand tiles around to place them on top of objects that were in the screen shots but not part of the map, like monsters for example. While doing this he didn't place the tiles on the grid, causing the script to think that all those wrongly aligned sand tiles are in fact new tiles.
 
-[[Image:Stage3-Tileset-Good.png|A tile set obtained by manually removing bad tiles|right]]
+[[images/Stage3-Tileset-Good.png|thumb|A tile set obtained by manually removing bad tiles|float|frame|align=right]]
 A way to deal with this is to find out which tiles are wrongly aligned copies of other tiles and delete these from the tile set. We can do this by deleting all sand tiles, and copying sand tiles from the map bitmap into the tile set. When we later generate the map it will contain some holes, which we can then easily fill in with the map editor. If we have bad luck, however, we will have copied bad sand tiles into the tile set, and there will almost not be any sand tiles at all in the map. In this case we just need to copy different sand tiles into the tile set and try again. If everything goes well, you will end up with a tile set like the one shown to the right (after rearranging the tiles, of course).
 
 === Generating the tile maps ===
