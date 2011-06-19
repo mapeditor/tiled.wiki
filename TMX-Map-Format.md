@@ -95,7 +95,7 @@ Can contain: object
 
 While tile layers are very suitable for anything repetitive aligned to the tile grid, sometimes you want to annotate your map with other information, not necessarily aligned to the grid. Hence the objects have their coordinates and size in pixels, but you can still easily align that to the grid when you want to.
 
-You generally use objects to add custom information to your tile map, such as spawn points, warps, exits, etc. In the future, it is also planned that the objects allow placing tile images in arbitrary places.
+You generally use objects to add custom information to your tile map, such as spawn points, warps, exits, etc.
 
 When the object has a <code>gid</code> set, then it is represented by the image of the tile with that global ID. Currently that means <code>width</code> and <code>height</code> are ignored for such objects. The image alignment currently depends on the map orientation. In orthogonal orientation it's aligned to the bottom-left while in isometric it's aligned to the bottom-center.
 
