@@ -7,7 +7,7 @@ Note that this plan doesn't talk about the things already done for this realease
 * JSON plugin ([issue #17](https://github.com/bjorn/tiled/pull/17))
 * Special handling of plugins that implement both a reader and a writer ([issue #18](https://github.com/bjorn/tiled/issues/18))
 * Add "All Files" filter when choosing an image file
-* Run in Terminal
+* <del>Run in Terminal</del>
 * Additional actions in tile context menu ([issue #7](https://github.com/bjorn/tiled/issues/7))
 * Change tool to the Stamp Brush when a tile is selected ([issue #26](https://github.com/bjorn/tiled/issues/26))
 * Random brush tool
