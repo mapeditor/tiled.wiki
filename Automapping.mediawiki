@@ -28,7 +28,7 @@ Why do we need that?
 
 Consider a map where you have multiple layers. Not all layers are filled at all places. In that case all tiles of all layers should be cleared, so afterwards there are only the tiles which are defined by the rules.
 
-* '''AutoMappingRadius''' - This map property is a number: 1, 2, 3 ... It determines how many tiles around your changes will be checked as well for redoing the AutoMapping.
+* '''AutomappingRadius''' - This map property is a number: 1, 2, 3 ... It determines how many tiles around your changes will be checked as well for redoing the AutoMapping.
 
 
 ==Parts of a rule==
