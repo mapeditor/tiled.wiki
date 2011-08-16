@@ -59,7 +59,59 @@ Can contain: properties, data
 * <b>encoding:</b> The encoding used to encode the tile layer data. When used, it can be "base64" and "csv" at the moment.
 * <b>compression:</b> The compression used to compress the tile layer data. Tiled Qt supports "gzip" and "zlib".
 
-When no encoding or compression is given, the tiles are stored as individual XML <code>tile</code> elements. Next to that, the easiest format to parse is the "csv" (comma separated values) format. The base64-encoded compressed layer data is somewhat explained in [[Examining the map format]].
+When no encoding or compression is given, the tiles are stored as individual XML <code>tile</code> elements. Next to that, the easiest format to parse is the "csv" (comma separated values) format.
+
+The base64-encoded and optionally compressed layer data is somewhat more complicated to parse. First you need to base64-decode it, then you may need to decompress it. Now you have an array of bytes, which should be interpreted as an array of unsigned 32-bit integers using little-endian byte ordering.
+
+Whatever format you choose for your layer data, you will always end up with so called "global tile IDs" (gids). They are global, since they may refer to a tile from any of the tilesets used by the map. In order to find out from which tileset the tile is you need to find the tileset with the highest <code>firstgid</code> that is still lower or equal than the gid. The tilesets are always stored with increasing <code>firstgid</code>s.
+
+When you use the tile flipping feature added in Tiled Qt 0.7.0, the highest two bits of the gid store the flipped state. Bit 32 is used for storing whether the tile is horizontally flipped and bit 31 is used for the vertically flipped tiles. These two bits have to be read and cleared <i>before</i> you can find out which tileset a tile belongs to.
+
+The following C++ pseudo-code should make it all clear:
+
+    // Bits on the far end of the 32-bit global tile ID are used for tile flags
+    const unsigned FLIPPED_HORIZONTALLY_FLAG = 0x80000000;
+    const unsigned FLIPPED_VERTICALLY_FLAG   = 0x40000000;
+    
+    ...
+    
+    // Extract the contents of the <data> element
+    string tile_data = ...
+    
+    char *data = decompress(base64_decode(tile_data));
+    unsigned tile_index = 0;
+    
+    // Here you should check that the data has the right size
+    // (map_width * map_height * 4)
+    
+    for (int y = 0; y < map_height; ++y) {
+      for (int x = 0; x < map_width; ++x) {
+        unsigned global_tile_id = data[tile_index] |
+                                  data[tile_index + 1] << 8 |
+                                  data[tile_index + 2] << 16 |
+                                  data[tile_index + 3] << 24;
+        tile_index += 4;
+        
+        // Read out the flags
+        bool flipped_horizontally = (global_tile_id & FLIPPED_HORIZONTALLY_FLAG);
+        bool flipped_vertically = (global_tile_id & FLIPPED_VERTICALLY_FLAG);
+
+        // Clear the flags
+        global_tile_id &= ~(FLIPPED_HORIZONTALLY_FLAG | FLIPPED_VERTICALLY_FLAG);
+        
+        // Resolve the tile
+        for (int i = tileset_count - 1; i >= 0; --i) {
+          Tileset *tileset = tilesets[i];
+          
+          if (tileset->first_gid() <= global_tile_id) {
+            tiles[y][x] = tileset->tileAt(global_tile_id - tileset->first_gid())
+            break;
+          }
+        }
+      }
+    }
+
+(Since the above code was put together on this wiki page and can't be directly tested, please make sure to report any errors you encounter when basing your parsing code on it, thanks.)
 
 Can contain: tile
 
@@ -68,8 +120,6 @@ Can contain: tile
 * <b>gid:</b> The global tile ID.
 
 Not to be confused with the <code>tile</code> element inside a <code>tileset</code>, this element defines the value of a single tile on a tile layer. This is however the most inefficient way of storing the tile layer data, and should generally be avoided.
-
-Can contain: properties, <i>image</i>
 
 ## \<objectgroup> ##
 
