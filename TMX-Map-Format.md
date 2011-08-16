@@ -78,7 +78,7 @@ The following C++ pseudo-code should make it all clear:
     // Extract the contents of the <data> element
     string tile_data = ...
     
-    char *data = decompress(base64_decode(tile_data));
+    unsigned char *data = decompress(base64_decode(tile_data));
     unsigned tile_index = 0;
     
     // Here you should check that the data has the right size
