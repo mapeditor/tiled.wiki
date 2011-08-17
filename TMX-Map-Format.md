@@ -104,7 +104,7 @@ The following C++ pseudo-code should make it all clear:
           Tileset *tileset = tilesets[i];
           
           if (tileset->first_gid() <= global_tile_id) {
-            tiles[y][x] = tileset->tileAt(global_tile_id - tileset->first_gid())
+            tiles[y][x] = tileset->tileAt(global_tile_id - tileset->first_gid());
             break;
           }
         }
