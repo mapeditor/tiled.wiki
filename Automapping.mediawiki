@@ -23,12 +23,12 @@ In one rulefile there can be defined multiple rules.
 Some map properties can be set to make AutoMapping more powerful:
 
 * '''DeleteTiles''' - This map property is a boolean property: it can be true or false. If rules of this rulefile get applied at some location in your map, this map property determines if all other tiles are deleted before applying the rules.
+Consider a map where you have multiple layers. Not all layers are filled at all places. In that case all tiles of all layers should be cleared, so afterwards there are only the tiles which are defined by the rules. Since when not all tiles are cleared before, you will have still tiles from before at these places, which are not covered by any tile.
 
-Why do we need that?
+* '''AutomappingRadius''' - This map property is a number: 1, 2, 3 ... It determines how many tiles around your changes will be checked as well for redoing the AutoMapping at live Automapping.
 
-Consider a map where you have multiple layers. Not all layers are filled at all places. In that case all tiles of all layers should be cleared, so afterwards there are only the tiles which are defined by the rules.
-
-* '''AutomappingRadius''' - This map property is a number: 1, 2, 3 ... It determines how many tiles around your changes will be checked as well for redoing the AutoMapping.
+* '''NoOverlayingRules''' - A rule is not allowed to overlap on itself. 
+  '''''introduced at 0.8.0'''''
 
 
 ==Parts of a rule==
