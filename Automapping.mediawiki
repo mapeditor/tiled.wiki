@@ -27,8 +27,7 @@ Consider a map where you have multiple layers. Not all layers are filled at all 
 
 * '''AutomappingRadius''' - This map property is a number: 1, 2, 3 ... It determines how many tiles around your changes will be checked as well for redoing the AutoMapping at live Automapping.
 
-* '''NoOverlayingRules''' - A rule is not allowed to overlap on itself. 
-  '''''introduced at 0.8.0'''''
+* '''NoOverlayingRules''' - A rule is not allowed to overlap on itself. '''''introduced at version 0.8.0'''''
 
 
 ==Parts of a rule==
