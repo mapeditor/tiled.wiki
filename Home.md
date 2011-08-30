@@ -6,6 +6,7 @@ Welcome to the Tiled wiki! Here you'll find tutorials, documentation of the [[TM
 * [[Support for TMX maps]] - A lot of frameworks can already load your tile maps!
 * [[Import from Image]] - Generating Tiled maps from bitmaps
 * [[Automapping]] - The Automapping feature explained + links to external explanations of automapping 
+* [[Using Commands]] - Running shell commands and other programs from Tiled
 
 ## External articles
 
