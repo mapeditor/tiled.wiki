@@ -13,6 +13,10 @@ On Mac, replace Ctrl with the Command key.
 * '''Ctrl + Object Move''' - Snaps to the Tile Grid.
 * '''Middle Click''' - Hold to reposition the Tile Map.
 * '''F5''' - Run the [[Using Commands|default command]]
+* '''Ctrl + C''' - Copy
+* '''Ctrl + V''' - Paste
+* '''Ctrl + X''' - Cut
+* '''Del''' - Delete
 
 === When a tile layer is selected ===
 
@@ -20,8 +24,8 @@ On Mac, replace Ctrl with the Command key.
 * '''F''' - Activate Bucket Fill tool
 * '''E''' - Activate Eraser tool
 * '''R''' - Activate Rectangular Select tool
-* '''Ctrl + <1..9>''' - Store current tile selection (Similar to '''Ctrl + C''')
-* '''<1..9>''' recall the previous selection (Similar to '''Ctrl + V''')
+* '''Ctrl + 1..9''' - Store current tile selection (Similar to '''Ctrl + C''')
+* '''1..9''' recall the previous selection (Similar to '''Ctrl + V''')
 
 === When an object layer is selected ===
 
