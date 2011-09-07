@@ -30,7 +30,7 @@
 
 ### Flash/Flixel
 
-* Lithander demonstrated his [Flash TMX parser combined with Flixel rendering](http://blog.pixelpracht.net/?p=59)
+* Lithander demonstrated his [Flash TMX parser combined with Flixel rendering](http://blog.pixelpracht.net/?p=59) (a [FlashPunk version](http://flashpunk.net/forums/index.php?topic=2654.0) is also available) 
 
 ### C++
 
