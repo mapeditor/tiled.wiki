@@ -1,6 +1,6 @@
 The idea is to release 0.8.0 somewhere in November 2011, with string freeze as early as possible, probably end of October.
 
-Note that this plan doesn't talk about the things already done for this realease, which is quite a bit. The below list does include all the things from the [[Tiled 0.7.0 Release Plan]] that haven't been done so far.
+Note that this plan doesn't talk about the things already done for this realease, which is quite a bit. The below list does include all the things from the [[Tiled 0.7 Release Plan]] that haven't been done so far.
 
 ### List of things that can and probably should still be done
 
