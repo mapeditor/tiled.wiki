@@ -1,0 +1,28 @@
+The idea is to release 0.8.0 somewhere in November 2011, with string freeze as early as possible, probably end of October.
+
+Note that this plan doesn't talk about the things already done for this realease, which is quite a bit. The below list does include all the things from the [[Tiled 0.7.0 Release Plan]] that haven't been done so far.
+
+### List of things that can and probably should still be done
+
+* Make random brush mode look nice in the UI
+* Correctly update the polygon point selection when removing or joining nodes, or when splitting segments
+* Tile rotation bit ([pull request #73](https://github.com/bjorn/tiled/pull/73))
+* Enable tile object flipping and rotation
+* Fix the location of the tile object for the Insert Tile Object tool ([issue #67](https://github.com/bjorn/tiled/issues/67))
+* JSON plugin ([issue #17](https://github.com/bjorn/tiled/pull/17))
+* Special handling of plugins that implement both a reader and a writer ([issue #18](https://github.com/bjorn/tiled/issues/18))
+* Add "All Files" filter when choosing an image file
+* Additional actions in tile context menu ([issue #7](https://github.com/bjorn/tiled/issues/7))
+
+### Things with somewhat lower priority
+
+* Save maps with any extension
+* Show map border ([issue #10](https://github.com/bjorn/tiled/issues/10))
+* Grid display options
+
+### These most likely won't make it
+
+* Individual images in tilesets
+* Embedded images in TMX files
+* Scripting support
+* Improved property editor
