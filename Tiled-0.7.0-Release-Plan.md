@@ -9,7 +9,7 @@ Note that this plan doesn't talk about the things already done for this realease
 * Add "All Files" filter when choosing an image file
 * <del>Run in Terminal</del>
 * Additional actions in tile context menu ([issue #7](https://github.com/bjorn/tiled/issues/7))
-* Change tool to the Stamp Brush when a tile is selected ([issue #26](https://github.com/bjorn/tiled/issues/26))
+* <del>Change tool to the Stamp Brush when a tile is selected ([issue #26](https://github.com/bjorn/tiled/issues/26))</del> (done for 0.7.1)
 * Random brush tool
 
 ### Things with somewhat lower priority
