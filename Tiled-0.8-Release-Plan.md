@@ -14,6 +14,7 @@ Note that this plan doesn't talk about the things already done for this realease
 * Add "All Files" filter when choosing an image file
 * Additional actions in tile context menu ([issue #7](https://github.com/bjorn/tiled/issues/7))
 * Merge Automapping patches, specially ([issue #62](https://github.com/bjorn/tiled/issues/62))
+
 ### Things with somewhat lower priority
 
 * Save maps with any extension
