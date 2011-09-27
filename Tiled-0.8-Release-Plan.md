@@ -8,7 +8,7 @@ Note that this plan doesn't talk about the things already done for this realease
 * Correctly update the polygon point selection when removing or joining nodes, or when splitting segments
 * Tile rotation bit ([pull request #73](https://github.com/bjorn/tiled/pull/73))
 * Enable tile object flipping and rotation
-* Fix the location of the tile object for the Insert Tile Object tool ([issue #67](https://github.com/bjorn/tiled/issues/67))
+* <s>Fix the location of the tile object for the Insert Tile Object tool ([issue #67](https://github.com/bjorn/tiled/issues/67))</s> (done for 0.7.1)
 * JSON plugin ([issue #17](https://github.com/bjorn/tiled/pull/17))
 * Special handling of plugins that implement both a reader and a writer ([issue #18](https://github.com/bjorn/tiled/issues/18))
 * Add "All Files" filter when choosing an image file
