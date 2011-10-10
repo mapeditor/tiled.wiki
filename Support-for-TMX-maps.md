@@ -36,6 +36,7 @@
 
 * [C++/TinyXML based loader](http://usefulgamedev.weebly.com/c-tiled-map-loader.html) example by Rohin Knight (limited functionality)
 * [C++/TinyXML](http://code.google.com/p/tmx-parser/) by KonoM
+* [C++/Boost](http://www.catnapgames.com/blog/2011/10/10/simple-tmx-tilemap-parser.html) by Tomas Andrle (limited functionality, single cpp file)
 
 ### HTML 5
 * [melonJS](http://www.melonjs.org) A lightweight HTML5 game engine
