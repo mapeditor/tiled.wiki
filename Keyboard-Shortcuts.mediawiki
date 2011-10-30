@@ -40,3 +40,5 @@ On Mac, replace Ctrl with the Command key.
 * '''Ctrl + Shift + Click''' - Circle Tool, auto place tiles around a radius.
 * '''x''' - Flip Selection horizontally (since 0.7.0)
 * '''y''' - Flip Selection vertically (since 0.7.0)
+* '''z''' - rotate Selection clockwise (since 0.8.0)
+* '''Shift + z''' - rotate Selection anticlockwise (since 0.8.0)
