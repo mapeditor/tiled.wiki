@@ -1,47 +1,120 @@
 ==What is AutoMapping?==
 
-It is automatic mapping. Automatic explains this way: It delivers you a rule based support to automatically setup some layers, most often some standard ground layers. 
-So the goal of AutoMapping is, that you only need to draw within one layer and everything else is setup for you. This brings some advantages:
+Automapping is an advanced tool to automatically search certain combinations
+of tiles accross layers in a map and to replace these parts by other combination.
+This allows the user to draw structures with a minimum of time spent and the
+Automapping will be able to generate a rather complex scenario, which would need
+lots more time if manually crafted.
+
+So the goal of Automapping is that you only need to draw within one layer and everything else is setup for you. This brings some advantages:
 * '''working speed''' - you need less time to setup a map.
 * '''less errors''' - the main reason is to reduce the error rate. If you have setup the rules properly, there is no hidden error.
 
-==examples==
+==external links==
 
-[http://www.youtube.com/watch?v=n26p2rvDUJk Automapping explained(Youtube)]
+[http://www.youtube.com/watch?v=n26p2rvDUJk Automapping explained(Youtube) for tiled version 0.8 and below]
+
+[http://www.youtube.com/watch?v=UUi0lD1pxyQ Automapping explained(Youtube) for tiled version 0.9 and later]
 
 [https://github.com/stefanbeller/tiled_examples Examples on Automapping] [https://github.com/stefanbeller/tiled_examples/zipball/master as zip file]
 
 
-==How does it roughly work?==
+==Description==
+The Automapping feature is looking for a text file called 'rules.txt' in the folder where the current map is located.
+Each line in this text file is either
+* a path to a '''rulefile'''
+* or a path to another textfile which has the same syntax (i.e. in another directory)
+* or is a comment which is indecated by '''#''' or '''//'''
 
-The AutoMapping feature will check some special layer you draw in. And whenever there is a change, it will be checked if any rule matches and if so this rule gets applied at the correct position.
-
-==Parts of a rulefile==
-A rulefile is a standard map file, which can be read and written by tiled.
+A rulefile is a standard map file, which can be read and written by tiled (*.tmx).
 In one rulefile there can be defined multiple rules.
 
-Some map properties can be set to make AutoMapping more powerful:
+An automapping '''rulefile''' consists of 4 major parts:
+# The definition of regions describes which locations of the rulemap are actually used to create Automapping rules.
+# The definition of inputs describes which kind of pattern the working map will be searched for.
+# The definition of outputs describes how the working map is changed when an input pattern is found.
+# The map properties are used to finetune the input pattern localization and the output of all rules within this rulesfile.
 
-* '''DeleteTiles''' - This map property is a boolean property: it can be true or false. If rules of this rulefile get applied at some location in your map, this map property determines if all other tiles are deleted before applying the rules.
-Consider a map where you have multiple layers. Not all layers are filled at all places. In that case all tiles of all layers should be cleared, so afterwards there are only the tiles which are defined by the rules. Since when not all tiles are cleared before, you will have still tiles from before at these places, which are not covered by any tile.
+===Defining the Regions===
 
-* '''AutomappingRadius''' - This map property is a number: 1, 2, 3 ... It determines how many tiles around your changes will be checked as well for redoing the AutoMapping at live Automapping.
+====v0.8 and before====
 
-* '''NoOverlappingRules''' - A rule is not allowed to overlap on itself. '''''introduced at version 0.8.0'''''
+You need to have a tile layer called 'RuleRegions'. Each region is described
+by coherent equal tiles. (It does not matter which kind of tiles are used here,
+just make sure they are all equal.)
+
+====v0.9 and later====
+
+There must be either a tilelayer called '''regions''' or there must be the both
+tilelayers '''regions_input''' and '''regions_output'''.
+Using the '''regions''' layer, the region defined for input and output is the same.
+Using the different layers '''regions_input''' and '''regions_output'''
+delivers the possibility to have different regions for the input section
+and the output section.
+The region layer(s) are only used to mark regions, where an automapping rule
+exists. Therefore it does not matter which tiles are used in this layer, since these
+tiles are just used to define a region. So either use any tile or no tile at a coordinate
+to indicate if that coordinate belongs to a rule or if it doesn’t.
+
+If multiple rules are defined in one rulemap file, the regions must not be adjacent.
+That means there must be at least one tile of unused space in between two rules. If
+the regions are adjacent (coherent) then both regions are interpreted as one rule.
+
+====Multiple rules in one rulefile====
+
+Of course multiple rules are possible in one rulemap. If you want to have the rules
+applied in a certain sequence, you should use multiple '''rulefiles''' and define the
+sequence within the rules.txt file.
+As of now there also is a certain sequence within one rulemapfile. Generally
+speaking the regions with small y value come first. If there are regions at the same
+y value, then the x value is taken into account. On orthogonal maps this ordering
+scheme is the same as for reading in most western countries. (Left to right, top to
+down).
+The order within one rulemap may be changed later, once tiled is capable of
+utilizing multiple threads/processors. So if you want to rely on a certain sequence,
+use different rulemaps and order these in the rules.txt
+
+===definition of inputs===
+====v0.8 and before====
+Inputs are defined by a tilelayer called '''RuleSet''' or '''RuleNotSet'''.
+
+====v0.9 and later====
+Inputs are generally defined by tilelayers whichs name follows this scheme
+
+'''input[not][''index'']_''name'''''
+
+whereas the [not] and [''index''] are optional.
+
+The '''''name''''' determines which layer on the working map is examined. So for
+example the layer ''input_Ground'' will check the layer called ''Ground'' in the
+working map for this rule.
+
+Multiple layers having the same name and index is explicitly allowed and is
+intended. Having multiple layers of the same name and index , will allow you
+to define different possible tiles per coordinate as input.
+
+The index is used to create complete different input conditions. All layers having
+the same index are taken into account for forming one condition. Each of these
+conditions are checked individually.
+
+# index must not contain an underscore.
+# index must not start with ’not’
+# index may be empty.
+
+If there are tiles in the standard input layers one of these tiles must be there to
+match the rule. The optional '''[not]''' inverts the meaning of that layer. So if there
+are '''inputnot''' layers, the tiles placed on them, must not occur in the working map
+at the examined region to make a rule match.
+Within one rule you can combine the usage of both input and inputnot layers to
+make rules input conditions as accurate as you need or as fuzzy as you need.
 
 
-==Parts of a rule==
-===rule regions===
-A rule consists of three different things, strictly divided as in the Input-Process-Output model.
-The input section in this context is called rule_region. It defines a region in which the rule is processed. This region can be of any form such as a rectangle, circle and so on. To define a rule_region for a rule, you need to have a tile layer called 'RuleRegions'. Each region is described by coherent equal tiles. (It does not matter which kind of tiles are used here, just make sure they are all equal. So even transparent tiles would work, but it actually sucks, because you will mess it up!)
+===definition of outputs
+====v0.8 and before====
+Outputs are generally defined by layers whichs name follows this scheme
 
-===rule condition===
-The processing of a rule is quite simple:
-For all positions in your working map it is checked if there is shape of rule_region, at which the rule applies. To see if the rule applies the set layer of the working map is compared to the ruleSet and ruleNotSet layers of your rule map.
-If there is a match then the rule_output is copied over from your rulefile to the working map. To decide if it is a match or not, it is necessary to describe what is desired in an exact way. It is done in the rule_condition section. The rule_condition section consists of the layers 'RuleSet' and 'RuleNotSet'. There can be multiple layers of each.
+'''Rule_''Name'''''
 
-===rule output===
-All Layers '''Rule_*''' of the rulefile will be copied over to the working map if the rule matches.
 That is for example parts of '''Rule_Ground''' will be copied over in the '''Ground''' layer of the working map.
 
 ====random output====
@@ -50,17 +123,46 @@ So '''Rule1_Ground''' and '''Rule2_Ground''' would make a random output into the
 So you can put different rule outputs in those 2 layers and at Automapping only one of both gets copied over. Of course you can even have more than 2 layers such as '''Rule3_Ground'''. Then one of these three layers will be choosen to be copied over into the '''Ground''' layer.
 
 Putting different qualifiers works also across different layers. Assume we still have '''Rule1_Ground''' and '''Rule2_Ground'''. This produces random output into the '''Ground''' layer. Maybe in another layer
-such as in the '''Collision''' layer different output is also required, which matches the outputs given in the '''Ground''' layer. So just use the same qualifiers to describe the different outputs to get the expected behavior. When having the layers '''Rule1_Collision''' and '''Rule2_Collision''', Automapping will 
+such as in the '''Collision''' layer different output is also required, which matches the outputs given in the '''Ground''' layer. So just use the same qualifiers to describe the different outputs to get the expected behavior. When having the layers '''Rule1_Collision''' and '''Rule2_Collision''', Automapping will
 output '''Rule1_Collision''' to the '''Collision''' layer if '''Rule1_Ground''' is output to '''Ground'''.
 If '''Rule2_Ground''' is used, also '''Rule2_Collision''' will be used, since the qualifier ("2") is the same.
 
-==glossary==
-This naming convention is used:
-* a '''working map''' is a map which you are working on, i.e. that will be the map of your game afterwards.
-* a '''rulefile''' is a file where some ''rules'' are stored.
-* a '''rule''' is the combination of a ''rule_region'', a ''rule_condition'' and a ''rule_output''
-* a '''rule_region''' is a region defined by coherent equal tiles in a ''rulefile'' in a layer, which is called 'RuleRegions'. It describes the region, where the ''rule_condition'' and ''rule_output'' are taken from.
-* a '''rule_condition''' is found in a ''rulefile'' in the layers, which are called 'RuleSet' or 'RuleNotSet'.
-* a '''rule_output''' is found in a '''rulefile''' in layers, which have the prefix 'rule'.
+====v0.9 and later====
+Outputs are generally defined by layers whichs name follows this scheme
 
+'''output[''index'']_''name'''''
+
+which is very similar to the input section. At first there must be the word output.
+Then optionally an ''index'' may occur. After the first underscore there will be the
+name of the target layer.
+All layers of the same index are treated as one possible output. So the intention
+of indexes in the outputs of rules is only used for random output.
+
+The indexes in the output section have nothing to do with the indexes in the input
+section, they are independant. In the output section they are used for randomness.
+In the input section they are used to define multiple possible layers as input.
+So when there are multiple indexes within one rule, the output will be choosen
+fairly (uniformly distributed) accross all indexes. So a dice will be rolled
+and one index is picked. All of the output layers carrying this index will
+be put out into the working map then.
+
+Note that the output is not being checked for overlapping itself. This can be
+archieved by setting the map property '''NoOverlappingRules''' to true.
+
+
+===map properties===
+There are three different map properties, which can be used to add additional infor-
+mation to a '''rulefile''':
+
+* '''DeleteTiles''' - This map property is a boolean property: it can be true or false. If rules of this rulefile get applied at some location in your map, this map property determines if all other tiles are deleted before applying the rules. Consider a map where you have multiple layers. Not all layers are filled at all places. In that case all tiles of all layers should be cleared, so afterwards there are only the tiles which are defined by the rules. Since when not all tiles are cleared before, you will have still tiles from before at these places, which are not covered by any tile.
+
+* '''AutomappingRadius''' - This map property is a number: 1, 2, 3 ... It determines how many tiles around your changes will be checked as well for redoing the AutoMapping at live Automapping.
+
+* '''NoOverlappingRules''' - (since 0.8.0) This map property is a boolean property: A rule is not allowed to overlap on itself.
+
+These properties are map wide, meaning it applies to all rules which are part of
+the rulemap. If you need rules with different properties, you can use multiple
+rulemaps.
+
+==Examples==
 
