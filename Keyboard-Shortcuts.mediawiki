@@ -18,6 +18,7 @@ On Mac, replace Ctrl with the Command key.
 * '''Ctrl + X''' - Cut
 * '''Del''' - Delete (since 0.8.0)
 * '''A''' - Automapping (since 0.8.0)
+* '''Alt + C''' - Copy current position of mouse cursor to clipboard (in tile coordinates) (since 0.8.0)
 
 === When a tile layer is selected ===
 
