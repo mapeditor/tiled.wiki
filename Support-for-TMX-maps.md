@@ -41,3 +41,7 @@
 ### HTML 5
 * [melonJS](http://www.melonjs.org) A lightweight HTML5 game engine
 * [sprite.js](https://github.com/batiste/sprite.js) A game framework for image sprites.
+
+### Java
+
+* A library for loading TMX files is included with Tiled at `util/java/libtiled-java`.
