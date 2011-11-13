@@ -26,6 +26,12 @@ As the last command shows, this not only gives you a local copy of the source co
 
 Now, to compile this project you'll need a compiler set up and the Qt development libraries installed. An easy to use development environment would also be nice. The [Qt SDK](http://qt.nokia.com/downloads) combines all these things (though on Linux and Mac, you'll have to install the compiler yourself). If you already have the Qt development libraries installed (or prefer to install those of your favourite Linux distribution), you can also get just the [Qt Creator](http://qt.nokia.com/downloads) IDE (links at the bottom).
 
+Apart from the Qt SDK, Tiled also depends directly on [zlib](http://zlib.net/) for supporting compression. On Debian and Ubuntu, zlib can be installed as follows:
+
+```
+$ sudo apt-get install zlib1g-dev
+```
+
 ### Compile and Run
 
 Once you have a compiler, the Qt development libraries installed and Qt Creator installed, you should be able to just open tiled.pro in Qt Creator. You can then press the Run button to have it compile and run the application.
@@ -105,7 +111,7 @@ Here, the second line tells Git to add all changes to already tracked files to t
 There's many ways to do this. If you are unsure about your change, have somebody review it. Export your commits using:
 
 ```
-# git format-patch origin/master
+$ git format-patch origin/master
 ```
 
 Then, send the file to the mailing list or show it to somebody on IRC. If you want to contribute to the project longer term, you may prefer to create a fork of the Tiled repository on github.com, and push changes there. That allows you to do "pull requests" via the website, and it allows everybody to see what you are changing in Tiled in general.
