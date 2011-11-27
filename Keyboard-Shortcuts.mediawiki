@@ -11,7 +11,7 @@ On Mac, replace Ctrl with the Command key.
 * '''Ctrl + Plus/Minus''' - Zoom In/Out on Map
 * '''Ctrl + Object Resize''' - Snaps to the Tile Grid.
 * '''Ctrl + Object Move''' - Snaps to the Tile Grid.
-* '''Middle Click''' - Hold to reposition the Tile Map.
+* '''Middle Click''' or '''space bar''' - Hold to reposition the Tile Map.
 * '''F5''' - Run the [[Using Commands|default command]]
 * '''Ctrl + C''' - Copy
 * '''Ctrl + V''' - Paste
