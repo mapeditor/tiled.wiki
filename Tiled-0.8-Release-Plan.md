@@ -13,7 +13,7 @@ Note that this plan doesn't talk about the things already done for this realease
 * Special handling of plugins that implement both a reader and a writer ([issue #18](https://github.com/bjorn/tiled/issues/18))
 * Add "All Files" filter when choosing an image file
 * Additional actions in tile context menu ([issue #7](https://github.com/bjorn/tiled/issues/7))
-* Merge Automapping patches, specially ([issue #62](https://github.com/bjorn/tiled/issues/62))
+* <s>Merge Automapping patches, specially ([issue #62](https://github.com/bjorn/tiled/issues/62))</s>
 
 ### Things with somewhat lower priority
 
