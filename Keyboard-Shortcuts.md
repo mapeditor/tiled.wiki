@@ -17,6 +17,7 @@ On Mac, replace Ctrl with the Command key.
 * '''Ctrl + V''' - Paste
 * '''Ctrl + X''' - Cut
 * '''Del''' - Delete (since 0.8.0)
+* '''H''' - Toggle highlighting of the current layer (since 0.8.0)
 * '''A''' - Automapping (since 0.8.0)
 * '''Alt + C''' - Copy current position of mouse cursor to clipboard (in tile coordinates) (since 0.8.0)
 
@@ -39,7 +40,7 @@ On Mac, replace Ctrl with the Command key.
 
 * '''Shift + Click''' - Line Tool, auto place tiles between two cells.
 * '''Ctrl + Shift + Click''' - Circle Tool, auto place tiles around a radius.
-* '''x''' - Flip Selection horizontally (since 0.7.0)
-* '''y''' - Flip Selection vertically (since 0.7.0)
-* '''z''' - rotate Selection clockwise (since 0.8.0)
-* '''Shift + z''' - rotate Selection anticlockwise (since 0.8.0)
+* '''X''' - Flip Selection horizontally (since 0.7.0)
+* '''Y''' - Flip Selection vertically (since 0.7.0)
+* '''Z''' - rotate Selection clockwise (since 0.8.0)
+* '''Shift + Z''' - rotate Selection anticlockwise (since 0.8.0)
