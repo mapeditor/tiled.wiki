@@ -19,7 +19,7 @@ On Mac, replace Ctrl with the Command key.
 * '''Ctrl + X''' - Cut
 * '''Del''' - Delete (since 0.8.0)
 * '''H''' - Toggle highlighting of the current layer (since 0.8.0)
-* '''A''' - Automapping (since 0.8.0)
+* '''A''' - [[Automapping]] (since 0.8.0)
 * '''Alt + C''' - Copy current position of mouse cursor to clipboard (in tile coordinates) (since 0.8.0)
 * '''Ctrl + Shift + D''' - Duplicate active layer
 * '''F2''' - Rename current layer
