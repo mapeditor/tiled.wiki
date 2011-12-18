@@ -4,7 +4,7 @@ Note that this plan doesn't talk about the things already done for this realease
 
 ### List of things that can and probably should still be done
 
-* Make random brush mode look nice in the UI
+* <s>Make random brush mode look nice in the UI</s>
 * Correctly update the polygon point selection when removing or joining nodes, or when splitting segments
 * <s>Tile rotation bit ([pull request #73](https://github.com/bjorn/tiled/pull/73))</s>
 * Enable tile object flipping and rotation
