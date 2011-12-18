@@ -1,0 +1,23 @@
+The idea is to release 0.9.0 in 2012, with string freeze as early as possible, but no later than a week before release.
+
+Note that this plan doesn't talk about the things already done for this release, which is quite a bit. The below list does include all the things from the [[Tiled 0.8 Release Plan]] that haven't been done so far.
+
+### List of things that can and probably should still be done
+
+* Correctly update the polygon point selection when removing or joining nodes, or when splitting segments
+* Special handling of plugins that implement both a reader and a writer ([issue #18](https://github.com/bjorn/tiled/issues/18))
+* Add "All Files" filter when choosing an image file
+* Additional actions in tile context menu ([issue #7](https://github.com/bjorn/tiled/issues/7))
+
+### Things with somewhat lower priority
+
+* Save maps with any extension
+* Show map border ([issue #10](https://github.com/bjorn/tiled/issues/10))
+* Grid display options
+
+### These most likely won't make it
+
+* Individual images in tilesets
+* Embedded images in TMX files
+* Scripting support
+* Improved property editor
