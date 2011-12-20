@@ -25,7 +25,7 @@ Can contain: properties, tileset, layer, objectgroup
 * <b>spacing:</b> The spacing in pixels between the tiles in this tileset (applies to the tileset image).
 * <b>margin:</b> The margin around the tiles in this tileset (applies to the tileset image).
 
-Can contain: image, tile
+Can contain: properties (since 0.8.0), image, tile
 
 ### \<image> ####
 
@@ -65,13 +65,14 @@ The base64-encoded and optionally compressed layer data is somewhat more complic
 
 Whatever format you choose for your layer data, you will always end up with so called "global tile IDs" (gids). They are global, since they may refer to a tile from any of the tilesets used by the map. In order to find out from which tileset the tile is you need to find the tileset with the highest <code>firstgid</code> that is still lower or equal than the gid. The tilesets are always stored with increasing <code>firstgid</code>s.
 
-When you use the tile flipping feature added in Tiled Qt 0.7.0, the highest two bits of the gid store the flipped state. Bit 32 is used for storing whether the tile is horizontally flipped and bit 31 is used for the vertically flipped tiles. These two bits have to be read and cleared <i>before</i> you can find out which tileset a tile belongs to.
+When you use the tile flipping feature added in Tiled Qt 0.7.0, the highest two bits of the gid store the flipped state. Bit 32 is used for storing whether the tile is horizontally flipped and bit 31 is used for the vertically flipped tiles. And since Tiled Qt 0.8.0, bit 30 means whether the tile is flipped (anti) diagonally, enabling tile rotation. These bits have to be read and cleared <i>before</i> you can find out which tileset a tile belongs to.
 
 The following C++ pseudo-code should make it all clear:
 
     // Bits on the far end of the 32-bit global tile ID are used for tile flags
     const unsigned FLIPPED_HORIZONTALLY_FLAG = 0x80000000;
     const unsigned FLIPPED_VERTICALLY_FLAG   = 0x40000000;
+    const unsigned FLIPPED_DIAGONALLY_FLAG   = 0x20000000;
     
     ...
     
@@ -95,9 +96,12 @@ The following C++ pseudo-code should make it all clear:
         // Read out the flags
         bool flipped_horizontally = (global_tile_id & FLIPPED_HORIZONTALLY_FLAG);
         bool flipped_vertically = (global_tile_id & FLIPPED_VERTICALLY_FLAG);
+        bool flipped_diagonally = (global_tile_id & FLIPPED_DIAGONALLY_FLAG);
 
         // Clear the flags
-        global_tile_id &= ~(FLIPPED_HORIZONTALLY_FLAG | FLIPPED_VERTICALLY_FLAG);
+        global_tile_id &= ~(FLIPPED_HORIZONTALLY_FLAG |
+                            FLIPPED_VERTICALLY_FLAG |
+                            FLIPPED_DIAGONALLY_FLAG);
         
         // Resolve the tile
         for (int i = tileset_count - 1; i >= 0; --i) {
@@ -124,6 +128,7 @@ Not to be confused with the <code>tile</code> element inside a <code>tileset</co
 ## \<objectgroup> ##
 
 * <b>name:</b> The name of the object group.
+* <b>color:</b> The color used to display the objects in this group.
 * <i>x:</i> The x coordinate of the object group in tiles. Defaults to 0 and can no longer be changed in Tiled Qt.
 * <i>y:</i> The y coordinate of the object group in tiles. Defaults to 0 and can no longer be changed in Tiled Qt.
 * <i>width:</i> The width of the object group in tiles. Meaningless.
@@ -131,7 +136,7 @@ Not to be confused with the <code>tile</code> element inside a <code>tileset</co
 
 The object group is in fact a map layer, and is hence called "object layer" in Tiled Qt.
 
-Can contain: object
+Can contain: properties, object
 
 ### \<object> ###
 
