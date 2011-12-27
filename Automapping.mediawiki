@@ -9,7 +9,7 @@ So the goal of AutoMapping is, that you only need to draw within one layer and e
 
 [http://www.youtube.com/watch?v=n26p2rvDUJk Automapping explained(Youtube)]
 
-[http://wiki.themanaworld.org/index.php/User:Argul/automapping The Mana World rulesets]
+[https://github.com/stefanbeller/tiled_examples Examples on Automapping]
 
 
 ==How does it roughly work?==
