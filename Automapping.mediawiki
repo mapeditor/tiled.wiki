@@ -41,8 +41,18 @@ For all positions in your working map it is checked if there is shape of rule_re
 If there is a match then the rule_output is copied over from your rulefile to the working map. To decide if it is a match or not, it is necessary to describe what is desired in an exact way. It is done in the rule_condition section. The rule_condition section consists of the layers 'RuleSet' and 'RuleNotSet'. There can be multiple layers of each.
 
 ===rule output===
-All Layers Rule_* of the rulefile will be copied over to the working map if the rule matches.
+All Layers '''Rule_*''' of the rulefile will be copied over to the working map if the rule matches.
+That is for example parts of '''Rule_Ground''' will be copied over in the '''Ground''' layer of the working map.
 
+====random output====
+If you want to have different outputs, you put some different qualifiers before the underscore.
+So '''Rule1_Ground''' and '''Rule2_Ground''' would make a random output into the '''Ground''' layer.
+So you can put different rule outputs in those 2 layers and at Automapping only one of both gets copied over. Of course you can even have more than 2 layers such as '''Rule3_Ground'''. Then one of these three layers will be choosen to be copied over into the '''Ground''' layer.
+
+Putting different qualifiers works also across different layers. Assume we still have '''Rule1_Ground''' and '''Rule2_Ground'''. This produces random output into the '''Ground''' layer. Maybe in another layer
+such as in the '''Collision''' layer different output is also required, which matches the outputs given in the '''Ground''' layer. So just use the same qualifiers to describe the different outputs to get the expected behavior. When having the layers '''Rule1_Collision''' and '''Rule2_Collision''', Automapping will 
+output '''Rule1_Collision''' to the '''Collision''' layer if '''Rule1_Ground''' is output to '''Ground'''.
+If '''Rule2_Ground''' is used, also '''Rule2_Collision''' will be used, since the qualifier ("2") is the same.
 
 ==glossary==
 This naming convention is used:
