@@ -8,6 +8,7 @@ Note that this plan doesn't talk about the things already done for this release,
 * Special handling of plugins that implement both a reader and a writer ([issue #18](https://github.com/bjorn/tiled/issues/18) and its [pull request](https://github.com/bjorn/tiled/pull/55))
 * Add "All Files" filter when choosing an image file
 * Additional actions in tile context menu ([issue #7](https://github.com/bjorn/tiled/issues/7))
+* Improved Eraser ([issue #128](https://github.com/bjorn/tiled/issues/128))
 
 ### Things with somewhat lower priority
 
