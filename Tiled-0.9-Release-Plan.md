@@ -12,7 +12,6 @@ Note that this plan doesn't talk about the things already done for this release,
 
 ### Things with somewhat lower priority
 
-* Save maps with any extension
 * Show map border ([issue #10](https://github.com/bjorn/tiled/issues/10))
 * Grid display options
 
