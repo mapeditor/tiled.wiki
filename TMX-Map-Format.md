@@ -156,6 +156,19 @@ When the object has a <code>gid</code> set, then it is represented by the image 
 
 Can contain: properties, <i>image</i>
 
+### \<polygon> ###
+
+* <b>points:</b> A list of x,y coordinates in pixels.
+
+Each <code>polygon</code> object is made up of a space-delimited list of x,y coordinates. The first location in the list originates from the location of the parent <code>object</code>. By default, the first point is created as 0,0 denoting that the point will originate exactly where the <code>object</code> is placed.
+
+### \<polyline> ###
+
+* <b>points:</b> A list of x,y coordinates in pixels.
+
+A <code>polyline</code> follows the same placement definition as a <code>polygon</code> object.
+
+
 ## \<properties> ##
 
 Can contain: property
