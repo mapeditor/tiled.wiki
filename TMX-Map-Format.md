@@ -154,7 +154,7 @@ You generally use objects to add custom information to your tile map, such as sp
 
 When the object has a <code>gid</code> set, then it is represented by the image of the tile with that global ID. Currently that means <code>width</code> and <code>height</code> are ignored for such objects. The image alignment currently depends on the map orientation. In orthogonal orientation it's aligned to the bottom-left while in isometric it's aligned to the bottom-center.
 
-Can contain: properties, <i>image</i>
+Can contain: properties, polygon, polyline, <i>image</i>
 
 ### \<polygon> ###
 
