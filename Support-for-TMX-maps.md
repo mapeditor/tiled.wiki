@@ -34,9 +34,9 @@
 
 ### C++
 
-* C++/Qt based libtiled, used by Tiled itself
+* C++/Qt based libtiled, used by Tiled itself and included at `src/libtiled` (BSD)
 * [C++/TinyXML based loader](http://usefulgamedev.weebly.com/c-tiled-map-loader.html) example by Rohin Knight (limited functionality)
-* [C++/TinyXML](http://code.google.com/p/tmx-parser/) by KonoM
+* [C++/TinyXML based tmx-parser](http://code.google.com/p/tmx-parser/) by KonoM (BSD)
 * [C++/Boost](http://www.catnapgames.com/blog/2011/10/10/simple-tmx-tilemap-parser.html) by Tomas Andrle (limited functionality, single cpp file)
 
 ### HTML 5
