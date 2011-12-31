@@ -18,6 +18,15 @@ The sequel to the Bounce On with many new features such as 2D/3D graphics and le
 * **Video:** http://www.youtube.com/watch?v=0a7bzutnxFU
 * **License:** Proprietary
 
+## Epicenter
+
+Epicenter is a game about shadows. It's a game about the primal fear of the dark that inhabits us all, and the things that lurk within. Take control of David, a man who finds himself in the middle of a testing facility where the dead far outnumber the living. Discover the harrowing truth behind this decrepit complex, and find out who you are along the way. But tread cautiously; you're anything but alone.
+[[images/Epicenter.jpg|frame|width=200px]]
+
+* **Website:** http://koode.org/games
+* **Video:** http://www.youtube.com/watch?v=QsT-Z_yajgg
+* **License:** Proprietary
+
 ## Freeeq
 
 A remake of the Amiga game "Skweek" in C++. Support the Tiled map format natively with a small library based on tinyxml.
@@ -79,12 +88,4 @@ An action adventure game following a ninja that must fight her way through zombi
 
 * **Website:** http://www.teamphobic.com/UndeadIsland
 * **Video:** http://www.youtube.com/watch?v=-mf3cTFogoM
-* **License:** Proprietary
-
-## Epicenter
-
-Epicenter is a game about shadows. It's a game about the primal fear of the dark that inhabits us all, and the things that lurk within. Take control of David, a man who finds himself in the middle of a testing facility where the dead far outnumber the living. Discover the harrowing truth behind this decrepit complex, and find out who you are along the way. But tread cautiously; you're anything but alone.
-
-* **Website:** http://koode.org/games
-* **Video:** http://www.youtube.com/watch?v=QsT-Z_yajgg
 * **License:** Proprietary
