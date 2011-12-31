@@ -133,6 +133,8 @@ Not to be confused with the <code>tile</code> element inside a <code>tileset</co
 * <i>y:</i> The y coordinate of the object group in tiles. Defaults to 0 and can no longer be changed in Tiled Qt.
 * <i>width:</i> The width of the object group in tiles. Meaningless.
 * <i>height:</i> The height of the object group in tiles. Meaningless.
+* <b>opacity:</b> The opacity of the layer as a value from 0 to 1. Defaults to 1.
+* <b>visible:</b> Whether the layer is shown (1) or hidden (0). Defaults to 1.
 
 The object group is in fact a map layer, and is hence called "object layer" in Tiled Qt.
 
