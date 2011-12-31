@@ -162,7 +162,7 @@ Can contain: properties, polygon, polyline, <i>image</i>
 
 * <b>points:</b> A list of x,y coordinates in pixels.
 
-Each <code>polygon</code> object is made up of a space-delimited list of x,y coordinates. The first location in the list originates from the location of the parent <code>object</code>. By default, the first point is created as 0,0 denoting that the point will originate exactly where the <code>object</code> is placed.
+Each <code>polygon</code> object is made up of a space-delimited list of x,y coordinates. The origin for these coordinates is the location of the parent <code>object</code>. By default, the first point is created as 0,0 denoting that the point will originate exactly where the <code>object</code> is placed.
 
 ### \<polyline> ###
 
