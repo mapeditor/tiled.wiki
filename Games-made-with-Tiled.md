@@ -23,7 +23,7 @@ The sequel to the Bounce On with many new features such as 2D/3D graphics and le
 Epicenter is a game about shadows. It's a game about the primal fear of the dark that inhabits us all, and the things that lurk within. Take control of David, a man who finds himself in the middle of a testing facility where the dead far outnumber the living. Discover the harrowing truth behind this decrepit complex, and find out who you are along the way. But tread cautiously; you're anything but alone.
 [[images/Epicenter.jpg|frame|width=200px]]
 
-* **Website:** http://koode.org/games
+* **Website:** http://epicenter.koode.org/
 * **Video:** http://www.youtube.com/watch?v=QsT-Z_yajgg
 * **License:** Proprietary
 
