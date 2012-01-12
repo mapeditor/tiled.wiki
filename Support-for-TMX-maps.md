@@ -46,3 +46,6 @@
 ### Java
 
 * A library for loading TMX files is included with Tiled at `util/java/libtiled-java`.
+
+### Eclipse 
+* [eclipse-tiled-mapper](http://code.google.com/p/eclipse-tiled-mapper/downloads/list) Eclipse plugin aimed to provide TMX editing support. [Source](http://code.google.com/p/eclipse-tiled-mapper/source/checkout)
