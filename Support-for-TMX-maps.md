@@ -20,6 +20,7 @@
 ### Pygame
 
 * [Pygame map loader](http://www.pygame.org/project/1158/) by dr0id
+* [Tiled TMX loader](http://www.pygame.org/project/2036/) by bitcraft
 
 ### AndEngine
 
