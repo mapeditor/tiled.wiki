@@ -31,6 +31,7 @@ Apart from the Qt SDK, Tiled also depends directly on [zlib](http://zlib.net/) f
 ```
 $ sudo apt-get install zlib1g-dev
 ```
+On Windows no additional action is required, since the necessary header files are included with Tiled.
 
 ### Compile and Run
 
