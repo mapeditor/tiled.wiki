@@ -18,7 +18,7 @@ Can contain: properties, tileset, layer, objectgroup
 ## \<tileset> ##
 
 * <b>firstgid:</b> The first global tile ID of this tileset (this global ID maps to the first tile in this tileset).
-* <b>source:</b> If this tileset is stored in an external TSX (Tile Set XML) file, this attribute refers to that file.
+* <b>source:</b> If this tileset is stored in an external TSX (Tile Set XML) file, this attribute refers to that file. That TSX file has the same structure as the <tileset> attribute as described here. (There is the <b>firstgid</b> attribute missing and this <b>source</b> attribute is also not there. These two attributes are ḱept in the TMX map, since they are map specific.)
 * <b>name:</b> The name of this tileset.
 * <b>tilewidth:</b> The (maximum) width of the tiles in this tileset.
 * <b>tileheight:</b> The (maximum) height of the tiles in this tileset.
