@@ -20,7 +20,7 @@
 ### Pygame
 
 * [Pygame map loader](http://www.pygame.org/project/1158/) by dr0id
-* [PyTMX](https://github.com/bitcraft/PyTMX) by bitcraft
+* [PyTMX](https://github.com/bitcraft/PyTMX) by Leif Theden (bitcraft)
 
 ### AndEngine
 
