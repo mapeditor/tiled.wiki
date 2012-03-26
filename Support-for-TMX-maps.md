@@ -55,3 +55,6 @@
 
 ### Eclipse 
 * [eclipse-tiled-mapper](http://code.google.com/p/eclipse-tiled-mapper/downloads/list) Eclipse plugin aimed to provide TMX editing support. [Source](http://code.google.com/p/eclipse-tiled-mapper/source/checkout)
+
+### LÖVE / Lua
+* [Advanced Tiled Loader](https://github.com/Kadoba/Advanced-Tiled-Loader) TMX loader for the LÖVE (Love2d) game framework.
