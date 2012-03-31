@@ -238,8 +238,9 @@ The Mana world examples will demonstrate quite a lot of different Automapping
 features. At first a shoreline will be constructed, by first adding all the straight
 parts and afterwards another rule will correct the corners to make them also fit
 the given tileset. After the shoreline has been added, the waters will be marked
-as unwalkable for the game engine. Last but not least some random placed fancy
-flowers will make the scenary even more beautiful.
+as unwalkable for the game engine. Last but not least the grass should be tiles should be
+made random by using 5 different grasss tiles.
+
 [[images/Automapping/TheManaWorld/before.png | frame | That's what we want to draw. ]]
 [[images/Automapping/TheManaWorld/flow1.png  | frame | Here we have straigth shorelines applied. ]]
 [[images/Automapping/TheManaWorld/flow2.png  | frame | and here we have some corners corners. ]]
@@ -440,7 +441,7 @@ setup. As input a dedicated set layer will
 be used.
 
 {|
-|  [[images/Automapping/LoneCoder/desired.png|frameless| Vertically the tiles are alternating. (Every second tile of the base board has a notch) ]]   || [[images/Automapping/TheManaWorld/2/regions_output.png|frameless| The region where the output is. ]]  ||   [[images/Automapping/LoneCoder/setlayer.png|frameless| a dedicated set layer ]]
+|  [[images/Automapping/LoneCoder/desired.png|frameless| Vertically the tiles are alternating. (Every second tile of the base board has a notch) ]]   ||   [[images/Automapping/LoneCoder/setlayer.png|frameless| a dedicated set layer ]]
 |}
 
 
@@ -491,7 +492,7 @@ The output consists of only one layer as well called ''Output_Walls''.
 It contains the actual wall tiles.
 
 {|
-|  [[images/Automapping/LoneCoder/desired.png|frameless| Vertically the tiles are alternating.  ]]   || [[images/Automapping/TheManaWorld/2/regions_output.png|frameless| The region where the output is. ]]  ||   [[images/Automapping/LoneCoder/firstattempt.png|frameless| A broken version of the rule, ''NoOverlappingRules'' was not yet set. ]]
+|  [[images/Automapping/LoneCoder/desired.png|frameless| Vertically the tiles are alternating.  ]]   ||  [[images/Automapping/LoneCoder/firstattempt.png|frameless| A broken version of the rule, ''NoOverlappingRules'' was not yet set. ]]
 |}
 
 When trying to match the input layer to the desired set layer (right picture of
