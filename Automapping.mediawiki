@@ -17,7 +17,7 @@ So the goal of Automapping is that you only need to draw within one layer and ev
 [http://www.youtube.com/watch?v=UUi0lD1pxyQ Automapping explained(Youtube) for tiled version 0.9 and later]
 
 [https://github.com/stefanbeller/tiled_examples Examples on Automapping] [https://github.com/stefanbeller/tiled_examples/zipball/master as zip file]
-
+[https://github.com/stefanbeller/tiled_examples/zipball/v0.8andbefore An older version for tiled version 0.8 and before]
 
 ==Description==
 The Automapping feature is looking for a text file called 'rules.txt' in the folder where the current map is located.
@@ -117,7 +117,7 @@ Outputs are generally defined by layers whichs name follows this scheme
 
 That is for example parts of '''Rule_Ground''' will be copied over in the '''Ground''' layer of the working map.
 
-====random output====
+'''random output'''
 If you want to have different outputs, you put some different qualifiers before the underscore.
 So '''Rule1_Ground''' and '''Rule2_Ground''' would make a random output into the '''Ground''' layer.
 So you can put different rule outputs in those 2 layers and at Automapping only one of both gets copied over. Of course you can even have more than 2 layers such as '''Rule3_Ground'''. Then one of these three layers will be choosen to be copied over into the '''Ground''' layer.
@@ -230,6 +230,9 @@ All following parts would be recognized as matches within the working map:
 |  [[images/Automapping/abstract/56.png|frameless| tiles 5 and 6 ]]
 |}
 
+
+
+
 ===The Mana World examples===
 The Mana world examples will demonstrate quite a lot of different Automapping
 features. At first a shoreline will be constructed, by first adding all the straight
@@ -237,6 +240,12 @@ parts and afterwards another rule will correct the corners to make them also fit
 the given tileset. After the shoreline has been added, the waters will be marked
 as unwalkable for the game engine. Last but not least some random placed fancy
 flowers will make the scenary even more beautiful.
+[[images/Automapping/TheManaWorld/before.png | frame | That's what we want to draw. ]]
+[[images/Automapping/TheManaWorld/flow1.png  | frame | Here we have straigth shorelines applied. ]]
+[[images/Automapping/TheManaWorld/flow2.png  | frame | and here we have some corners corners. ]]
+[[images/Automapping/TheManaWorld/flow3.png  | frame | and corners the other way round as well.]]
+[[images/Automapping/TheManaWorld/flow4.png  | frame | Here all unwalkable tiles are marked.]]
+[[images/Automapping/TheManaWorld/flow5.png  | frame | Mind the grass tiles! Yes that's different tiles.]]
 
 ====basic shoreline====
 This example will demonstrate how a
@@ -348,6 +357,17 @@ Now we want to put all the nine possible patterns we observed as
 possible input for this rule. We could of course define
 nine different layers ''input1_Ground'' up to ''input9_Ground''
 
+Nine TileLayers?! what a mess, we’ll put it in a better way.
+
+Also consider not having just 3 possible tiles at the 2 locations but 4. Then we would need
+4*4=16 tilelayers to get all conditions. Another downside of this comes with more needed
+locations: Think of more than 2 locations needed to construct a ruleinput. So for 3 locations,
+then each location could have the 3 possibilites, hence you need 3*3*3 = 27 tilelayers. It’s
+not getting better...
+
+So let's try a smart way:
+All input layers have the same name, so at each position any of the three different tiles is valid.
+
 {| style="border-collapse: separate; border-spacing: 0; border-width: 1px; border-style: solid; border-color: #000; padding: 0"
 |-
 ! style="border-style: solid; border-width: 0 1px 1px 0"| tile layer
@@ -363,13 +383,6 @@ nine different layers ''input1_Ground'' up to ''input9_Ground''
 | style="border-style: solid; border-width: 0"| input_Ground
 |}
 
-Nine TileLayers?! what a mess, we’ll put it in a better way.
-
-Also consider not having just 3 possible tiles at the 2 locations but 4. Then we would need
-4*4=16 tilelayers to get all conditions. Another downside of this comes with more needed
-locations: Think of more than 2 locations needed to construct a ruleinput. So for 3 locations,
-then each location could have the 3 possibilites, hence you need 3*3*3 = 27 tilelayers. It’s
-not getting better...
 
 =====outputs=====
 The output is straight forward, since only one tile is needed. No randomness is
@@ -410,3 +423,10 @@ Basically it has the same concepts, just other tiles
 | style="border-style: solid; border-width: 0"| regions_output
 |}
 
+==== Adding collision tiles ====
+
+TODO
+
+==== random grass tiles ====
+
+TODO
