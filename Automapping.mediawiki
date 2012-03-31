@@ -109,7 +109,7 @@ Within one rule you can combine the usage of both input and inputnot layers to
 make rules input conditions as accurate as you need or as fuzzy as you need.
 
 
-===definition of outputs
+===definition of outputs===
 ====v0.8 and before====
 Outputs are generally defined by layers whichs name follows this scheme
 
@@ -165,4 +165,69 @@ the rulemap. If you need rules with different properties, you can use multiple
 rulemaps.
 
 ==Examples==
+
+===abstract input layer examples===
+====having multiple input layers with the same name====
+Assume the following 3 tile layers as input, which possible inputs are there in the
+working map?
+
+{| style="border-collapse: separate; border-spacing: 0; border-width: 1px; border-style: solid; border-color: #000; padding: 0"
+|-
+! style="border-style: solid; border-width: 0 1px 1px 0"| tile layer
+! style="border-style: solid; border-width: 0 0 1px 0"| name
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[File:images/Automapping/abstract/12.png|frameless| tiles 1 and 2 ]]
+| style="border-style: solid; border-width: 0"| input_Ground
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[File:images/Automapping/abstract/34.png|frameless| tiles 3 and 4 ]]
+| style="border-style: solid; border-width: 0"| input_Ground
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[File:images/Automapping/abstract/56.png|frameless| tiles 5 and 6 ]]
+| style="border-style: solid; border-width: 0"| input_Ground
+|}
+
+The following parts would be detected as matches for this rule:
+
+{|
+|  [[File:images/Automapping/abstract/12.png|frameless| tiles 1 and 2 ]]   || [[File:images/Automapping/abstract/32.png|frameless| tiles 3 and 2 ]] ||   [[File:images/Automapping/abstract/52.png|frameless| tiles 5 and 2 ]]
+|-
+|  [[File:images/Automapping/abstract/14.png|frameless| tiles 1 and 4 ]]   || [[File:images/Automapping/abstract/34.png|frameless| tiles 3 and 4 ]] ||   [[File:images/Automapping/abstract/54.png|frameless| tiles 5 and 4 ]]
+|-
+|  [[File:images/Automapping/abstract/16.png|frameless| tiles 1 and 6 ]]   || [[File:images/Automapping/abstract/36.png|frameless| tiles 3 and 6 ]] ||   [[File:images/Automapping/abstract/56.png|frameless| tiles 5 and 6 ]]
+|}
+
+
+====input layers using different indexes====
+
+Given the following 3 input tile layers:
+
+{| style="border-collapse: separate; border-spacing: 0; border-width: 1px; border-style: solid; border-color: #000; padding: 0"
+|-
+! style="border-style: solid; border-width: 0 1px 1px 0"| tile layer
+! style="border-style: solid; border-width: 0 0 1px 0"| name
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[File:images/Automapping/abstract/12.png|frameless| tiles 1 and 2 ]]
+| style="border-style: solid; border-width: 0"| input_Ground
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[File:images/Automapping/abstract/34.png|frameless| tiles 3 and 4 ]]
+| style="border-style: solid; border-width: 0"| input_Ground
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[File:images/Automapping/abstract/56.png|frameless| tiles 5 and 6 ]]
+| style="border-style: solid; border-width: 0"| input2_Ground
+|}
+
+The last layer has an index unequal to the other indexes (which are empty)
+All following parts would be recognized as matches within the working map:
+
+{|
+|  [[File:images/Automapping/abstract/12.png|frameless| tiles 1 and 2 ]]   || [[File:images/Automapping/abstract/32.png|frameless| tiles 3 and 2 ]]
+|-
+|  [[File:images/Automapping/abstract/14.png|frameless| tiles 1 and 4 ]]   || [[File:images/Automapping/abstract/34.png|frameless| tiles 3 and 4 ]]
+|-
+|  [[File:images/Automapping/abstract/56.png|frameless| tiles 5 and 6 ]]
+|}
+
+===The Mana World examples===
+
+
 
