@@ -99,7 +99,7 @@ the same index are taken into account for forming one condition. Each of these
 conditions are checked individually.
 
 # index must not contain an underscore.
-# index must not start with ’not’
+# index must not start with 'not'
 # index may be empty.
 
 If there are tiles in the standard input layers one of these tiles must be there to
@@ -119,6 +119,7 @@ Outputs are generally defined by layers whichs name follows this scheme
 That is for example parts of '''Rule_Ground''' will be copied over in the '''Ground''' layer of the working map.
 
 '''random output'''
+
 If you want to have different outputs, you put some different qualifiers before the underscore.
 So '''Rule1_Ground''' and '''Rule2_Ground''' would make a random output into the '''Ground''' layer.
 So you can put different rule outputs in those 2 layers and at Automapping only one of both gets copied over. Of course you can even have more than 2 layers such as '''Rule3_Ground'''. Then one of these three layers will be choosen to be copied over into the '''Ground''' layer.
@@ -256,9 +257,7 @@ In this example we will only implement the shoreline, which has grass in
 southern and water in northern direction.
 
 So basically the meaning we will define in
-the input region is: ''All tiles which are south
-of a water tile and are no water tiles itself,
-will be replaced by a shoreline tile''
+the input region is: ''All tiles which are south of a water tile and are no water tiles itself, will be replaced by a shoreline tile''
 
 {| style="border-collapse: separate; border-spacing: 0; border-width: 1px; border-style: solid; border-color: #000; padding: 0"
 |-
@@ -464,13 +463,13 @@ displaying the base board of the wall has a notch for example.
 ! style="border-style: solid; border-width: 0 0 1px 0"| name
 |-
 | style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/LoneCoder/regions.png|frameless| All input layers have the same name. ]]
-| style="border-style: solid; border-width: 0"| input_Ground
+| style="border-style: solid; border-width: 0"| regions
 |-
 | style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/LoneCoder/input_Ground.png|frameless| The input tile ]]
 | style="border-style: solid; border-width: 0"| input_Ground
 |-
 | style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/LoneCoder/output_Ground.png|frameless| The wall tiles as output. ]]
-| style="border-style: solid; border-width: 0"| input_Ground
+| style="border-style: solid; border-width: 0"| output_Walls
 |}
 
 Hence the region in which this Automapping rule should be defined is of 4 tiles in
@@ -480,9 +479,7 @@ top graphics shows such a region layer.
 
 The input layer has the following meaning:
 
-''If there are 2 vertical adjacent brown tiles
-in the set layer and in the 3x2 tiles above
-here are no brown tiles, this rule matches.''
+''If there are 2 vertical adjacent brown tiles in the set layer and in the 3x2 tiles above here are no brown tiles, this rule matches.''
 
 Only the lowest 2 coordinates contain the brown tile.
 The upper coordinates contains no tile.
