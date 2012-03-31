@@ -423,10 +423,85 @@ Basically it has the same concepts, just other tiles
 | style="border-style: solid; border-width: 0"| regions_output
 |}
 
-==== Adding collision tiles ====
+====Adding collision tiles====
 
 TODO
 
-==== random grass tiles ====
+====random grass tiles====
 
 TODO
+
+===An alternating wall===
+
+This example will demonstrate how a wall
+as a transition between a walkable area and
+the nonwalkable black void can easily be
+setup. As input a dedicated set layer will
+be used.
+
+{|
+|  [[images/Automapping/LoneCoder/desired.png|frameless| Vertically the tiles are alternating. (Every second tile of the base board has a notch) ]]   || [[images/Automapping/TheManaWorld/2/regions_output.png|frameless| The region where the output is. ]]  ||   [[images/Automapping/LoneCoder/setlayer.png|frameless| a dedicated set layer ]]
+|}
+
+
+In my opinion a dedicated set layer is much easier to use for the rough draft,
+but for adding details such as collision information on decorational tiles
+the input should use the decoration.
+
+The structure of the input, output and region layer is very similar to the
+example of the straigt shoreline in The Mana World examples.
+The main difference is the different size. Since the wall contains multiple
+tiles in height, the height of the rulelayers is different as well.
+Vertically the tiles are also
+alternating. As you can see in the following figure, every second tile
+displaying the base board of the wall has a notch for example.
+
+{| style="border-collapse: separate; border-spacing: 0; border-width: 1px; border-style: solid; border-color: #000; padding: 0"
+|-
+! style="border-style: solid; border-width: 0 1px 1px 0"| tile layer
+! style="border-style: solid; border-width: 0 0 1px 0"| name
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/LoneCoder/regions.png|frameless| All input layers have the same name. ]]
+| style="border-style: solid; border-width: 0"| input_Ground
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/LoneCoder/input_Ground.png|frameless| The input tile ]]
+| style="border-style: solid; border-width: 0"| input_Ground
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/LoneCoder/output_Ground.png|frameless| The wall tiles as output. ]]
+| style="border-style: solid; border-width: 0"| input_Ground
+|}
+
+Hence the region in which this Automapping rule should be defined is of 4 tiles in
+height and 2 tile in width. Therefore we need a layer called ''regions'' and
+it will have 8 tiles placed to indicate this region. In the figure the
+top graphics shows such a region layer.
+
+The input layer has the following meaning:
+
+''If there are 2 vertical adjacent brown tiles
+in the set layer and in the 3x2 tiles above
+here are no brown tiles, this rule matches.''
+
+Only the lowest 2 coordinates contain the brown tile.
+The upper coordinates contains no tile.
+(It is not an invisible tile, just no tile at all.)
+The input layer called ''Input_set'' is depicted in the middle of the figure.
+
+The output consists of only one layer as well called ''Output_Walls''.
+It contains the actual wall tiles.
+
+{|
+|  [[images/Automapping/LoneCoder/desired.png|frameless| Vertically the tiles are alternating.  ]]   || [[images/Automapping/TheManaWorld/2/regions_output.png|frameless| The region where the output is. ]]  ||   [[images/Automapping/LoneCoder/firstattempt.png|frameless| A broken version of the rule, ''NoOverlappingRules'' was not yet set. ]]
+|}
+
+When trying to match the input layer to the desired set layer (right picture of
+the figure at the beginning of the example, you will see it matches all
+way long, no matter of the vertical adjustment.
+
+Hence when we use the rule as discussed now, we will get not the desired result,
+but this rule overlaps itself. The overlapping problem is shown in figure above.
+
+Since the overlapping is not desired, we can turn it off by adding a map property
+to the rulemap ''NoOverlappingRules'' and setting it to ''true''
+
+Mind, that the map property applies for all rules on that rule map.
