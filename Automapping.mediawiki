@@ -477,7 +477,56 @@ a collision place is neglected.
 
 ====random grass tiles====
 
-TODO
+In this example we will shuffle all grass tiles, so one grass tiles will be
+replaced with another randomly chosen tile.
+
+As input we will choose all of our grass tiles. This is done by having each tile
+in its own input layer, so each grass tile gets accepted for this rule.
+
+As output we will also put each grass tile into one output layer.
+To make it random the ''index'' of the output layers needs to be
+different for each layer.
+
+
+
+{| style="border-collapse: separate; border-spacing: 0; border-width: 1px; border-style: solid; border-color: #000; padding: 0"
+|-
+! style="border-style: solid; border-width: 0 1px 1px 0"| tile layer
+! style="border-style: solid; border-width: 0 0 1px 0"| name
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/TheManaWorld/5/regions.png|frameless| The regions in which the rules are defined. ]]
+| style="border-style: solid; border-width: 0"| regions
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/TheManaWorld/5/1.png|frameless| The input pattern are all 5 different grass tiles. ]]
+| style="border-style: solid; border-width: 0"| input_Ground
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/TheManaWorld/5/2.png|frameless| The input pattern are all 5 different grass tiles. ]]
+| style="border-style: solid; border-width: 0"| input_Ground
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/TheManaWorld/5/3.png|frameless| The input pattern are all 5 different grass tiles. ]]
+| style="border-style: solid; border-width: 0"| input_Ground
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/TheManaWorld/5/4.png|frameless| The input pattern are all 5 different grass tiles. ]]
+| style="border-style: solid; border-width: 0"| input_Ground
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/TheManaWorld/5/5.png|frameless| The input pattern are all 5 different grass tiles. ]]
+| style="border-style: solid; border-width: 0"| input_Ground
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/TheManaWorld/5/1.png|frameless| The output pattern is choosen randomly from all 5 different grass tiles. ]]
+| style="border-style: solid; border-width: 0"| output_1Ground
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/TheManaWorld/5/2.png|frameless| The output pattern is choosen randomly from all 5 different grass tiles. ]]
+| style="border-style: solid; border-width: 0"| output_2Ground
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/TheManaWorld/5/3.png|frameless| The output pattern is choosen randomly from all 5 different grass tiles. ]]
+| style="border-style: solid; border-width: 0"| output_3Ground
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/TheManaWorld/5/4.png|frameless| The output pattern is choosen randomly from all 5 different grass tiles. ]]
+| style="border-style: solid; border-width: 0"| output_4Ground
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/TheManaWorld/5/5.png|frameless| The output pattern is choosen randomly from all 5 different grass tiles. ]]
+| style="border-style: solid; border-width: 0"| output_5Ground
+|}
 
 ===An alternating wall===
 
