@@ -426,7 +426,54 @@ Basically it has the same concepts, just other tiles
 
 ====Adding collision tiles====
 
-TODO
+The Mana World uses an extra tile layer called ''Collision'' to have information
+about whether a player is able to walk at certain tiles or if it is not.
+That layer is invisible to the player, but the game engine parses it, whether
+there is a tile or there is no tile.
+
+So we need to decide for each position if a player can walk there and
+put a tile into the ''Collision'' layer if it is unwalkable.
+
+As ''input'' layer we will parse the ''Ground'' layer and put collision
+tiles where the player should not walk.
+
+Actually this task is a bunch of rules, but each rule itself is very easy:
+
+{| style="border-collapse: separate; border-spacing: 0; border-width: 1px; border-style: solid; border-color: #000; padding: 0"
+|-
+! style="border-style: solid; border-width: 0 1px 1px 0"| tile layer
+! style="border-style: solid; border-width: 0 0 1px 0"| name
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/TheManaWorld/4/regions.png|frameless| The regions in which the rules are defined. ]]
+| style="border-style: solid; border-width: 0"| regions
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/TheManaWorld/4/input_Ground.png|frameless| The input pattern in the ''Ground'' tile layer. ]]
+| style="border-style: solid; border-width: 0"| input_Ground
+|-
+| style="border-style: solid; border-width: 0 1px 0 0"| [[images/Automapping/TheManaWorld/4/output_Collision.png|frameless| This pattern is copied into the ''Collision'' tile layer. ]]
+| style="border-style: solid; border-width: 0"| output_Collision
+|}
+
+In the above ''regions'' layer we have 14 different rules, because there
+are 14 incoherent regions in the ''regions'' layer.
+That's 9 different water tiles, which should be unwalkable and 5 different
+grass tiles which will be placed randomly in the next example.
+
+As input we will have one of all the used tiles and as output there is
+either a tile in the ''Collision'' layer or not.
+
+'''Do we need the rules with clean output?'''
+No, it is not needed for one run of Automapping.
+But if you are designing a map, you will likely add areas with collision
+and then remove some parts of it again and so on.
+
+So we need to also remove the collision tiles from positions, which are
+not marked by a collision any more.
+This can be done by adding the map property ''DeleteTiles'' and setting
+it to ''yes'' or ''true''. Then all the parts in the ''Collision'' layer
+will be erased before the Automapping takes place, so the collision tiles
+are only placed at real unwalkable tiles and the history if there has been
+a collision place is neglected.
 
 ====random grass tiles====
 
