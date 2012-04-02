@@ -154,9 +154,13 @@ If you are compiling tiled from scratch the tool is found in the
 in '''/bin/''' folder.
 
 The changes for conversion are only layer renaming:
+
 Previous '''RuleRegion''' will be named '''regions'''
+
 Previous '''RuleSet''' will be named '''input_set'''
+
 Previous '''RuleNotSet''' will be named '''inputnot_set'''
+
 Previous '''Rule_*''' will be named '''output_*'''
 
 ==Examples==
