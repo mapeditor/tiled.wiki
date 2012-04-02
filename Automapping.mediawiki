@@ -17,13 +17,11 @@ So the goal of Automapping is that you only need to draw within one layer and ev
 
 ==external links==
 
-[http://www.youtube.com/watch?v=n26p2rvDUJk Automapping explained(Youtube) for tiled version 0.8 and below]
-
 [http://www.youtube.com/watch?v=UUi0lD1pxyQ Automapping explained(Youtube) for tiled version 0.9 and later]
 
 [https://github.com/stefanbeller/tiled_examples Examples on Automapping] [https://github.com/stefanbeller/tiled_examples/zipball/master as zip file]
 
-[https://github.com/stefanbeller/tiled_examples/zipball/v0.8andbefore An older version for tiled version 0.8 and before]
+<Add your link here>
 
 ==Description==
 The Automapping feature is looking for a text file called 'rules.txt' in the folder where the current map is located.
