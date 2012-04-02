@@ -30,9 +30,9 @@ The Automapping feature is looking for a text file called 'rules.txt' in the fol
 Each line in this text file is either
 * a path to a '''rulefile'''
 * or a path to another textfile which has the same syntax (i.e. in another directory)
-* or is a comment which is indecated by '''#''' or '''//'''
+* or is a comment which is indicated by '''#''' or '''//'''
 
-A rulefile is a standard map file, which can be read and written by tiled (*.tmx).
+A '''rulefile''' is a standard map file, which can be read and written by tiled (*.tmx).
 In one rulefile there can be defined multiple rules.
 
 An automapping '''rulefile''' consists of 4 major parts:
@@ -62,7 +62,7 @@ the regions are adjacent (coherent) then both regions are interpreted as one rul
 
 Of course multiple rules are possible in one rulemap. If you want to have the rules
 applied in a certain sequence, you should use multiple '''rulefiles''' and define the
-sequence within the rules.txt file.
+sequence within the '''rules.txt''' file.
 As of now there also is a certain sequence within one rulemapfile. Generally
 speaking the regions with small y value come first. If there are regions at the same
 y value, then the x value is taken into account. On orthogonal maps this ordering
@@ -76,13 +76,16 @@ use different rulemaps and order these in the rules.txt
 
 Inputs are generally defined by tilelayers whichs name follows this scheme
 
-'''input[not][''index'']_''name'''''
+'''input[not][index]_name'''
 
-whereas the [not] and [''index''] are optional.
+whereas the '''[not]''' and '''[index]''' are optional. After the first
+underscore there will be the name of the input layer. The input layer name
+can of course include more underscores.
 
-The '''''name''''' determines which layer on the working map is examined. So for
+The '''name''' determines which layer on the working map is examined. So for
 example the layer ''input_Ground'' will check the layer called ''Ground'' in the
-working map for this rule.
+working map for this rule. ''input_test_case'' will check the layer ''test_case''
+in the working map for this rule.
 
 Multiple layers having the same name and index is explicitly allowed and is
 intended. Having multiple layers of the same name and index , will allow you
@@ -93,7 +96,7 @@ the same index are taken into account for forming one condition. Each of these
 conditions are checked individually.
 
 # index must not contain an underscore.
-# index must not start with 'not'
+# index must not start with ''not''
 # index may be empty.
 
 If there are tiles in the standard input layers one of these tiles must be there to
@@ -108,11 +111,12 @@ make rules input conditions as accurate as you need or as fuzzy as you need.
 
 Outputs are generally defined by layers whichs name follows this scheme
 
-'''output[''index'']_''name'''''
+'''output[index]_name'''
 
 which is very similar to the input section. At first there must be the word output.
-Then optionally an ''index'' may occur. After the first underscore there will be the
-name of the target layer.
+Then optionally an '''[index]''' may occur. After the first underscore there will be the
+name of the target layer. The target layer name can of course include more underscores.
+
 All layers of the same index are treated as one possible output. So the intention
 of indexes in the outputs of rules is only used for random output.
 
@@ -141,6 +145,19 @@ mation to a '''rulefile''':
 These properties are map wide, meaning it applies to all rules which are part of
 the rulemap. If you need rules with different properties, you can use multiple
 rulemaps.
+
+==Converting rules from 0.8 and below==
+There is a tool '''automappingconverter''' along in your distribution to
+convert the rules created for previous versions of tiled to version 0.9 and later.
+
+If you are compiling tiled from scratch the tool is found in the
+in '''/bin/''' folder.
+
+The changes for conversion are only layer renaming:
+Previous '''RuleRegion''' will be named '''regions'''
+Previous '''RuleSet''' will be named '''input_set'''
+Previous '''RuleNotSet''' will be named '''inputnot_set'''
+Previous '''Rule_*''' will be named '''output_*'''
 
 ==Examples==
 All of the examples are for version 0.9 and later.
@@ -463,7 +480,9 @@ As output we will also put each grass tile into one output layer.
 To make it random the ''index'' of the output layers needs to be
 different for each layer.
 
-
+The following rule might look always the same, but there are different grass tiles.
+Each grass tile is in both in one of the input and the output layers.
+(The order of the layers doesn't matter.)
 
 {| style="border-collapse: separate; border-spacing: 0; border-width: 1px; border-style: solid; border-color: #000; padding: 0"
 |-

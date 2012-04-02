@@ -1,6 +1,6 @@
 ==What is AutoMapping?==
 
-It is automatic mapping. Automatic explains this way: It delivers you a rule based support to automatically setup some layers, most often some standard ground layers. 
+It is automatic mapping. Automatic explains this way: It delivers you a rule based support to automatically setup some layers, most often some standard ground layers.
 So the goal of AutoMapping is, that you only need to draw within one layer and everything else is setup for you. This brings some advantages:
 * '''working speed''' - you need less time to setup a map.
 * '''less errors''' - the main reason is to reduce the error rate. If you have setup the rules properly, there is no hidden error.
@@ -9,8 +9,7 @@ So the goal of AutoMapping is, that you only need to draw within one layer and e
 
 [http://www.youtube.com/watch?v=n26p2rvDUJk Automapping explained(Youtube)]
 
-[https://github.com/stefanbeller/tiled_examples Examples on Automapping] [https://github.com/stefanbeller/tiled_examples/zipball/master as zip file]
-
+[https://github.com/stefanbeller/tiled_examples/zipball/v0.8andbefore A zipball containing examples]
 
 ==How does it roughly work?==
 
@@ -50,7 +49,7 @@ So '''Rule1_Ground''' and '''Rule2_Ground''' would make a random output into the
 So you can put different rule outputs in those 2 layers and at Automapping only one of both gets copied over. Of course you can even have more than 2 layers such as '''Rule3_Ground'''. Then one of these three layers will be choosen to be copied over into the '''Ground''' layer.
 
 Putting different qualifiers works also across different layers. Assume we still have '''Rule1_Ground''' and '''Rule2_Ground'''. This produces random output into the '''Ground''' layer. Maybe in another layer
-such as in the '''Collision''' layer different output is also required, which matches the outputs given in the '''Ground''' layer. So just use the same qualifiers to describe the different outputs to get the expected behavior. When having the layers '''Rule1_Collision''' and '''Rule2_Collision''', Automapping will 
+such as in the '''Collision''' layer different output is also required, which matches the outputs given in the '''Ground''' layer. So just use the same qualifiers to describe the different outputs to get the expected behavior. When having the layers '''Rule1_Collision''' and '''Rule2_Collision''', Automapping will
 output '''Rule1_Collision''' to the '''Collision''' layer if '''Rule1_Ground''' is output to '''Ground'''.
 If '''Rule2_Ground''' is used, also '''Rule2_Collision''' will be used, since the qualifier ("2") is the same.
 
