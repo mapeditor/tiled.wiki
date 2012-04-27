@@ -11,6 +11,10 @@
 
 * The [Lime extension](http://justaddli.me/) by Graham Ranson adds support for TMX maps and physics to Corona
 
+### Unity 3D
+
+* The [Tiled Tilemaps](http://karnakgames.com/wp/unity-tiled-tilemaps/) library by Karnak Games adds support for Orthogonal TMX maps to Unity, with automatic collision detection.
+
 ### Microsoft XNA/.NET
 
 * [XNA TiledLib](http://tiledlib.codeplex.com/) by Nick Gravelyn and Jesse Chounard loads TMX maps
