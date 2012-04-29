@@ -33,8 +33,8 @@ Can contain: properties (since 0.8.0), image, tile
 * <i>id:</i> Used by some versions of Tiled Java. Deprecated and unsupported by Tiled Qt.
 * <b>source:</b> The reference to the tileset image file (Tiled supports most common image formats).
 * <b>trans:</b> Defines a specific color that is treated as transparent (example value: "FF00FF" for magenta).
-* <b>width:</b> The image width in pixels
-* <b>height:</b> The image height in pixels
+* <b>width:</b> The image width in pixels (optional, used for tile index correction when the image changes)
+* <b>height:</b> The image height in pixels (optional)
 
 As of the current version of Tiled Qt, each tileset has a single image associated with it, which is cut into smaller tiles based on the attributes defined on the tileset element. Later versions may add support for adding multiple images to a single tileset, as is possible in Tiled Java.
 
