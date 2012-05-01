@@ -24,7 +24,7 @@ As the last command shows, this not only gives you a local copy of the source co
 
 ### Install Qt SDK
 
-Now, to compile this project you'll need a compiler set up and the Qt development libraries installed. An easy to use development environment would also be nice. The [Qt SDK](http://qt.nokia.com/downloads) combines all these things (though on Linux and Mac, you'll have to install the compiler yourself). If you already have the Qt development libraries installed (or prefer to install those of your favourite Linux distribution), you can also get just the [Qt Creator](http://qt.nokia.com/downloads) IDE (links at the bottom).
+Now, to compile this project you'll need a compiler set up and the Qt development libraries installed. An easy to use development environment would also be nice. The [Qt SDK](http://qt.nokia.com/downloads) combines all these things (though on Linux and Mac, you'll have to install the compiler yourself). If you already have the Qt development libraries installed (or prefer to install those of your favourite Linux distribution), you can also get just the [Qt Creator](http://qt.nokia.com/downloads) IDE (left at the bottom).
 
 Apart from the Qt SDK, Tiled also depends directly on [zlib](http://zlib.net/) for supporting compression. On Debian and Ubuntu, zlib can be installed as follows:
 
