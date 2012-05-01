@@ -57,7 +57,7 @@ A free software action roleplaying engine. Uses maps in isometric projection.
 ## Stendhal
 
 Stendhal is a free 2D MMORPG in Java. Supports the Tiled map format natively.
-[[images/Stendhal.png|frame|width=200px]]
+[[http://stendhalgame.org/wiki/images/6/65/Fado_fairies.png|frame|width=200px]]
 
 * **Website:** http://arianne.sourceforge.net/game/stendhal.html
 * **Video:** http://www.youtube.com/watch?v=795oXixve64
