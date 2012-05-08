@@ -26,6 +26,7 @@
 
 * [Pygame map loader](http://www.pygame.org/project/1158/) by dr0id
 * [PyTMX](https://github.com/bitcraft/PyTMX) by Leif Theden (bitcraft)
+* [tmx.py](https://bitbucket.org/r1chardj0n3s/pygame-tutorial/src/a383dd24790d/tmx.py) by Richard Jones, from his 2012 PyCon 'Introduction to Game Development' [talk](http://pyvideo.org/video/615/introduction-to-game-development).
 
 ### AndEngine
 
