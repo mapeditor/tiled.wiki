@@ -1,67 +1,59 @@
-### Android-java
+### AndEngine
+* [AndEngine](http://www.andengine.org/) by Nicolas Gramlich supports [rendering TMX maps](http://www.andengine.org/blog/2010/07/andengine-tiledmaps-in-the-tmx-format/)
 
+### Android-java
 * [libtiled-java port](http://bci.im/devnewton/fossils/libtiled-android/home) is a port of the libtiled-java
  to be used on Android phones.
 
-### cocos2d-iphone
+### C++
+* C++/Qt based libtiled, used by Tiled itself and included at `src/libtiled` (BSD)
+* [C++/TinyXML based loader](http://usefulgamedev.weebly.com/c-tiled-map-loader.html) example by Rohin Knight (limited functionality)
+* [C++/TinyXML based tmx-parser](http://code.google.com/p/tmx-parser/) by KonoM (BSD)
+* [C++/Boost](http://www.catnapgames.com/blog/2011/10/10/simple-tmx-tilemap-parser.html) by Tomas Andrle (limited functionality, single cpp file)
 
+### cocos2d
+* [tiled2cocos](http://bitbucket.org/maikg/tiled2cocos/src/) converts TMX files to a [cocos2d](http://cocos2d.org/) MapLayer
+
+### cocos2d-iphone
 * [cocos2d-iphone](http://www.cocos2d-iphone.org/) supports loading TMX maps through [CCTMXTiledMap](http://www.cocos2d-iphone.org/api-ref/1.0.0/interface_c_c_t_m_x_tiled_map.html)
 
 ### Corona SDK
-
 * The [Lime extension](http://justaddli.me/) by Graham Ranson adds support for TMX maps and physics to Corona
 
-### Unity 3D
+### Eclipse 
+* [eclipse-tiled-mapper](http://code.google.com/p/eclipse-tiled-mapper/downloads/list) Eclipse plugin aimed to provide TMX editing support. [Source](http://code.google.com/p/eclipse-tiled-mapper/source/checkout)
 
-* The [Tiled Tilemaps](http://karnakgames.com/wp/unity-tiled-tilemaps/) library by Karnak Games adds support for Orthogonal TMX maps to Unity, with automatic collision detection.
+### Flash/Flixel
+* Lithander demonstrated his [Flash TMX parser combined with Flixel rendering](http://blog.pixelpracht.net/?p=59) (a [FlashPunk version](http://flashpunk.net/forums/index.php?topic=2654.0) is also available) 
+
+### Game Maker
+* [Tiled2GM Converter](http://j2h.ru/tiled2gm-eng) by Dmi7ry
+
+### HTML5
+* [melonJS](http://www.melonjs.org) A lightweight HTML5 game engine
+* [sprite.js](https://github.com/batiste/sprite.js) A game framework for image sprites.
+* [chesterGL](https://github.com/funkaster/ChesterGL) A simple WebGL/canvas game library
+
+### Java
+* A library for loading TMX files is included with Tiled at `util/java/libtiled-java`.
+
+### LÖVE / Lua
+* [Advanced Tiled Loader](https://github.com/Kadoba/Advanced-Tiled-Loader) TMX loader for the LÖVE (Love2d) game framework.
 
 ### Microsoft XNA/.NET
-
 * [XNA TiledLib](http://tiledlib.codeplex.com/) by Nick Gravelyn and Jesse Chounard loads TMX maps
 * [XNA map loader](http://www.nerdculture.org/2009/07/14/tiled-maps-for-xna-full-support-for-the-tiled-map-xml-specification/) by Kevin Gadd, extended by Stephen Belanger
 * [TiledMax](http://tiledmax.xpod.be/) by Aimee Bailey, a .NET library for parsing TMX maps without dependencies on Windows or XNA 
 * [FlatRedBall Engine TMXGlue tool](http://www.flatredball.com/frb/docs/index.php?title=Kain%27s_Tavern#Tiled_Map_Editor.2C_TMX.2C_Glue_and_you.) by Domenic Datti loads TMX maps into the FlatRedBall engine, complete with node networks, pathfinding, and shapecollection support via object layers.
 
 ### Python/Pygame
-
 * [Pygame map loader](http://www.pygame.org/project/1158/) by dr0id
 * [PyTMX](https://github.com/bitcraft/PyTMX) by Leif Theden (bitcraft)
 * [tmx.py](https://bitbucket.org/r1chardj0n3s/pygame-tutorial/src/a383dd24790d/tmx.py) by Richard Jones, from his 2012 PyCon 'Introduction to Game Development' [talk](http://pyvideo.org/video/615/introduction-to-game-development).
 
-### AndEngine
-
-* [AndEngine](http://www.andengine.org/) by Nicolas Gramlich supports [rendering TMX maps](http://www.andengine.org/blog/2010/07/andengine-tiledmaps-in-the-tmx-format/)
-
 ### Slick2D
-
 * [Slick2D](http://slick.cokeandcode.com/) supports loading TMX maps with the [org.newdawn.slick.tiled](http://slick.cokeandcode.com/javadoc/org/newdawn/slick/tiled/package-summary.html) package.
 
-### cocos2d
+### Unity 3D
+* The [Tiled Tilemaps](http://karnakgames.com/wp/unity-tiled-tilemaps/) library by Karnak Games adds support for Orthogonal TMX maps to Unity, with automatic collision detection.
 
-* [tiled2cocos](http://bitbucket.org/maikg/tiled2cocos/src/) converts TMX files to a [cocos2d](http://cocos2d.org/) MapLayer
-
-### Flash/Flixel
-
-* Lithander demonstrated his [Flash TMX parser combined with Flixel rendering](http://blog.pixelpracht.net/?p=59) (a [FlashPunk version](http://flashpunk.net/forums/index.php?topic=2654.0) is also available) 
-
-### C++
-
-* C++/Qt based libtiled, used by Tiled itself and included at `src/libtiled` (BSD)
-* [C++/TinyXML based loader](http://usefulgamedev.weebly.com/c-tiled-map-loader.html) example by Rohin Knight (limited functionality)
-* [C++/TinyXML based tmx-parser](http://code.google.com/p/tmx-parser/) by KonoM (BSD)
-* [C++/Boost](http://www.catnapgames.com/blog/2011/10/10/simple-tmx-tilemap-parser.html) by Tomas Andrle (limited functionality, single cpp file)
-
-### HTML 5
-* [melonJS](http://www.melonjs.org) A lightweight HTML5 game engine
-* [sprite.js](https://github.com/batiste/sprite.js) A game framework for image sprites.
-* [chesterGL](https://github.com/funkaster/ChesterGL) A simple WebGL/canvas game library
-
-### Java
-
-* A library for loading TMX files is included with Tiled at `util/java/libtiled-java`.
-
-### Eclipse 
-* [eclipse-tiled-mapper](http://code.google.com/p/eclipse-tiled-mapper/downloads/list) Eclipse plugin aimed to provide TMX editing support. [Source](http://code.google.com/p/eclipse-tiled-mapper/source/checkout)
-
-### LÖVE / Lua
-* [Advanced Tiled Loader](https://github.com/Kadoba/Advanced-Tiled-Loader) TMX loader for the LÖVE (Love2d) game framework.
