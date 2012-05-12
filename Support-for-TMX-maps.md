@@ -29,6 +29,9 @@
 ### Game Maker
 * [Tiled2GM Converter](http://j2h.ru/tiled2gm-eng) by Dmi7ry
 
+### Haskell
+* [htiled](http://hackage.haskell.org/package/htiled) by [Christian Rødli Amble](https://github.com/chrra).
+
 ### HTML5
 * [melonJS](http://www.melonjs.org) A lightweight HTML5 game engine
 * [sprite.js](https://github.com/batiste/sprite.js) A game framework for image sprites.
@@ -56,4 +59,3 @@
 
 ### Unity 3D
 * The [Tiled Tilemaps](http://karnakgames.com/wp/unity-tiled-tilemaps/) library by Karnak Games adds support for Orthogonal TMX maps to Unity, with automatic collision detection.
-
