@@ -4,7 +4,7 @@ If you already know a bit of C++, contributing to the Qt version of Tiled is not
 
 ### Install Git
 
-Installing Git is going to be a bit different depending on your operating system. If you go to the [Git download page](http://git-scm.com/download), you should be able to find the appropriate link (for Windows I'd recommend the msysGit version over Cygwin).
+Installing Git is going to be a bit different depending on your operating system. If you go to the [Git download page](http://git-scm.com/download), you should be able to find the appropriate link.
 
 ### Checking out Tiled
 
