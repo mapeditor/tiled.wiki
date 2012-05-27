@@ -151,6 +151,7 @@ Can contain: properties, object
 * <b>width:</b> The width of the object in pixels.
 * <b>height:</b> The height of the object in pixels.
 * <b>gid:</b> An reference to a tile (optional).
+* <b>visible:</b> Whether the object is shown (1) or hidden (0). Defaults to 1.
 
 While tile layers are very suitable for anything repetitive aligned to the tile grid, sometimes you want to annotate your map with other information, not necessarily aligned to the grid. Hence the objects have their coordinates and size in pixels, but you can still easily align that to the grid when you want to.
 
