@@ -60,5 +60,8 @@
 ### Slick2D
 * [Slick2D](http://slick.cokeandcode.com/) supports loading TMX maps with the [org.newdawn.slick.tiled](http://slick.cokeandcode.com/javadoc/org/newdawn/slick/tiled/package-summary.html) package.
 
+### TERRA Engine (Delphi/Pascal)
+* [TERRA Engine](http://pascalgameengine.com/) supports loading and rendering of TMX maps.
+
 ### Unity 3D
 * The [Tiled Tilemaps](http://karnakgames.com/wp/unity-tiled-tilemaps/) library by Karnak Games adds support for Orthogonal TMX maps to Unity, with automatic collision detection.
