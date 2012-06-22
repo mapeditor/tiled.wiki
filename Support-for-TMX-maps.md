@@ -4,6 +4,7 @@
 ### Android-java
 * [libtiled-java port](http://bci.im/devnewton/fossils/libtiled-android/home) is a port of the libtiled-java
  to be used on Android phones.
+* [AndroidTMXLoader](https://github.com/davidmi/Android-TMX-Loader) loads TMX data into an object and renders to an Android bitmap (limited functionality)
 
 ### C++
 * C++/Qt based libtiled, used by Tiled itself and included at `src/libtiled` (BSD)
