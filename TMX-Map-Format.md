@@ -148,8 +148,8 @@ Can contain: properties, object
 * <b>type:</b> The type of the object. An arbitrary string.
 * <b>x:</b> The x coordinate of the object in pixels.
 * <b>y:</b> The y coordinate of the object in pixels.
-* <b>width:</b> The width of the object in pixels.
-* <b>height:</b> The height of the object in pixels.
+* <b>width:</b> The width of the object in pixels (defaults to 0).
+* <b>height:</b> The height of the object in pixels (defaults to 0).
 * <b>gid:</b> An reference to a tile (optional).
 * <b>visible:</b> Whether the object is shown (1) or hidden (0). Defaults to 1.
 
