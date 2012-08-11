@@ -6,13 +6,13 @@ On Mac, replace Ctrl with the Command key.
 
 === General ===
 
-* '''Right Click on Tile''' - Copies tile to Stamp Brush.
-* '''Ctrl + MouseWheel''' - Zoom In/Out on TileSet and Map
-* '''Ctrl + Plus/Minus''' - Zoom In/Out on Map
-* '''Ctrl + 0''' - Zoom to Standardsize on Map
-* '''Ctrl + Object Resize''' - Snaps to the Tile Grid.
-* '''Ctrl + Object Move''' - Snaps to the Tile Grid.
-* '''Middle Click''' or '''space bar''' - Hold to reposition the Tile Map.
+* '''Right Click on Tile''' - Copies tile to Stamp Brush (drag to copy larger areas).
+* '''Ctrl + MouseWheel''' - Zoom in/out on tileset and map
+* '''Ctrl + Plus/Minus''' - Zoom in/out on map
+* '''Ctrl + 0''' - Zoom to standard size on map
+* '''Ctrl + Object Resize''' - Snaps to the tile grid.
+* '''Ctrl + Object Move''' - Snaps to the tile grid.
+* '''Middle Click''' or '''space bar''' - Hold to reposition the tile map.
 * '''F5''' - Run the [[Using Commands|default command]]
 * '''Ctrl + C''' - Copy
 * '''Ctrl + V''' - Paste
@@ -36,6 +36,7 @@ On Mac, replace Ctrl with the Command key.
 * '''Ctrl + W''' - Close current document
 * '''Ctrl + Shift + W''' - Close all documents
 * '''Ctrl + E''' - Export current document
+* '''Ctrl + T''' - Force-reload all tilesets used by the current map (mainly useful when not using the automatic reloading) (on master)
 
 === When a tile layer is selected ===
 
@@ -43,8 +44,8 @@ On Mac, replace Ctrl with the Command key.
 * '''F''' - Activate Bucket Fill tool
 * '''E''' - Activate Eraser tool
 * '''R''' - Activate Rectangular Select tool
-* '''Ctrl + 1..9''' - Store current tile selection (Similar to '''Ctrl + C''')
-* '''1..9''' recall the previous selection (Similar to '''Ctrl + V''')
+* '''Ctrl + 1..9''' - Store current tile selection (similar to '''Ctrl + C''')
+* '''1..9''' recall the previous selection (similar to '''Ctrl + V''')
 
 === When an object layer is selected ===
 
