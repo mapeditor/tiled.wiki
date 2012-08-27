@@ -1,5 +1,6 @@
 ### AndEngine
 * [AndEngine](http://www.andengine.org/) by Nicolas Gramlich supports [rendering TMX maps](http://www.andengine.org/blog/2010/07/andengine-tiledmaps-in-the-tmx-format/)
+* [Isometric Support](https://github.com/Niffy/AndEngineTMXTiledMapExtension/tree/isometric) isometric support by Niffy isometric branch. 
 
 ### Android-java
 * [libtiled-java port](http://bci.im/devnewton/fossils/libtiled-android/home) is a port of the libtiled-java
