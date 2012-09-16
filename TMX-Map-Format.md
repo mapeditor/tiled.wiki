@@ -25,7 +25,14 @@ Can contain: properties, tileset, layer, objectgroup
 * <b>spacing:</b> The spacing in pixels between the tiles in this tileset (applies to the tileset image).
 * <b>margin:</b> The margin around the tiles in this tileset (applies to the tileset image).
 
-Can contain: properties (since 0.8.0), image, tile
+Can contain: tileoffset (since 0.8.0), properties (since 0.8.0), image, tile
+
+### \<tileoffset>####
+
+* <b>x:</b> Horizontal offset in pixels 
+* <b>y:</b> Vertical offset in pixels (positive is down)
+
+This element is used to specify an offset in pixels, to be applied when drawing a tile from the related tileset. When not present, no offset is applied.
 
 ### \<image> ####
 
