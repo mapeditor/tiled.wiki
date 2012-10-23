@@ -44,7 +44,7 @@
 * A library for loading TMX files is included with Tiled at `util/java/libtiled-java`.
 
 ### Vala
-* [Hmwd](https://github.com/JumpLink/HMWorld-Data) A library to load and handle spritesets (own format) and orthogonal TMX maps. 
+* [librpg](https://github.com/JumpLink/librpg) A library to load and handle spritesets (own format) and orthogonal TMX maps. 
 
 ### LÖVE / Lua
 * [Advanced Tiled Loader](https://github.com/Kadoba/Advanced-Tiled-Loader) TMX loader for the LÖVE (Love2d) game framework.
