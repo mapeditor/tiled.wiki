@@ -43,9 +43,7 @@
 
 ### Java
 * A library for loading TMX files is included with Tiled at `util/java/libtiled-java`.
-
-### Vala
-* [librpg](https://github.com/JumpLink/librpg) A library to load and handle spritesets (own format) and orthogonal TMX maps. 
+* [libgdx](http://libgdx.badlogicgames.com/), a Java-based Android/desktop/HTML5 game library, [provides](http://code.google.com/p/libgdx/wiki/GraphicsTileMaps) a packer, loader and renderer for TMX maps
 
 ### LÖVE / Lua
 * [Advanced Tiled Loader](https://github.com/Kadoba/Advanced-Tiled-Loader) TMX loader for the LÖVE (Love2d) game framework.
@@ -77,3 +75,6 @@
 * [Tiled Tilemaps](http://karnakgames.com/wp/unity-tiled-tilemaps/) library by Karnak Games adds support for Orthogonal TMX maps to Unity, with automatic collision detection.
 * [Orthello Pro](http://www.wyrmtale.com/products/unity3d-components/orthello-pro) (2D framework) offers [Tiled map support](http://www.wyrmtale.com/orthello-pro/tilemaps).
 * [UniTMX](https://bitbucket.org/PolCPP/unitmx/overview) imports TMX files into a mesh.
+
+### Vala
+* [librpg](https://github.com/JumpLink/librpg) A library to load and handle spritesets (own format) and orthogonal TMX maps. 
