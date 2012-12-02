@@ -25,7 +25,7 @@ As the last command shows, this not only gives you a local copy of the source co
 ### Install a C++ compiler
 
 * On Linux, make sure `g++` is installed.
-* On Windows, I'd recommend installing [Visual Studio 2010 Express](https://www.microsoft.com/visualstudio/eng/products/visual-studio-2010-express).
+* On Windows, I'd recommend installing [Visual C++ 2010 Express](https://www.microsoft.com/visualstudio/eng/products/visual-studio-2010-express).
 * On MacOS X, I believe you need to install Xcode.
 
 ### Install the Qt Libraries and Qt Creator
