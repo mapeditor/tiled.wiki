@@ -1,4 +1,4 @@
-If you already know a bit of C++, contributing to the Qt version of Tiled is not hard! All you need to do is learn how to use the [Git version control system](http://git-scm.com/) and the [Qt application framework](http://qt.nokia.com/). But you can do either as you go along.
+If you already know a bit of C++, contributing to the Qt version of Tiled is not hard! All you need to do is learn how to use the [Git version control system](http://git-scm.com/) and the [Qt application framework](http://qt-project.org/). But you can do either as you go along.
 
 ## Checking Out the Source Using Git
 
@@ -22,11 +22,19 @@ As the last command shows, this not only gives you a local copy of the source co
 
 ## Getting Started with Development
 
-### Install Qt SDK
+### Install a C++ compiler
 
-Now, to compile this project you'll need a compiler set up and the Qt development libraries installed. An easy to use development environment would also be nice. The [Qt SDK](http://qt.nokia.com/downloads) combines all these things (though on Linux and Mac, you'll have to install the compiler yourself). If you already have the Qt development libraries installed (or prefer to install those of your favourite Linux distribution), you can also get just the [Qt Creator](http://qt.nokia.com/downloads) IDE (left at the bottom).
+* On Linux, make sure `g++` is installed.
+* On Windows, I'd recommend installing [Visual Studio 2010 Express](https://www.microsoft.com/visualstudio/eng/products/visual-studio-2010-express).
+* On MacOS X, I believe you need to install Xcode.
 
-Apart from the Qt SDK, Tiled also depends directly on [zlib](http://zlib.net/) for supporting compression. On Debian and Ubuntu, zlib can be installed as follows:
+### Install the Qt Libraries and Qt Creator
+
+Get the Qt libraries from http://qt-project.org/downloads matching your operating system and compiler. If you're on Windows, avoid Qt 5 since Tiled currently does not compile against it.
+
+Scroll down on the above page and download Qt Creator as well. It provides an easy way to compile & run Tiled, as well as being a powerful IDE for making changes to Tiled.
+
+Tiled also depends directly on [zlib](http://zlib.net/) for supporting compression. On Debian and Ubuntu, zlib can be installed as follows:
 
 ```
 $ sudo apt-get install zlib1g-dev
@@ -35,9 +43,9 @@ On Windows no additional action is required, since the necessary header files ar
 
 ### Compile and Run
 
-Once you have a compiler, the Qt development libraries installed and Qt Creator installed, you should be able to just open tiled.pro in Qt Creator. You can then press the Run button to have it compile and run the application.
+Once you have a compiler, the Qt libraries and Qt Creator installed, you should be able to just open tiled.pro in Qt Creator. If Qt Creator did not auto-detect your Qt libraries, set those up in the preferences (under Build & Run -> Qt Versions, and then set up a Kit for it and add this kit in the 'Projects' mode). Then, make sure the run target is set to 'tiled' and not one of the other applications shipping with Tiled. Finally you can press the Run button to have it compile and run the application.
 
-If you don't like IDEs and prefer to stick with the command line and, quite possibly, [vim](http://www.vim.org/), you'll find that you can compile and run Tiled using the following commands:
+If you don't like IDEs and prefer to stick with the command line, you'll find that you can compile and run Tiled using the following commands:
 
 ```
 $ qmake        # Generate the Makefiles
@@ -51,7 +59,7 @@ Note that Tiled Qt uses Qt 4. If you have both Qt 3 and Qt 4 installed, the qmak
 
 ### Edit Code and Commit
 
-Edit the code using your favourite editor. While you're at it, always feel free to ask questions on the mailing list or on the IRC channel, see the relevant links on [the website](http://mapeditor.org/).
+Edit the code using your favourite editor. While you're at it, always feel free to ask questions on the mailing list or on the IRC channel, see the relevant links on [the website](http://www.mapeditor.org/).
 
 Once you think your change is ready, you need to create a commit. Before you create your first commit, you should tell Git who you are. You can do so as follows:
 
@@ -98,7 +106,7 @@ Note that in this case, you could also have done this instead of adding all file
 $ git add -A
 ```
 
-However, this is a bit dangereous, since it adds all files unknown to git, which may include files you don't want to add to version control. Read the output of <code>git status</code> carefully before doing something like that. A safer way would have been:
+However, this is a bit dangerous, since it adds all files unknown to git, which may include files you don't want to add to version control. Read the output of <code>git status</code> carefully before doing something like that. A safer way would have been:
 
 ```
 $ git add src/smartbrush.{cpp,h}
