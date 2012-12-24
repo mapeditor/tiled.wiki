@@ -40,6 +40,7 @@
 * [chesterGL](https://github.com/funkaster/ChesterGL) A simple WebGL/canvas game library
 * [KineticJs-Ext](https://github.com/Wappworks/kineticjs-ext) A multi-canvas based game rendering library
 * [Canvas Engine](http://canvasengine.net) A framework to create video games in HTML5 Canvas
+* [TMXjs](https://github.com/cdmckay/tmxjs) A JavaScript, jQuery and RequireJS-based TMX (Tile Map XML) parser and renderer.
 
 ### Java
 * A library for loading TMX files is included with Tiled at `util/java/libtiled-java`.
