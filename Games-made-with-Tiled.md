@@ -12,7 +12,7 @@ Levels are made with Tiled using Marmalade SDK.
 ![Level4-4](http://img15.hostingpics.net/thumbs/mini_683896Level44960.jpg)
 
 * **Website Iphone/Ipad:** http://itunes.apple.com/us/app/scubadiver/id507451190
-* **Website Android :**https://play.google.com/store/apps/details?id=com.bitblitgames.scubadiver
+* **Website Android:** https://play.google.com/store/apps/details?id=com.bitblitgames.scubadiver
 * **Video:** http://www.youtube.com/watch?feature=player_embedded&v=PHEwCV_PR0Q
 * **Facebook:** http://www.facebook.com/ScubaDiverGame
 * **License:** Proprietary
