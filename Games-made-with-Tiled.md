@@ -67,7 +67,7 @@ A game where players navigate a robot around a map and rotate gravity to solve p
 A free software action roleplaying engine. Uses maps in isometric projection.
 [[images/Osare.jpg|frame|width=200px]]
 
-* **Website:** http://clintbellanger.net/rpg/
+* **Website:** http://flarerpg.org/
 * **Video:** http://www.youtube.com/watch?v=qAJ7ogpcsj4
 * **License:** GPL
 
