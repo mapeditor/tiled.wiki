@@ -2,8 +2,8 @@ This page lists games that are known for using Tiled to edit their maps. If you 
 
 ## ScubaDiver
 
-ScubaDiver is best described as an underwater platform adventure where you bravely explore the depths of the ocean for sunken treasures.. on Ipad/Android.
-Levels are made with Tiled using Marmalade SDK.
+ScubaDiver is best described as an underwater platform adventure where you bravely explore the depths of the ocean for sunken treasures.. on iPad/Android.
+Levels are made with Tiled using [Marmalade SDK](http://www.madewithmarmalade.com/).
 
 ![ScubaDiver](http://img15.hostingpics.net/thumbs/mini_274530Level331024.jpg)
 
