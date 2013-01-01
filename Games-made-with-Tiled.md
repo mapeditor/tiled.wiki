@@ -4,12 +4,7 @@ This page lists games that are known for using Tiled to edit their maps. If you 
 
 ScubaDiver is best described as an underwater platform adventure where you bravely explore the depths of the ocean for sunken treasures.. on iPad/Android.
 Levels are made with Tiled using [Marmalade SDK](http://www.madewithmarmalade.com/).
-
-![ScubaDiver](http://img15.hostingpics.net/thumbs/mini_274530Level331024.jpg)
-
-![Level2-3](http://img15.hostingpics.net/thumbs/mini_259035Level23960.jpg)
-
-![Level4-4](http://img15.hostingpics.net/thumbs/mini_683896Level44960.jpg)
+[[images/scubadiver.jpg|frame|width=200px]]
 
 * **Website iPhone/iPad:** http://itunes.apple.com/us/app/scubadiver/id507451190
 * **Website Android:** https://play.google.com/store/apps/details?id=com.bitblitgames.scubadiver
@@ -106,3 +101,12 @@ An action adventure game following a ninja that must fight her way through zombi
 * **Website:** http://www.teamphobic.com/UndeadIsland
 * **Video:** http://www.youtube.com/watch?v=-mf3cTFogoM
 * **License:** Proprietary
+
+## Vibrant Recycling
+
+A game that educates about different types of waste while you can score points for picking it up, or bonus points for catching it! Made with (melonJS)[http://www.melonjs.org/].
+[[images/vibrantrecycling.png|frame|width=200px]]
+
+* **Website:** http://vibrantrecycling.ciangames.com/
+* **License:** Proprietary
+
