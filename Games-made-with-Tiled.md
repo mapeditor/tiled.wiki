@@ -104,7 +104,7 @@ An action adventure game following a ninja that must fight her way through zombi
 
 ## Vibrant Recycling
 
-A game that educates about different types of waste while you can score points for picking it up, or bonus points for catching it! Made with (melonJS)[http://www.melonjs.org/].
+A game that educates about different types of waste while you can score points for picking it up, or bonus points for catching it! Made with [melonJS](http://www.melonjs.org/).
 [[images/vibrantrecycling.png|frame|width=200px]]
 
 * **Website:** http://vibrantrecycling.ciangames.com/
