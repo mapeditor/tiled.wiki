@@ -2,6 +2,10 @@ The TMX (Tile Map XML) map format used by Tiled is a flexible way to describe a 
 
 In this document we'll go through each element found in this map format. The elements are mentioned in the headers and the list of attributes of the elements are listed right below, followed by a short explanation. Attributes that are deprecated or unsupported by the current version of Tiled are formatted in italics.
 
+# Document Type Definition #
+A dtd-File is served at [http://mapeditor.org/dtd/1.0/map.dtd](http://mapeditor.org/dtd/1.0/map.dtd)
+This file is not mandatory up-to-date, but might be useful for xml-namespacing anyway.
+
 # \<map> #
 
 * <b>version:</b> The TMX format version, generally 1.0.
