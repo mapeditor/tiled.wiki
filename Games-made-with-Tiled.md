@@ -110,3 +110,13 @@ A game that educates about different types of waste while you can score points f
 * **Website:** http://vibrantrecycling.ciangames.com/
 * **License:** Proprietary
 
+## Evol Online
+
+Evol Online is a free and open source 2D MMORPG set inside the fantasy world of Aemil.
+Using Tiled for map and level design. 
+
+[[http://www.gilawhost.com/images/8phdkwvv.png|frame|width=200px]]
+
+* **Website:** http://evolonline.org
+* **License:** CC BY-SA 3.0 && GPLv2
+
