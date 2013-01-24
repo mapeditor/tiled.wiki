@@ -3,8 +3,7 @@ This tutorial discusses two Python scripts that can be used to automatically gen
 == How to get the scripts ==
 The scripts are written in Python, which means that you will need to have Python installed to use them. You can download Python from [http://www.python.org/download/ Python Programming Language -- Official Website]. Additionally you will need to download the Python package NetworkX, which can be downloaded from [http://cheeseshop.python.org/pypi/networkx/ the same website]. If you use Debian or a Debian based distribution (for example Ubuntu), then these can be installed by typing in a terminal
 <pre>sudo apt-get install python python-networkx</pre>
-followed by your root password. Additionally, you should download the scripts [http://folk.uio.no/georgmu/Image2Map.py Image2Map.py] and [http://folk.uio.no/georgmu/MapWriter.py MapWriter.py].
-<div style="margin: 10px; padding: 5px; background-color: rgb(245, 245, 170); border: 1px solid rgb(170, 170, 0);"><b>Note:</b> The script was tested with NetworkX version 0.36! It currently does not work with the latest version (0.99).</div>
+followed by your root password. Additionally, you should download the scripts <code>Image2Map.py</code> and <code>MapWriter.py</code> at [https://gist.github.com/4627969].
 
 == An quick example ==
 [[images/JansHouse.png|thumb|Screenshots stitched together to create a bitmap|float|frame|align=right]]
