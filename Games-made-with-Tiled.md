@@ -1,17 +1,5 @@
 This page lists games that are known for using Tiled to edit their maps. If you use Tiled to be more productive in producing maps for your game, feel free to add your game! Of course, some mention of the Tiled map editor on your website would be appreciated.
 
-## ScubaDiver
-
-ScubaDiver is best described as an underwater platform adventure where you bravely explore the depths of the ocean for sunken treasures.. on iPad/Android.
-Levels are made with Tiled using [Marmalade SDK](http://www.madewithmarmalade.com/).
-[[images/scubadiver.jpg|frame|width=200px]]
-
-* **Website iPhone/iPad:** http://itunes.apple.com/us/app/scubadiver/id507451190
-* **Website Android:** https://play.google.com/store/apps/details?id=com.bitblitgames.scubadiver
-* **Video:** http://www.youtube.com/watch?feature=player_embedded&v=PHEwCV_PR0Q
-* **Facebook:** http://www.facebook.com/ScubaDiverGame
-* **License:** Proprietary
-
 ## Bounce On
 
 A side scrolling roll & jump game with 5 worlds. Levels made with Tiled.
@@ -39,6 +27,15 @@ Epicenter is a game about shadows. It's a game about the primal fear of the dark
 * **Video:** http://www.youtube.com/watch?v=QsT-Z_yajgg
 * **License:** Proprietary
 
+## Evol Online
+
+Evol Online is a free and open source 2D MMORPG set inside the fantasy world of Aemil.
+Using Tiled for map and level design. 
+[[http://www.gilawhost.com/images/8phdkwvv.png|frame|width=200px]]
+
+* **Website:** http://evolonline.org
+* **License:** CC BY-SA 3.0 && GPLv2
+
 ## Freeeq
 
 A remake of the Amiga game "Skweek" in C++. Support the Tiled map format natively with a small library based on tinyxml.
@@ -65,6 +62,18 @@ A free software action roleplaying engine. Uses maps in isometric projection.
 * **Website:** http://flarerpg.org/
 * **Video:** http://www.youtube.com/watch?v=qAJ7ogpcsj4
 * **License:** GPL
+
+## ScubaDiver
+
+ScubaDiver is best described as an underwater platform adventure where you bravely explore the depths of the ocean for sunken treasures.. on iPad/Android.
+Levels are made with Tiled using [Marmalade SDK](http://www.madewithmarmalade.com/).
+[[images/scubadiver.jpg|frame|width=200px]]
+
+* **Website iPhone/iPad:** http://itunes.apple.com/us/app/scubadiver/id507451190
+* **Website Android:** https://play.google.com/store/apps/details?id=com.bitblitgames.scubadiver
+* **Video:** http://www.youtube.com/watch?feature=player_embedded&v=PHEwCV_PR0Q
+* **Facebook:** http://www.facebook.com/ScubaDiverGame
+* **License:** Proprietary
 
 ## Stendhal
 
@@ -109,14 +118,3 @@ A game that educates about different types of waste while you can score points f
 
 * **Website:** http://vibrantrecycling.ciangames.com/
 * **License:** Proprietary
-
-## Evol Online
-
-Evol Online is a free and open source 2D MMORPG set inside the fantasy world of Aemil.
-Using Tiled for map and level design. 
-
-[[http://www.gilawhost.com/images/8phdkwvv.png|frame|width=200px]]
-
-* **Website:** http://evolonline.org
-* **License:** CC BY-SA 3.0 && GPLv2
-
