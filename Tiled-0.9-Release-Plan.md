@@ -5,7 +5,7 @@ Note that this plan doesn't talk about the things already done for this release,
 ### List of things that can and probably should still be done
 
 * Correctly update the polygon point selection when removing or joining nodes, or when splitting segments
-* Special handling of plugins that implement both a reader and a writer ([issue #18](https://github.com/bjorn/tiled/issues/18) and its [pull request](https://github.com/bjorn/tiled/pull/55))
+* <s>Special handling of plugins that implement both a reader and a writer</s> ([issue #18](https://github.com/bjorn/tiled/issues/18) and its [pull request](https://github.com/bjorn/tiled/pull/55))
 * Add "All Files" filter when choosing an image file
 * Additional actions in tile context menu ([issue #7](https://github.com/bjorn/tiled/issues/7))
 * Improved Eraser ([issue #128](https://github.com/bjorn/tiled/issues/128))
@@ -13,11 +13,11 @@ Note that this plan doesn't talk about the things already done for this release,
 ### Things with somewhat lower priority
 
 * Show map border ([issue #10](https://github.com/bjorn/tiled/issues/10))
-* Grid display options
+* Grid display options _(grid color is now configurable)_
 
 ### These most likely won't make it
 
-* Individual images in tilesets
-* Embedded images in TMX files
+* Individual images in tilesets _(is partly done)_
+* Embedded images in TMX files _(is partly done)_
 * Scripting support
 * Improved property editor
