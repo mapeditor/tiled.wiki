@@ -2,22 +2,25 @@ The TMX (Tile Map XML) map format used by Tiled is a flexible way to describe a 
 
 In this document we'll go through each element found in this map format. The elements are mentioned in the headers and the list of attributes of the elements are listed right below, followed by a short explanation. Attributes that are deprecated or unsupported by the current version of Tiled are formatted in italics.
 
+See the [change log](#changelog) below when you're interested in what changed between Tiled versions.
+
 # Document Type Definition #
-A dtd-File is served at [http://mapeditor.org/dtd/1.0/map.dtd](http://mapeditor.org/dtd/1.0/map.dtd)
-This file is not mandatory up-to-date, but might be useful for xml-namespacing anyway.
+
+A DTD-file is served at <http://mapeditor.org/dtd/1.0/map.dtd>. This file is not up-to-date but might be useful for XML-namespacing anyway.
 
 # \<map> #
 
 * <b>version:</b> The TMX format version, generally 1.0.
-* <b>orientation:</b> Map orientation. Tiled supports "orthogonal" and "isometric" at the moment.
+* <b>orientation:</b> Map orientation. Tiled supports "orthogonal", "isometric" and "staggered" (since 0.9.0) at the moment.
 * <b>width:</b> The map width in tiles.
 * <b>height:</b> The map height in tiles.
 * <b>tilewidth:</b> The width of a tile.
 * <b>tileheight:</b> The height of a tile.
+* <b>backgroundcolor:</b> The background color of the map. (since 0.9.0)
 
 The <code>tilewidth</code> and <code>tileheight</code> properties determine the general grid size of the map. The individual tiles may have different sizes. Larger tiles will extend at the top and right (anchored to the bottom left).
 
-Can contain: properties, tileset, layer, objectgroup
+Can contain: properties, tileset, layer, objectgroup, imagelayer
 
 ## \<tileset> ##
 
@@ -29,7 +32,7 @@ Can contain: properties, tileset, layer, objectgroup
 * <b>spacing:</b> The spacing in pixels between the tiles in this tileset (applies to the tileset image).
 * <b>margin:</b> The margin around the tiles in this tileset (applies to the tileset image).
 
-Can contain: tileoffset (since 0.8.0), properties (since 0.8.0), image, tile
+Can contain: tileoffset (since 0.8.0), properties (since 0.8.0), image, terraintypes (since 0.9.0), tile
 
 ### \<tileoffset>####
 
@@ -40,7 +43,7 @@ This element is used to specify an offset in pixels, to be applied when drawing 
 
 ### \<image> ####
 
-* <i>format:</i> To be used when embedding images. Deprecated and unsupported in Tiled Qt.
+* <b>format:</b> Used for embedded images, in combination with a `data` child element. (since 0.9.0)
 * <i>id:</i> Used by some versions of Tiled Java. Deprecated and unsupported by Tiled Qt.
 * <b>source:</b> The reference to the tileset image file (Tiled supports most common image formats).
 * <b>trans:</b> Defines a specific color that is treated as transparent (example value: "FF00FF" for magenta).
@@ -49,11 +52,28 @@ This element is used to specify an offset in pixels, to be applied when drawing 
 
 As of the current version of Tiled Qt, each tileset has a single image associated with it, which is cut into smaller tiles based on the attributes defined on the tileset element. Later versions may add support for adding multiple images to a single tileset, as is possible in Tiled Java.
 
+Can contain: data (since 0.9.0)
+
+### \<terraintypes> ###
+
+This element defines an array of terrain types, which can be referenced from the `terrain` attribute of the `tile` element.
+
+Can contain: terrain
+
+#### \<terrain> ####
+
+* <b>name:</b> The name of the terrain type.
+* <b>tile:</b> The local tile-id of the tile that represents the terrain visually.
+
+Can contain: properties
+
 ### \<tile> ###
 
 * <b>id:</b> The local tile ID within its tileset.
+* <b>terrain:</b> Defines the terrain type of each corner of the tile, given as comma-separated indexes in the terrain types array in the order top-left, top-right, bottom-left, bottom-right. Leaving out a value means that corner has no terrain. (optional) (since 0.9.0)
+* <b>probability:</b> A percentage indicating the probability that this tile is chosen when it competes with others while editing with the terrain tool. (optional) (since 0.9.0)
 
-Can contain: properties, <i>image</i>
+Can contain: properties, image (since 0.9.0)
 
 ## \<layer> ##
 
@@ -162,7 +182,7 @@ Can contain: properties, object
 * <b>width:</b> The width of the object in pixels (defaults to 0).
 * <b>height:</b> The height of the object in pixels (defaults to 0).
 * <b>gid:</b> An reference to a tile (optional).
-* <b>visible:</b> Whether the object is shown (1) or hidden (0). Defaults to 1. (will come in 0.9.0)
+* <b>visible:</b> Whether the object is shown (1) or hidden (0). Defaults to 1. (since 0.9.0)
 
 While tile layers are very suitable for anything repetitive aligned to the tile grid, sometimes you want to annotate your map with other information, not necessarily aligned to the grid. Hence the objects have their coordinates and size in pixels, but you can still easily align that to the grid when you want to.
 
@@ -170,7 +190,11 @@ You generally use objects to add custom information to your tile map, such as sp
 
 When the object has a <code>gid</code> set, then it is represented by the image of the tile with that global ID. Currently that means <code>width</code> and <code>height</code> are ignored for such objects. The image alignment currently depends on the map orientation. In orthogonal orientation it's aligned to the bottom-left while in isometric it's aligned to the bottom-center.
 
-Can contain: properties, polygon, polyline, <i>image</i>
+Can contain: properties, ellipse (since 0.9.0), polygon, polyline, <i>image</i>
+
+### \<ellipse/> ###
+
+Used to mark an object as an ellipse. The regular x, y, width, height attributes are used to determine the size of the ellipse.
 
 ### \<polygon> ###
 
@@ -184,6 +208,11 @@ Each <code>polygon</code> object is made up of a space-delimited list of x,y coo
 
 A <code>polyline</code> follows the same placement definition as a <code>polygon</code> object.
 
+## \<imagelayer> ##
+
+A layer consisting of a single image.
+
+Can contain: properties, image
 
 ## \<properties> ##
 
@@ -199,6 +228,70 @@ Wraps any number of custom properties. Can be used as a child of the <code>map</
 When the property spans contains newlines, the current versions of Tiled Java and Tiled Qt will write out the value as characters contained inside the <code>property</code> element rather than as the <code>value</code> attribute. However, it is at the moment not really possible to edit properties consisting of multiple lines with Tiled.
 
 It is possible that a future version of the TMX format will switch to always saving property values inside the element rather than as an attribute.
+
+---
+# <a id="changelog"></a>Change Log #
+
+Below are described the changes/additions that were made to the TMX format for recent versions of Tiled.
+
+## Tiled 0.9.0 ##
+
+* Per-object visibility flag is saved (defaults to 1):
+```xml
+<object visible="0|1">
+```
+
+* Terrain information was added to tileset definitions (this is generally not very relevant for games):
+```
+<tileset>
+    ...
+    <terraintypes>
+        <terrain name="Name" tile="local_id"/>
+    </terraintypes>
+    <tile id="local_id" terrain="[n],[n],[n],[n]" probability="percentage"/>
+    ...
+</tileset>
+```
+
+* There is preliminary support for a "staggered" (isometric) projection (new value for the `orientation` attribute of the `map` element).
+
+* A basic image layer type was added:
+```
+<imagelayer ...>
+    <image source="..."/>
+</imagelayer>
+```
+
+* Added ellipse object shape. Same as parameters as rectangular objects, but marked as ellipse with a child element:
+```
+<object ...>
+    <ellipse/>
+</object>
+```
+
+* Added map property for specifying the background color:
+```xml
+<map ... backgroundcolor="#XXXXXX">
+```
+
+* Added initial (non-GUI) support for individual and/or embedded tile images (since there is no way to set this up in Tiled Qt but only in Tiled Java or with [pytmxlib](https://github.com/encukou/pytmxlib), this is not very important to support at the moment):
+```
+<tileset ...>
+    <tile id="[n]">
+        <!-- an embedded image -->
+        <image format="png">
+            <data encoding="base64">
+                ...
+            </data>
+        </image>
+    </tile>
+    <tile id="[n]">
+        <!-- an individually referenced image for a single tile -->
+        <image source="file.png"/>
+    </tile>
+    ...
+</tileset>
+```
 
 ---
 [[CC-BY-SA.png|alt=Creative Commons License]]
