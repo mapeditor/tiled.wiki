@@ -1,4 +1,4 @@
-The idea is to release 0.9.0 in 2012, with string freeze as early as possible, but no later than a week before release.
+The idea is to release 0.9.0 in <s>2012</s> 2013, with string freeze as early as possible, but no later than a week before release.
 
 Note that this plan doesn't talk about the things already done for this release, which is quite a bit. The below list does include all the things from the [[Tiled 0.8 Release Plan]] that haven't been done so far.
 
