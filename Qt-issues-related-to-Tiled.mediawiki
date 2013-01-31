@@ -2,11 +2,12 @@ This page lists Qt issues that are or have been relevant to Tiled.
 
 === Current Issues ===
 
-* [http://bugreports.qt.nokia.com/browse/QTBUG-14712 QTBUG-14712] - QListView infinite recursion (regression in Qt 4.6)
+* [https://bugreports.qt-project.org/browse/QTBUG-6127 QTBUG-6127] - Tablet mouse (Wacom Intuos 3) doesn't accept any mouse click
 
 === Fixed Issues ===
 
-* [http://bugreports.qt.nokia.com/browse/QTBUG-16235 QTBUG-16235] - Qt 4.8 text underline regression with QGtkStyle
-* [http://bugreports.qt.nokia.com/browse/QTBUG-13800 QTBUG-13800] - Font autohinting is not used even when enabled in GNOME font settings
-* [http://bugreports.qt.nokia.com/browse/QTBUG-5859 QTBUG-5859] - Painting issues when scaling a QGraphicsView (regression in Qt 4.5)
-* [http://bugreports.qt.nokia.com/browse/QTBUG-6522 QTBUG-6522] - Menu separators missing in QGtkStyle with "Dust" or "Dust Sand" controls selected
+* [http://bugreports.qt-project.org/browse/QTBUG-14712 QTBUG-14712] - QListView infinite recursion (regression in Qt 4.6)
+* [http://bugreports.qt-project.org/browse/QTBUG-16235 QTBUG-16235] - Qt 4.8 text underline regression with QGtkStyle
+* [http://bugreports.qt-project.org/browse/QTBUG-13800 QTBUG-13800] - Font autohinting is not used even when enabled in GNOME font settings
+* [http://bugreports.qt-project.org/browse/QTBUG-5859 QTBUG-5859] - Painting issues when scaling a QGraphicsView (regression in Qt 4.5)
+* [http://bugreports.qt-project.org/browse/QTBUG-6522 QTBUG-6522] - Menu separators missing in QGtkStyle with "Dust" or "Dust Sand" controls selected
