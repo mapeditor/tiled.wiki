@@ -19,9 +19,6 @@
 ### cocos2d-iphone
 * [cocos2d-iphone](http://www.cocos2d-iphone.org/) supports loading TMX maps through [CCTMXTiledMap](http://www.cocos2d-iphone.org/api-ref/1.0.0/interface_c_c_t_m_x_tiled_map.html)
 
-### Corona SDK
-* The [Lime extension](http://justaddli.me/) by Graham Ranson adds support for TMX maps and physics to Corona
-
 ### Eclipse 
 * [eclipse-tiled-mapper](http://code.google.com/p/eclipse-tiled-mapper/downloads/list) Eclipse plugin aimed to provide TMX editing support. [Source](http://code.google.com/p/eclipse-tiled-mapper/source/checkout)
 
