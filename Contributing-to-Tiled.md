@@ -12,7 +12,7 @@ While you can use the Git gui to check out the repository, I'm only going to sho
 
 To make a local copy of this repository, use the command advertised there:
 
-```
+```txt
 $ git clone git://github.com/bjorn/tiled.git
 $ cd tiled
 $ git log
@@ -25,27 +25,25 @@ As the last command shows, this not only gives you a local copy of the source co
 ### Install a C++ compiler
 
 * On Linux, make sure `g++` is installed.
-* On Windows, I'd recommend installing [Visual C++ 2010 Express](https://www.microsoft.com/visualstudio/eng/products/visual-studio-2010-express).
+* On Windows, I'd recommend getting the Qt package that includes MinGW (available since Qt 5.0.1).
 * On MacOS X, I believe you need to install Xcode.
 
-### Install the Qt Libraries and Qt Creator
+### Install Qt and zlib
 
-Get the Qt libraries from http://qt-project.org/downloads matching your operating system and compiler. If you're on Windows, avoid Qt 5 since Tiled currently does not compile against it.
-
-Scroll down on the above page and download Qt Creator as well. It provides an easy way to compile & run Tiled, as well as being a powerful IDE for making changes to Tiled.
+Get Qt from http://qt-project.org/downloads. The default package ships with Qt Creator, which provides an easy way to compile & run Tiled, as well as being a powerful IDE for making changes to Tiled.
 
 Tiled also depends directly on [zlib](http://zlib.net/) for supporting compression. On Debian and Ubuntu, zlib can be installed as follows:
 
 ```
 $ sudo apt-get install zlib1g-dev
 ```
-On Windows no additional action is required, since the necessary header files are included with Tiled.
+On Windows, install the "Complete package" of [Zlib for Windows](http://gnuwin32.sourceforge.net/packages/zlib.htm). If you don't install it to the default location in Program Files, set the `ZLIB_PATH` environment variable to the installation directory you picked.
 
 ### Compile and Run
 
-Once you have a compiler, the Qt libraries and Qt Creator installed, you should be able to just open tiled.pro in Qt Creator. If Qt Creator did not auto-detect your Qt libraries, set those up in the preferences (under Build & Run -> Qt Versions, and then set up a Kit for it and add this kit in the 'Projects' mode). Then, make sure the run target is set to 'tiled' and not one of the other applications shipping with Tiled. Finally you can press the Run button to have it compile and run the application.
+Once you have everything installed, you should be able to just open `tiled.pro` in Qt Creator. If Qt Creator did not auto-detect your Qt libraries, set those up in the preferences (under Build & Run -> Qt Versions, and then set up a Kit for it and add this kit in the 'Projects' mode). Then, make sure the run target is set to 'tiled' and not one of the other applications shipping with Tiled. Finally you can press the Run button to have it compile and run the application.
 
-If you don't like IDEs and prefer to stick with the command line, you'll find that you can compile and run Tiled using the following commands:
+If you prefer to stick with the command line, you'll find that you can compile and run Tiled using the following commands:
 
 ```
 $ qmake        # Generate the Makefiles
@@ -53,7 +51,7 @@ $ make         # Compile Tiled
 $ bin/tiled    # Run Tiled
 ```
 
-Note that Tiled Qt uses Qt 4. If you have both Qt 3 and Qt 4 installed, the qmake command may default to Qt 3. In this case, use "qmake-qt4" (or the command on your system relevant to qt4) instead of qmake.
+Note that on some systems the `qmake` command is not available (or may default to Qt 3, which Tiled does not compile against). In that case, use `qmake-qt4`, `qmake-qt5` or whatever else is appropriate for your system.
 
 ## Contributing Patches
 
