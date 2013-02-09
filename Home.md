@@ -7,6 +7,7 @@ Welcome to the Tiled wiki! Here you'll find tutorials, documentation of the [[TM
 * [[Import from Image]] - Generating Tiled maps from bitmaps
 * [[Automapping]] - The Automapping feature explained + links to external explanations of automapping 
 * [[Using Commands]] - Running shell commands and other programs from Tiled
+* [[Using the Terrain Tool]] - Easily make sure your sand borders your water properly.
 
 ## External articles
 
