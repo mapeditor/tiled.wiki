@@ -53,6 +53,32 @@ $ bin/tiled    # Run Tiled
 
 Note that on some systems the `qmake` command is not available (or may default to Qt 3, which Tiled does not compile against). In that case, use `qmake-qt4`, `qmake-qt5` or whatever else is appropriate for your system.
 
+### Building Tiled Qt Creator and Qt 5.0.1 with MinGW on Windows systems
+
+Since the libraries and the structure of Qt have changed with the new release there are some more dependencies to be resolved. Once Tiled is being run out of Qt Creator it will work out of the box, but if you try to run it by directly invoking the executable errors will pop up. You have to copy and paste the following dll files from the `QT_DIR\5.0.1\mingw47_32\bin` directory into the root directory where the executable can be found:
+* `icudt49.dll`
+* `icuin49.dll`
+* `icuuc49.dll`
+* `libEGL.dll`
+* `libgcc_s_sjlj-1.dll`
+* `libGLESv2.dll`
+* `libstdc++-6.dll`
+* `libwinpthread-1.dll`
+* `Qt5Core.dll`
+* `Qt5Gui.dll`
+* `Qt5OpenGL.dll`
+* `Qt5Widgets.dll`
+
+To use the delay-loaded dlls you have to copy the files from `QT_DIR\5.0.1\mingw47_32\plugins\imageformats` to `plugins\imageformats`. It is recommended to include all files without the `d` suffix that is using `qjpeg.dll` and not `qjpegd.dll`.
+
+Since Qt 5 you have to copy `qminimal.dll` and `qwindows.dll` from `QT_DIR\5.0.1\mingw47_32\plugins\platforms` to `plugins\platforms`. The last file to be created is `qt.conf` in the root directory with the following contents
+
+```
+[Paths]
+Plugins = plugins
+Translations = translations
+```
+
 ## Contributing Patches
 
 ### Edit Code and Commit
