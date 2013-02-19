@@ -75,6 +75,19 @@ Levels are made with Tiled using [Marmalade SDK](http://www.madewithmarmalade.co
 * **Facebook:** http://www.facebook.com/ScubaDiverGame
 * **License:** Proprietary
 
+## Sentinel 3: Homeworld
+
+The third instalment of the highly acclaimed Sentinel sci-fi tower defense series! Now take the fight to the alien Homeworld and unleash a massive arsenal of weaponry! For iOS/Android/Mac & PC. iOS Metacritic score: 87!
+Levels are made with Tiled, handled using our own engine that blends layers down to one at runtime.
+[[http://www.origin8.com/screenshots/sentinel31.jpg|frame|width=200px]]
+
+* **Website iPhone/iPad:** http://itunes.apple.com/app/sentinel-3-homeworld/id396103539
+* **Website Android:** http://play.google.com/store/apps/details?id=com.Origin8.Sentinel3
+* **Website PC:** http://www.gamersgate.com/DD-S3HW/sentinel-3-homeworld
+* **Video:** http://www.youtube.com/watch?feature=player_embedded&v=oY4UYnBEttQ
+* **License:** Proprietary
+
+
 ## Stendhal
 
 Stendhal is a free 2D MMORPG in Java. Supports the Tiled map format natively.
