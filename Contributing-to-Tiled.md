@@ -53,7 +53,7 @@ $ bin/tiled    # Run Tiled
 
 Note that on some systems the `qmake` command is not available (or may default to Qt 3, which Tiled does not compile against). In that case, use `qmake-qt4`, `qmake-qt5` or whatever else is appropriate for your system.
 
-### Building Tiled Qt Creator and Qt 5.0.1 with MinGW on Windows systems
+### Building Tiled with the Qt Creator and Qt 5.0.1 with MinGW on Windows systems
 
 Since the libraries and the structure of Qt have changed with the new release there are some more dependencies to be resolved. Once Tiled is being run out of Qt Creator it will work out of the box, but if you try to run it by directly invoking the executable errors will pop up. You have to copy and paste the following dll files from the `QT_DIR\5.0.1\mingw47_32\bin` directory into the root directory where the executable can be found:
 * `icudt49.dll`
