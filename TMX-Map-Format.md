@@ -262,7 +262,7 @@ Below are described the changes/additions that were made to the TMX format for r
 </imagelayer>
 ```
 
-* Added ellipse object shape. Same as parameters as rectangular objects, but marked as ellipse with a child element:
+* Added ellipse object shape. Same parameters as rectangular objects, but marked as ellipse with a child element:
 ```
 <object ...>
     <ellipse/>
