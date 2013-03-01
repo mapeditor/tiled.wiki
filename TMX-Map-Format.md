@@ -293,6 +293,20 @@ Below are described the changes/additions that were made to the TMX format for r
 </tileset>
 ```
 
+## Tiled 0.8.0 ##
+
+* Tilesets can now have custom properties (using the <code>properties</code> child element, just like everything else).
+
+* Tilesets now support defining a drawing offset in pixels, which is to be used when drawing any tiles from that tileset. Example:
+```
+<tileset name="perspective_walls" tilewidth="64" tileheight="64">
+ <tileoffset x="-32" y="0"/>
+ ...
+</tileset>
+```
+
+* Support for tile rotation was added by using the third most significant bit in the global tile id. This new bit means "anti-diagonal flip", which swaps the x and y axis when rendering a tile.
+
 ---
 [[CC-BY-SA.png|alt=Creative Commons License]]
 
