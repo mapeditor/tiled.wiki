@@ -305,7 +305,7 @@ Below are described the changes/additions that were made to the TMX format for r
 </tileset>
 ```
 
-* Support for tile rotation was added by using the third most significant bit in the global tile id. This new bit means "anti-diagonal flip", which swaps the x and y axis when rendering a tile.
+* Support for tile rotation in 90-degree increments was added by using the third most significant bit in the global tile id. This new bit means "anti-diagonal flip", which swaps the x and y axis when rendering a tile.
 
 ---
 [[CC-BY-SA.png|alt=Creative Commons License]]
