@@ -300,8 +300,8 @@ Below are described the changes/additions that were made to the TMX format for r
 * Tilesets now support defining a drawing offset in pixels, which is to be used when drawing any tiles from that tileset. Example:
 ```
 <tileset name="perspective_walls" tilewidth="64" tileheight="64">
- <tileoffset x="-32" y="0"/>
- ...
+    <tileoffset x="-32" y="0"/>
+    ...
 </tileset>
 ```
 
