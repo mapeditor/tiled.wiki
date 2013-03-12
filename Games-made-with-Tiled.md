@@ -63,6 +63,15 @@ A free software action roleplaying engine. Uses maps in isometric projection.
 * **Video:** http://www.youtube.com/watch?v=qAJ7ogpcsj4
 * **License:** GPL
 
+## Newton Adventure
+
+A free software platformer with rotatable levels.
+[[images/newton_adventure.jpg|frame|width=200px]]
+
+* **Website:** http://devnewton.bci.im
+* **Videos:** http://www.dailymotion.com/devnewton
+* **License:** BSD, CC-BY-SA 3.0
+
 ## ScubaDiver
 
 ScubaDiver is best described as an underwater platform adventure where you bravely explore the depths of the ocean for sunken treasures.. on iPad/Android.
