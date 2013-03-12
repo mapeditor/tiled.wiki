@@ -66,7 +66,7 @@ A free software action roleplaying engine. Uses maps in isometric projection.
 ## Newton Adventure
 
 A free software platformer with rotatable levels.
-[[images/newton_adventure.jpg|frame|width=200px]]
+[[http://tof.canardpc.com/view/96778a43-c254-4fe7-b89e-46941831b581.jpg|frame|width=200px]]
 
 * **Website:** http://devnewton.bci.im
 * **Videos:** http://www.dailymotion.com/devnewton
