@@ -16,6 +16,9 @@
 ### cocos2d
 * [tiled2cocos](http://bitbucket.org/maikg/tiled2cocos/src/) converts TMX files to a [cocos2d](http://cocos2d.org/) MapLayer
 
+### cocos2d-x
+* [cocos2d-x](http://www.cocos2d-x.org/) supports loading TMX maps through the [CCTMXTiledMap](http://www.cocos2d-x.org/embedded/cocos2d-x/da/d68/classcocos2d_1_1_c_c_t_m_x_tiled_map.html) class.
+
 ### cocos2d-iphone
 * [cocos2d-iphone](http://www.cocos2d-iphone.org/) supports loading TMX maps through [CCTMXTiledMap](http://www.cocos2d-iphone.org/api-ref/1.0.0/interface_c_c_t_m_x_tiled_map.html)
 
