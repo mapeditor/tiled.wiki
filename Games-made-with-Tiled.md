@@ -97,6 +97,17 @@ Levels are made with Tiled, handled using our own engine that blends layers down
 * **License:** Proprietary
 
 
+## Spunk and Moxie
+
+Spunk & Moxie is a challenging and addictive game that combines classic platforming with fast paced one-touch action. Collect power-ups to smash, dash, and fly through 30 levels across 3 visually distinct themes that introduce new challenges, puzzles, and mechanics. Available for iOS, Android.
+Levels are made with Tiled using our own engine
+[[http://www.spunkandmoxie.com/wp-content/themes/spunkandmoxie/img/screenshots/7.PNG|frame|width=200px]]
+
+* **Website:** http://www.SpunkAndMoxie.com
+* **Video:** https://www.youtube.com/watch?v=4sXISsrHqd4&hd=1
+* **License:** Proprietary
+
+
 ## Stendhal
 
 Stendhal is a free 2D MMORPG in Java. Supports the Tiled map format natively.
