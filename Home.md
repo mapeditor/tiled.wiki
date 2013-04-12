@@ -15,7 +15,8 @@ Welcome to the Tiled wiki! Here you'll find tutorials, documentation of the [[TM
 
 ## Related tools
 
-* [tileset_baker](https://github.com/falanxia/tileset_baker/wiki) physically merges overlapping tiles, creating a new tileset with the unique combinations for any number of maps. This can make rendering the map a lot faster.
+* [tileset_baker](https://github.com/falanxia/tileset_baker/wiki) - physically merges overlapping tiles, creating a new tileset with the unique combinations for any number of maps. This can make rendering the map a lot faster.
+* [WBTMXTool](http://wasabibit.org/WasabiBit/Dev_Notes.html) - TMX file HD/SD converter
 
 ---
 
