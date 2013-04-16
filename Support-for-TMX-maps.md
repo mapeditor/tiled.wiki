@@ -32,7 +32,7 @@
 * [Tiled2GM Converter](http://j2h.ru/tiled2gm-eng) by Dmi7ry
 
 ### HaxePunk
-* [Tiled Loader for HaxePunk](https://github.com/HaxePunk/tiled]
+* [Tiled Loader for HaxePunk](https://github.com/HaxePunk/tiled)
 
 ### Haskell
 * [htiled](http://hackage.haskell.org/package/htiled) by [Christian Rødli Amble](https://github.com/chrra).
