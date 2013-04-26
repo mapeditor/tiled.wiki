@@ -181,7 +181,7 @@ Can contain: properties, object
 * <b>y:</b> The y coordinate of the object in pixels.
 * <b>width:</b> The width of the object in pixels (defaults to 0).
 * <b>height:</b> The height of the object in pixels (defaults to 0).
-* <b>rotation:</b> The rotation of the object in degrees (defaults to 0). (on git master)
+* <b>rotation:</b> The rotation of the object in degrees clockwise (defaults to 0). (on git master)
 * <b>gid:</b> An reference to a tile (optional).
 * <b>visible:</b> Whether the object is shown (1) or hidden (0). Defaults to 1. (since 0.9.0)
 
