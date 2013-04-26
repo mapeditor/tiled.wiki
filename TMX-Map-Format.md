@@ -181,6 +181,7 @@ Can contain: properties, object
 * <b>y:</b> The y coordinate of the object in pixels.
 * <b>width:</b> The width of the object in pixels (defaults to 0).
 * <b>height:</b> The height of the object in pixels (defaults to 0).
+* <b>rotation:</b> The rotation of the object in degrees (default to 0). (on git master)
 * <b>gid:</b> An reference to a tile (optional).
 * <b>visible:</b> Whether the object is shown (1) or hidden (0). Defaults to 1. (since 0.9.0)
 
@@ -233,6 +234,12 @@ It is possible that a future version of the TMX format will switch to always sav
 # <a id="changelog"></a>Change Log #
 
 Below are described the changes/additions that were made to the TMX format for recent versions of Tiled.
+
+## Tiled git (master) ##
+
+* Tile objects can now be horizontally or vertically flipped. This is stored in the `gid` attribute using the same mechanism as for regular tiles. The image is expected to be flipped without affecting its position, same way as flipped tiles.
+
+* Objects can be rotated freely. The rotation is stored in degrees as a `rotation` attribute, with positive rotation going clockwise.
 
 ## Tiled 0.9.0 ##
 
