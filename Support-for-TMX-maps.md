@@ -51,6 +51,10 @@
 ### LÖVE / Lua
 * [Advanced Tiled Loader](https://github.com/Kadoba/Advanced-Tiled-Loader) TMX loader for the LÖVE (Love2d) game framework.
 
+### MOAI SDK / Lua
+* [Hanappe](https://github.com/makotok/Hanappe) Framework for for MOAI SDK.
+* [Rapanui](https://github.com/ymobe/rapanui) Framework for for MOAI SDK.
+
 ### Microsoft XNA/.NET
 * [FlatRedBall Engine TMXGlue tool](http://www.flatredball.com/frb/docs/index.php?title=Kain%27s_Tavern#Tiled_Map_Editor.2C_TMX.2C_Glue_and_you.) by Domenic Datti loads TMX maps into the FlatRedBall engine, complete with node networks, pathfinding, and shapecollection support via object layers.
 * [TiledMax](http://tiledmax.xpod.be/) by Aimee Bailey, a .NET library for parsing TMX maps without dependencies on Windows or XNA 
