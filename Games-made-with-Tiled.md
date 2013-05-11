@@ -5,7 +5,8 @@ This page lists games that are known for using Tiled to edit their maps. If you 
 A side scrolling roll & jump game with 5 worlds. Levels made with Tiled.
 [[images/Bounceon.jpg|frame|width=200px]]
 
-* **Website:** http://itunes.apple.com/us/app/bounce-on/id300438180?mt=8
+* **Website iOS:** http://itunes.apple.com/us/app/bounce-on/id300438180
+* **Website Android:** https://play.google.com/store/apps/details?id=com.phobicstudios.bounceon
 * **Video:** http://www.youtube.com/watch?v=6Y5B2iF9tXU
 * **License:** Proprietary
 
@@ -50,7 +51,8 @@ A remake of the Amiga game "Skweek" in C++. Support the Tiled map format nativel
 A game where players navigate a robot around a map and rotate gravity to solve puzzles and find all the batteries.
 [[images/Gravbot.png|frame|width=200px]]
 
-* **Website:** http://itunes.apple.com/us/app/gravbot/id383450069?mt=8
+* **Website iOS:** http://itunes.apple.com/us/app/gravbot/id383450069
+* **Website Android:** https://play.google.com/store/apps/details?id=com.phobicstudios.gravbot
 * **Video:** http://www.youtube.com/watch?v=tI9iZ9OPakg
 * **License:** Proprietary
 
