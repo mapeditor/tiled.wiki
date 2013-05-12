@@ -65,6 +65,9 @@
 ### PHP
 * [PHP TMX Viewer](https://github.com/sebbu2/php-tmx-viewer) by sebbu : render the map as an image (allow some modifications as well)
 
+### Pike
+* [TMX parser](https://gitorious.org/tmx-parser): a simple loader for TMX maps (CSV format only).
+
 ### Python/Pygame
 * [Pygame map loader](http://www.pygame.org/project/1158/) by dr0id
 * [PyTMX](https://github.com/bitcraft/PyTMX) by Leif Theden (bitcraft)
