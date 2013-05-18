@@ -78,7 +78,7 @@
 * [tmx gem](https://github.com/shawn42/tmx) by erisdiscord
 
 ### Slick2D
-* [Slick2D](http://slick.cokeandcode.com/) supports loading TMX maps with the [org.newdawn.slick.tiled](http://slick.cokeandcode.com/javadoc/org/newdawn/slick/tiled/package-summary.html) package.
+* [Slick2D](http://www.slick2d.org/) supports loading TMX maps with the [org.newdawn.slick.tiled](http://slick.cokeandcode.com/javadoc/org/newdawn/slick/tiled/package-summary.html) package.
 
 ### TERRA Engine (Delphi/Pascal)
 * [TERRA Engine](http://pascalgameengine.com/) supports loading and rendering of TMX maps.
