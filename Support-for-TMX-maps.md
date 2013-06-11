@@ -44,6 +44,9 @@
 * [sprite.js](https://github.com/batiste/sprite.js) A game framework for image sprites.
 * [TMXjs](https://github.com/cdmckay/tmxjs) A JavaScript, jQuery and RequireJS-based TMX (Tile Map XML) parser and renderer.
 
+### indielib-crossplatform
+* [indielib cross-platform](http://www.indielib.com) supports loading TMX maps through the [C++/TinyXML based tmx-parser](http://code.google.com/p/tmx-parser/) by KonoM (BSD)
+
 ### Java
 * A library for loading TMX files is included with Tiled at `util/java/libtiled-java`.
 * [libgdx](http://libgdx.badlogicgames.com/), a Java-based Android/desktop/HTML5 game library, [provides](http://code.google.com/p/libgdx/wiki/GraphicsTileMaps) a packer, loader and renderer for TMX maps
