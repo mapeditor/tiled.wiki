@@ -65,6 +65,16 @@ A free software action roleplaying engine. Uses maps in isometric projection.
 * **Video:** http://www.youtube.com/watch?v=qAJ7ogpcsj4
 * **License:** GPL
 
+## Journey to the Center of Hawkthorne
+
+A 2D platformer / RPG based on Community's Digital Estate Planning episode
+[[http://e.thumbs.redditmedia.com/MDzOS4ybeX34NFSd.png|frame|width=200px]]
+
+* **Website:** http://projecthawkthorne.com
+* **Video:** http://www.youtube.com/watch?v=VTUjT9AFyIw
+* **License:** MIT
+
+
 ## Newton Adventure
 
 A free software platformer with rotatable levels.
