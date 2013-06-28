@@ -211,6 +211,12 @@ A <code>polyline</code> follows the same placement definition as a <code>polygon
 
 ## \<imagelayer> ##
 
+* <b>name:</b> The name of the image layer.
+* <i>width:</i> The width of the image layer in tiles. Meaningless.
+* <i>height:</i> The height of the image layer in tiles. Meaningless.
+* <b>opacity:</b> The opacity of the layer as a value from 0 to 1. Defaults to 1.
+* <b>visible:</b> Whether the layer is shown (1) or hidden (0). Defaults to 1.
+
 A layer consisting of a single image.
 
 Can contain: properties, image
