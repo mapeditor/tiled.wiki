@@ -51,10 +51,11 @@ On Mac, replace Ctrl with the Command key.
 
 * '''S''' - Activate Select Objects tool
 * '''E''' - Activate Edit Polygons tool
-* '''O''' - Activate Insert Objects tool
-* '''T''' - Activate Insert Tile Objects tool
-* '''P''' - Activate Insert Polygon Objects tool
-* '''L''' - Activate Insert Polyline Objects tool
+* '''R''' - Activate Insert Rectangle tool
+* '''C''' - Activate Insert Elipse tool
+* '''P''' - Activate Insert Polygon tool
+* '''L''' - Activate Insert Polyline tool
+* '''T''' - Activate Insert Tile tool
 
 === When using the brush tool ===
 
