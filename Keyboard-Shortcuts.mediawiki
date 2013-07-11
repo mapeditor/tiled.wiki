@@ -52,7 +52,7 @@ On Mac, replace Ctrl with the Command key.
 * '''S''' - Activate Select Objects tool
 * '''E''' - Activate Edit Polygons tool
 * '''R''' - Activate Insert Rectangle tool
-* '''C''' - Activate Insert Elipse tool
+* '''C''' - Activate Insert Ellipse tool
 * '''P''' - Activate Insert Polygon tool
 * '''L''' - Activate Insert Polyline tool
 * '''T''' - Activate Insert Tile tool
