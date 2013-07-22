@@ -77,6 +77,8 @@ Can contain: properties, image (since 0.9.0)
 
 ## \<layer> ##
 
+All \<tileset> tags shall occur before the first \<layer> tag so that parsers may rely on having the tilesets before needing to resolve tiles. 
+
 * <b>name:</b> The name of the layer.
 * <i>x:</i> The x coordinate of the layer in tiles. Defaults to 0 and can no longer be changed in Tiled Qt.
 * <i>y:</i> The y coordinate of the layer in tiles. Defaults to 0 and can no longer be changed in Tiled Qt.
