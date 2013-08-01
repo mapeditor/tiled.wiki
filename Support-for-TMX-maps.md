@@ -6,6 +6,9 @@
 * [AndroidTMXLoader](https://github.com/davidmi/Android-TMX-Loader) loads TMX data into an object and renders to an Android Bitmap (limited functionality)
 * [libtiled-java port](http://bci.im/devnewton/fossils/libtiled-android/home) is a port of the libtiled-java to be used on Android phones.
 
+### C/C++
+* [allegro_tiled](https://github.com/dradtke/allegro_tiled) integrates Tiled support with [Allegro 5](http://alleg.sourceforge.net/).
+
 ### C++
 * [C++/Boost](http://www.catnapgames.com/blog/2011/10/10/simple-tmx-tilemap-parser.html) by Tomas Andrle (limited functionality, single cpp file)
 * [C++/TinyXML based loader](http://usefulgamedev.weebly.com/c-tiled-map-loader.html) example by Rohin Knight (limited functionality)
