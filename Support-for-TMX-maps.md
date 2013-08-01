@@ -44,6 +44,7 @@
 * [melonJS](http://www.melonjs.org) A lightweight HTML5 game engine
 * [sprite.js](https://github.com/batiste/sprite.js) A game framework for image sprites.
 * [TMXjs](https://github.com/cdmckay/tmxjs) A JavaScript, jQuery and RequireJS-based TMX (Tile Map XML) parser and renderer.
+* [node-tmx-parser](https://github.com/superjoe30/node-tmx-parser) Works in browserify so for example you could use it in [chem](https://github.com/superjoe30/chem/).
 
 ### indielib-crossplatform
 * [indielib cross-platform](http://www.indielib.com) supports loading TMX maps through the [C++/TinyXML based tmx-parser](http://code.google.com/p/tmx-parser/) by KonoM (BSD)
@@ -65,6 +66,9 @@
 * [TMX Map Loader XNA for Windows Phone 7/8](http://windowsphonedevelopments.com/tmx-map-loader-xna-1-0/) by Lawrence Li. Ready to use, fully implemented XNA Content Pipeline library for TMX files on Windows Phone 7/8. 
 * [XTiled](https://bitbucket.org/vinull/xtiled) by Michael C. Neel and Dylan Wolf, XNA library for loading and rendering TMX maps
 * [XNA map loader](https://github.com/zachmu/tiled-xna) by Kevin Gadd, extended by Stephen Belanger and Zach Musgrave
+
+### Node.js
+* [node-tmx-parser](https://github.com/superjoe30/node-tmx-parser) - loads the TMX file into a JavaScript object
 
 ### PHP
 * [PHP TMX Viewer](https://github.com/sebbu2/php-tmx-viewer) by sebbu : render the map as an image (allow some modifications as well)
