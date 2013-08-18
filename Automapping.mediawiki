@@ -1,6 +1,6 @@
 '''If you are using tiled version 0.8 and below please see [[Automapping in Tiled 0.8 and below]]'''
 
-This article is for Tiled version 0.9 and later. (It also already applies to current daily builds.)
+This article is for Tiled version 0.9 and later.
 
 ==What is AutoMapping?==
 
