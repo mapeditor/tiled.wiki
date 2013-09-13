@@ -17,7 +17,7 @@ Welcome to the Tiled wiki! Here you'll find tutorials, documentation of the [[TM
 
 * [tileset_baker](https://github.com/falanxia/tileset_baker/wiki) - physically merges overlapping tiles, creating a new tileset with the unique combinations for any number of maps. This can make rendering the map a lot faster.
 * [WBTMXTool](http://wasabibit.org/WasabiBit/Dev_Notes.html) - TMX file HD/SD converter
-* [tmxOptimizer](https://github.com/guava7/tmxOptimizer) - Tool for optimizing a TMX map (see [blog post](http://www.guava7.com/2012/tool-for-optimizing-tilemap-tmx-format/))
+* [tmxOptimizer](https://github.com/guava7/tmxOptimizer) - Tool for optimizing a TMX map ([website](http://www.guava7.com/tools-for-developers/))
 * [Remex](https://www.assembla.com/code/rpg-maker-to-tiled-suite/subversion/nodes) - A tool for expanding RPG Maker tilesets for use with Tiled's automapping feature.
 
 ---
