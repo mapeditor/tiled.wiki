@@ -17,12 +17,8 @@
 * [C++/SfTileEngine](https://github.com/Tresky/sf_tile_engine) by Tresky (currently limited functionality)
 
 ### cocos2d
-* [tiled2cocos](http://bitbucket.org/maikg/tiled2cocos/src/) converts TMX files to a [cocos2d](http://cocos2d.org/) MapLayer
-
-### cocos2d-x
+* [tiled2cocos](http://bitbucket.org/maikg/tiled2cocos/src/) converts TMX files to a [cocos2d] (http://cocos2d.org/) MapLayer
 * [cocos2d-x](http://www.cocos2d-x.org/) supports loading TMX maps through the [CCTMXTiledMap](http://www.cocos2d-x.org/reference/native-cpp/V2.1.4/da/d68/classcocos2d_1_1_c_c_t_m_x_tiled_map.html) class.
-
-### cocos2d-iphone
 * [cocos2d-iphone](http://www.cocos2d-iphone.org/) supports loading TMX maps through [CCTMXTiledMap](http://www.cocos2d-iphone.org/api-ref/1.0.0/interface_c_c_t_m_x_tiled_map.html)
 
 ### Eclipse 
@@ -90,6 +86,9 @@
 
 ### Slick2D
 * [Slick2D](http://www.slick2d.org/) supports loading TMX maps with the [org.newdawn.slick.tiled](http://slick.cokeandcode.com/javadoc/org/newdawn/slick/tiled/package-summary.html) package.
+
+### Sprite Kit Framework
+* [Kobold Kit](http://koboldkit.com) is a Sprite Kit game engine with a complete TMX object model (create, load & save TMX maps) and an optimized renderer for orthogonal tilemaps. Isometric support forthcoming.
 
 ### TERRA Engine (Delphi/Pascal)
 * [TERRA Engine](http://pascalgameengine.com/) supports loading and rendering of TMX maps.
