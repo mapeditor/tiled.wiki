@@ -15,6 +15,7 @@
 * [C++/TinyXML based tmx-parser](http://code.google.com/p/tmx-parser/) by KonoM (BSD)
 * C++/Qt based libtiled, used by Tiled itself and included at `src/libtiled` (BSD)
 * [C++/SfTileEngine](https://github.com/Tresky/sf_tile_engine) by Tresky (currently limited functionality)
+* [C++/SFML Tiled map loader](http://trederia.blogspot.co.uk/2013/05/tiled-map-loader-for-sfml.html) by fallahn. (Zlib/libpng)
 
 ### cocos2d
 * [tiled2cocos](http://bitbucket.org/maikg/tiled2cocos/src/) converts TMX files to a [cocos2d] (http://cocos2d.org/) MapLayer
