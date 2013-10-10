@@ -66,6 +66,7 @@
 * [TMX Map Loader XNA for Windows Phone 7/8](http://windowsphonedevelopments.com/tmx-map-loader-xna-1-0/) by Lawrence Li. Ready to use, fully implemented XNA Content Pipeline library for TMX files on Windows Phone 7/8. 
 * [XTiled](https://bitbucket.org/vinull/xtiled) by Michael C. Neel and Dylan Wolf, XNA library for loading and rendering TMX maps
 * [XNA map loader](https://github.com/zachmu/tiled-xna) by Kevin Gadd, extended by Stephen Belanger and Zach Musgrave
+* [TiledSharp](https://github.com/marshallward/TiledSharp): Yet another C# TMX importer library, with Tiled 0.9.1 support. TiledSharp is a generic parser which can be used in any framework, but it cannot be used to render the maps.
 
 ### Node.js
 * [node-tmx-parser](https://github.com/superjoe30/node-tmx-parser) - loads the TMX file into a JavaScript object
