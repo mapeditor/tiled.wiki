@@ -42,6 +42,7 @@
 * [chesterGL](https://github.com/funkaster/ChesterGL) A simple WebGL/canvas game library
 * [KineticJs-Ext](https://github.com/Wappworks/kineticjs-ext) A multi-canvas based game rendering library
 * [melonJS](http://www.melonjs.org) A lightweight HTML5 game engine
+* [Platypus Engine](https://github.com/PBS-KIDS/Platypus/) A robust orthogonal tile game engine with game entity library.
 * [sprite.js](https://github.com/batiste/sprite.js) A game framework for image sprites.
 * [TMXjs](https://github.com/cdmckay/tmxjs) A JavaScript, jQuery and RequireJS-based TMX (Tile Map XML) parser and renderer.
 * [chem-tmx](https://github.com/superjoe30/chem-tmx) Plugin for [chem](https://github.com/superjoe30/chem/) game engine.
