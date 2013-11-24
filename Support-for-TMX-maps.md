@@ -75,6 +75,9 @@
 ### Node.js
 * [node-tmx-parser](https://github.com/superjoe30/node-tmx-parser) - loads the TMX file into a JavaScript object
 
+### OpenFL
+* [openfl-tiled](https://github.com/Kasoki/openfl-tiled) openfl-tiled is a library, which gives openfl developers the ability to use the TILED Map Editor.
+
 ### PHP
 * [PHP TMX Viewer](https://github.com/sebbu2/php-tmx-viewer) by sebbu : render the map as an image (allow some modifications as well)
 
