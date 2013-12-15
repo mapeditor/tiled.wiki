@@ -49,6 +49,7 @@
 * [sprite.js](https://github.com/batiste/sprite.js) A game framework for image sprites.
 * [TMXjs](https://github.com/cdmckay/tmxjs) A JavaScript, jQuery and RequireJS-based TMX (Tile Map XML) parser and renderer.
 * [chem-tmx](https://github.com/superjoe30/chem-tmx) Plugin for [chem](https://github.com/superjoe30/chem/) game engine.
+* [GameJs](http://gamejs.org) JavaScript library for game programming; a thin wrapper to draw on HTML5 canvas and other useful modules for game development
 
 ### indielib-crossplatform
 * [indielib cross-platform](http://www.indielib.com) supports loading TMX maps through the [C++/TinyXML based tmx-parser](http://code.google.com/p/tmx-parser/) by KonoM (BSD)
