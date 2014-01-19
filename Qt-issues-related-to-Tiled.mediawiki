@@ -2,10 +2,14 @@ This page lists Qt issues that are or have been relevant to Tiled.
 
 === Current Issues ===
 
-* [https://bugreports.qt-project.org/browse/QTBUG-6127 QTBUG-6127] - Tablet mouse (Wacom Intuos 3) doesn't accept any mouse click
+No unfixed issues are known, however at the moment no Qt version exists where all of the below issues are fixed due to new regressions. Hoping for the best until Qt 5.2.1 is out.
 
 === Fixed Issues ===
 
+* [https://bugreports.qt-project.org/browse/QTBUG-33906 QTBUG-33906] - Slow wheel scrolling when scrollPerPixel (regression in Qt 5.2.0)
+* [https://bugreports.qt-project.org/browse/QTBUG-6127 QTBUG-6127] - Tablet mouse (Wacom Intuos 3) doesn't accept any mouse click (fixed in Qt 5.2.0)
+* [https://bugreports.qt-project.org/browse/QTBUG-34257 QTBUG-34257] -  Windows: Open menus should close when clicking a menu bar item (regression in Qt 5.1.0 - Qt 5.1.1)
+* NO REPORT - Enabling OpenGL rendering broke input handling (regression in Qt 5.0.0 - Qt 5.0.2)
 * [http://bugreports.qt-project.org/browse/QTBUG-14712 QTBUG-14712] - QListView infinite recursion (regression in Qt 4.6)
 * [http://bugreports.qt-project.org/browse/QTBUG-16235 QTBUG-16235] - Qt 4.8 text underline regression with QGtkStyle
 * [http://bugreports.qt-project.org/browse/QTBUG-13800 QTBUG-13800] - Font autohinting is not used even when enabled in GNOME font settings
