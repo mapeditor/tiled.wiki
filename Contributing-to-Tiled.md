@@ -37,7 +37,7 @@ Tiled also depends directly on [zlib](http://zlib.net/) for supporting compressi
 ```
 $ sudo apt-get install zlib1g-dev
 ```
-On Windows, install the "Complete package" of [Zlib for Windows](http://gnuwin32.sourceforge.net/packages/zlib.htm). If you don't install it to the default location in Program Files, set the `ZLIB_PATH` environment variable to the installation directory you picked.
+On Windows there is no need to install zlib because Tiled can rely on the functions exported from the Qt Core library.
 
 ### Compile and Run
 
