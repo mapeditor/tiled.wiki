@@ -101,6 +101,7 @@
 
 ### Sprite Kit Framework
 * [Kobold Kit](http://koboldkit.com) is a Sprite Kit game engine with a complete TMX object model (create, load & save TMX maps) and an optimized renderer for orthogonal tilemaps. Isometric support forthcoming.
+* [JSTileMap](https://github.com/slycrel/JSTileMap) is a lightweight SpriteKit implementation of the TMX format supporting iOS 7 and above.  Minimal porting required for OS X support.
 
 ### TERRA Engine (Delphi/Pascal)
 * [TERRA Engine](http://pascalgameengine.com/) supports loading and rendering of TMX maps.
