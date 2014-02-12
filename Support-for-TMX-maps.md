@@ -97,6 +97,9 @@
 ### Ruby
 * [tmx gem](https://github.com/shawn42/tmx) by erisdiscord
 
+### SFML
+* [STP](https://github.com/edoren/STP) (SFML TMX Parser) by edoren
+
 ### Slick2D
 * [Slick2D](http://www.slick2d.org/) supports loading TMX maps with the [org.newdawn.slick.tiled](http://slick.cokeandcode.com/javadoc/org/newdawn/slick/tiled/package-summary.html) package.
 
