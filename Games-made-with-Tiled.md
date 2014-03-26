@@ -74,6 +74,14 @@ A 2D platformer / RPG based on Community's Digital Estate Planning episode
 * **Video:** http://www.youtube.com/watch?v=VTUjT9AFyIw
 * **License:** MIT
 
+## Legend of Kalevala
+
+Legend of Kalevala is an exploration/story game in the style of a 2D platform Metroidvania.  Levels are data-driven via two sources: TMX Tiled source files for the layout (such as tiles, layers, trigger points, etc.) and XML to control in-game logic and flow.  [Post-mortem](http://ditdahgames.com/2011/07/legend-of-kalevala-post-mortem/) contains implementation details of how Tiled was used.
+
+[[http://ditdahgames.com/temp/legend-of-kalevala.jpg|frame|width=200px]]
+
+* **Website:** www.kongregate.com/games/chainedlupine/legend-of-kalevala
+* **License:** Proprietary
 
 ## Newton Adventure
 
