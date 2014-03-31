@@ -5,6 +5,8 @@ The scripts are written in Python, which means that you will need to have Python
 <pre>sudo apt-get install python python-networkx</pre>
 followed by your root password. Additionally, you should download the scripts <code>Image2Map.py</code> and <code>MapWriter.py</code> at [https://gist.github.com/bjorn/5498157].
 
+Alternatively, a Node.js version can be found at [https://gist.github.com/phyreman/5857384].
+
 == An quick example ==
 [[images/JansHouse.png|thumb|Screenshots stitched together to create a bitmap|float|frame|align=right]]
 Without further ado, let's try to apply the scripts to obtain a tile map from the picture shown on the right, which has the file name <tt>JansHouse.png</tt>. Closely examining the picture in an image editor will reveal that the tiles in this map are 8 by 8 pixels.
