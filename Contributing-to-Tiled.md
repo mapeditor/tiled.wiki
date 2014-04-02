@@ -12,10 +12,10 @@ While you can use the Git gui to check out the repository, I'm only going to sho
 
 To make a local copy of this repository, use the command advertised there:
 
-```txt
-$ git clone git://github.com/bjorn/tiled.git
-$ cd tiled
-$ git log
+```sh
+git clone git://github.com/bjorn/tiled.git
+cd tiled
+git log
 ```
 
 As the last command shows, this not only gives you a local copy of the source code, but also includes all the development history, allowing you to browse the history quickly and find out what happened until now.
@@ -34,8 +34,8 @@ Get Qt from http://qt-project.org/downloads. The default package ships with Qt C
 
 Tiled also depends directly on [zlib](http://zlib.net/) for supporting compression. On Debian and Ubuntu, zlib can be installed as follows:
 
-```
-$ sudo apt-get install zlib1g-dev
+```sh
+sudo apt-get install zlib1g-dev
 ```
 On Windows there is no need to install zlib because Tiled can rely on the functions exported from the Qt Core library.
 
@@ -45,10 +45,10 @@ Once you have everything installed, you should be able to just open `tiled.pro` 
 
 If you prefer to stick with the command line, you'll find that you can compile and run Tiled using the following commands:
 
-```
-$ qmake        # Generate the Makefiles
-$ make         # Compile Tiled
-$ bin/tiled    # Run Tiled
+```sh
+qmake        # Generate the Makefiles
+make         # Compile Tiled
+bin/tiled    # Run Tiled
 ```
 
 Note that on some systems the `qmake` command is not available (or may default to Qt 3, which Tiled does not compile against). In that case, use `qmake-qt4`, `qmake-qt5` or whatever else is appropriate for your system.
@@ -87,9 +87,9 @@ Edit the code using your favourite editor. While you're at it, always feel free 
 
 Once you think your change is ready, you need to create a commit. Before you create your first commit, you should tell Git who you are. You can do so as follows:
 
-```
-$ git config --global user.name "Real Name Surname"
-$ git config --global user.email "your.email@domain"
+```sh
+git config --global user.name "Real Name Surname"
+git config --global user.email "your.email@domain"
 ```
 
 This information is stored with each commit you make, and makes sure we all know who the author of the change was later on. Note that Git does not have a concept of user accounts, as is common in centralized version control systems like Subversion.
@@ -115,26 +115,26 @@ Now, before you commit, it is generally a good idea to look at the output of <co
 
 Here, Git says that you have modified the files <code>mapscene.cpp</code> and <code>src.pro</code>, and introduced two new files unknown to git (<code>smartbrush.cpp</code> and <code>smartbrush.h</code>). To commit these changes, you would do:
 
-```
-$ git add src/mapscene.cpp
-$ git add src/src.pro
-$ git add src/smartbrush.cpp
-$ git add src/smartbrush.h
-$ git commit
+```sh
+git add src/mapscene.cpp
+git add src/src.pro
+git add src/smartbrush.cpp
+git add src/smartbrush.h
+git commit
 [write commit message in editor that was started]
 ```
 
 Note that in this case, you could also have done this instead of adding all files individually:
 
-```
-$ git add -A
+```sh
+git add -A
 ```
 
 However, this is a bit dangerous, since it adds all files unknown to git, which may include files you don't want to add to version control. Read the output of <code>git status</code> carefully before doing something like that. A safer way would have been:
 
-```
-$ git add src/smartbrush.{cpp,h}
-$ git commit -a
+```sh
+git add src/smartbrush.{cpp,h}
+git commit -a
 ```
 
 Here, the second line tells Git to add all changes to already tracked files to the commit. I find the easiest way to create a commit, however, to be <code>git gui</code>. This allows you to interactively select the parts you want to be part of your commit, review those changes before you commit, and to write your commit message.
@@ -143,16 +143,16 @@ Here, the second line tells Git to add all changes to already tracked files to t
 
 There's many ways to do this. If you are unsure about your change, have somebody review it. Export your commits using:
 
-```
-$ git format-patch origin/master
+```sh
+git format-patch origin/master
 ```
 
 Then, send the file to the mailing list or show it to somebody on IRC. If you want to contribute to the project longer term, you may prefer to create a fork of the Tiled repository on github.com, and push changes there. That allows you to do "pull requests" via the website, and it allows everybody to see what you are changing in Tiled in general.
 
 When your patch is good for inclusion, it will be pushed to the main repository. When updating your local repository, make sure your local changes are rebased on top of the remote ones, by pulling as follows:
 
-```
-$ git pull --rebase
+```sh
+git pull --rebase
 ```
 
 This ensures that accepted commits are dropped, and no unnecessary merge commits are created for commits which haven't been accepted yet.
