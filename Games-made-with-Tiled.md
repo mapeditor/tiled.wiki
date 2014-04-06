@@ -83,6 +83,15 @@ Legend of Kalevala is an exploration/story game in the style of a 2D platform Me
 * **Website:** www.kongregate.com/games/chainedlupine/legend-of-kalevala
 * **License:** Proprietary
 
+## Nautili
+
+Board-style game inspired by the book 'Nautili and tin soldiers' by Oleg Orlov and Riurik Popov.
+
+[[https://i.imgur.com/W3dyGru.png|frame|width=200px]]
+
+* **Website:** https://github.com/aikikode/nautili
+* **Licence:** GPL v3
+
 ## Newton Adventure
 
 A free software platformer with rotatable levels.
