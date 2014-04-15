@@ -152,7 +152,7 @@ The Mana World is a free 2D MMORPG implemented using C++ and SDL. It supports th
 [[images/The_Mana_World_Screenshot.png|frame|width=200px]]
 
 * **Website:** http://themanaworld.org/
-* **Video:** http://www.youtube.com/watch?v=StbqxmSJekY
+* **Video:** http://youtu.be/uKyOxWY7fJE
 * **License:** GPL
 
 ## Tunnel Shoot
