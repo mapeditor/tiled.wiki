@@ -52,7 +52,7 @@
 * [Platypus Engine](https://github.com/PBS-KIDS/Platypus/) A robust orthogonal tile game engine with game entity library.
 * [sprite.js](https://github.com/batiste/sprite.js) A game framework for image sprites.
 * [TMXjs](https://github.com/cdmckay/tmxjs) A JavaScript, jQuery and RequireJS-based TMX (Tile Map XML) parser and renderer.
-* [chem-tmx](https://github.com/superjoe30/chem-tmx) Plugin for [chem](https://github.com/superjoe30/chem/) game engine.
+* [chem-tmx](https://github.com/andrewrk/chem-tmx) Plugin for [chem](https://github.com/andrewrk/chem/) game engine.
 * [GameJs](http://gamejs.org) JavaScript library for game programming; a thin wrapper to draw on HTML5 canvas and other useful modules for game development
 * [Crafty](http://craftyjs.com) JavaScript HTML5 Game Engine; supports loading Tiled maps through an external component [TiledMapBuilder](https://github.com/Kibo/TiledMapBuilder).
 * [Phaser](http://www.phaser.io) A fast, free and fun open source framework supporting both JavaScript and TypeScript.
@@ -83,7 +83,7 @@
 * [NTiled](https://github.com/patriksvensson/ntiled): Generic parser for 0.9.1 tiled maps. Available via NuGet.
 
 ### Node.js
-* [node-tmx-parser](https://github.com/superjoe30/node-tmx-parser) - loads the TMX file into a JavaScript object
+* [node-tmx-parser](https://github.com/andrewrk/node-tmx-parser) - loads the TMX file into a JavaScript object
 
 ### OpenFL
 * [openfl-tiled](https://github.com/Kasoki/openfl-tiled) openfl-tiled is a library, which gives openfl developers the ability to use the TILED Map Editor.
