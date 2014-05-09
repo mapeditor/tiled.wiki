@@ -119,7 +119,7 @@
 ### Unity 3D
 * [Orthello Pro](http://www.wyrmtale.com/products/unity3d-components/orthello-pro) (2D framework) offers [Tiled map support](http://www.wyrmtale.com/orthello-pro/tilemaps).
 * [Tiled Tilemaps](http://karnakgames.com/wp/unity-tiled-tilemaps/) library by Karnak Games adds support for Orthogonal TMX maps to Unity, with automatic collision detection.
-* [Tiled To Unity](https://www.assetstore.unity3d.com/#/content/17260/) 3D (or 2D) pipeline from Tiled to Unity.  Uses prefabs as tiles, can spawn objects from tiles. 
+* [Tiled To Unity](https://www.assetstore.unity3d.com/#/content/17260/) is a 3D pipeline for orthogonal Tiled maps. It uses prefabs as tiles, and can place decorations dynamically on tiles. Supports multiple layers (including object layers).
 * [UniTMX](https://bitbucket.org/PolCPP/unitmx/overview) imports TMX files into a mesh.
 
 ### Vala
