@@ -41,8 +41,12 @@
 ### Haskell
 * [htiled](http://hackage.haskell.org/package/htiled) by [Christian Rødli Amble](https://github.com/chrra).
 
-### HaxePunk
-* [Tiled Loader for HaxePunk](https://github.com/HaxePunk/tiled)
+### Haxe
+* [HaxePunk](https://github.com/HaxePunk/tiled) Tiled Loader for HaxePunk
+* [HaxeFlixel](https://github.com/HaxeFlixel/flixel-addons/tree/dev/flixel/addons/editors/tiled)
+* [Flambe](https://github.com/markknol/Flambe-TMX-tilemap/tree/master/source/flambe/tmx) Tiled support for Flambe
+* [OpenFL](https://github.com/Kasoki/openfl-tiled) "openfl-tiled" is a library, which gives OpenFL developers the ability to use the Tiled Map Editor.
+* [OpenFL + Tiled + Flixel](https://github.com/kasoki/openfl-tiled-flixel) Experimental glue to use "openfl-tiled" with HaxeFlixel
 
 ### HTML5
 * [Canvas Engine](http://canvasengine.net) A framework to create video games in HTML5 Canvas
@@ -84,9 +88,6 @@
 
 ### Node.js
 * [node-tmx-parser](https://github.com/andrewrk/node-tmx-parser) - loads the TMX file into a JavaScript object
-
-### OpenFL
-* [openfl-tiled](https://github.com/Kasoki/openfl-tiled) openfl-tiled is a library, which gives openfl developers the ability to use the TILED Map Editor.
 
 ### PHP
 * [PHP TMX Viewer](https://github.com/sebbu2/php-tmx-viewer) by sebbu : render the map as an image (allow some modifications as well)
