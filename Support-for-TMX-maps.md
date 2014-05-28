@@ -101,6 +101,9 @@
 * [pytmxlib](http://pytmxlib.readthedocs.org/en/v0.1.0/): library for programmatic manipulation of TMX maps
 * [tmx.py](https://bitbucket.org/r1chardj0n3s/pygame-tutorial/src/a383dd24790d/tmx.py) by Richard Jones, from his 2012 PyCon 'Introduction to Game Development' [talk](http://pyvideo.org/video/615/introduction-to-game-development).
 
+### Python/Pyglet
+* [JSON map loader/renderer for pyglet](https://github.com/reidrac/pyglet-tiled-json-map) by Juan J. Martínez (reidrac)
+
 ### Ruby
 * [tmx gem](https://github.com/shawn42/tmx) by erisdiscord
 
