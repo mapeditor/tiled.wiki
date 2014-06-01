@@ -86,9 +86,10 @@ Legend of Kalevala is an exploration/story game in the style of a 2D platform Me
 ## MegaMan vs CutMan
 
 MegaMan vs Cutman is a recreation of the Cutman level from the NES classic made in Unity. All maps made in Tiled.
-[[http://http://www.seanba.com/images/mm-vs-cm-screen.png|frame|width=200px]]
 
-* **Website:** http://http://www.seanba.com/mega-man-in-unity.html
+[[http://www.seanba.com/images/mm-vs-cm-screen.png|frame|width=200px]]
+
+* **Website:** http://www.seanba.com/mega-man-in-unity.html
 
 ## Nautili
 
