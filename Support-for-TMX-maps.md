@@ -66,7 +66,7 @@
 
 ### Java
 * A library for loading TMX files is included with Tiled at `util/java/libtiled-java`.
-* [libgdx](http://libgdx.badlogicgames.com/), a Java-based Android/desktop/HTML5 game library, [provides](http://code.google.com/p/libgdx/wiki/GraphicsTileMaps) a packer, loader and renderer for TMX maps
+* [libgdx](http://libgdx.badlogicgames.com/), a Java-based Android/desktop/HTML5 game library, [provides](https://github.com/libgdx/libgdx/wiki/Tile-maps) a packer, loader and renderer for TMX maps
 
 ### LÖVE / Lua
 * [Simple Tiled Implementation](https://github.com/Karai17/Simple-Tiled-Implementation) Lua loader for the *awesome* LÖVE (Love2d) game framework.
