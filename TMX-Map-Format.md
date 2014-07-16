@@ -8,6 +8,8 @@ See the [change log](#changelog) below when you're interested in what changed be
 
 A DTD-file is served at <http://mapeditor.org/dtd/1.0/map.dtd>. This file is not up-to-date but might be useful for XML-namespacing anyway.
 
+There is an unofficial Schema-file at <https://raw.githubusercontent.com/xalley/tmx-schema/master/tmx.xsd> (only xml, but not cvs, base64, zlib or gzip).
+
 # \<map> #
 
 * <b>version:</b> The TMX format version, generally 1.0.
