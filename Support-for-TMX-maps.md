@@ -8,6 +8,7 @@
 
 ### C/C++
 * [allegro_tiled](https://github.com/dradtke/allegro_tiled) integrates Tiled support with [Allegro 5](http://alleg.sourceforge.net/).
+* [TMX](https://github.com/baylej/tmx/) XML and JSON map loader with Allegro5 and SDL2 examples (BSD).
 
 ### C++
 * [C++/Boost](http://www.catnapgames.com/blog/2011/10/10/simple-tmx-tilemap-parser.html) by Tomas Andrle (limited functionality, single cpp file)
