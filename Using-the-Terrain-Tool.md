@@ -44,7 +44,7 @@ To demonstrate how to use this tool I will describe the steps necessary to repro
 
   ![Drawing Cobblestone](images/terraintool/07-drawing-cobblestone.png)
 
-* Try holding `Control` while drawing. This reduces the modified area to just the closest corner to the mouse, allowing for precision work.
+* Try holding `Control` (`command` on a Mac) while drawing. This reduces the modified area to just the closest corner to the mouse, allowing for precision work.
 
 * Finally, see what happens when you try drawing some dirt on the cobblestone. Because there are no transitions from dirt directly to cobblestone, the Terrain tool first inserts transitions to sand and from there to cobblestone. Neat!
 
