@@ -149,7 +149,7 @@ Levels are made with Tiled using our own engine
 
 Star Command brings to life the challenges and joys of managing a starship. Upgrade your ship, get out into the unknown and watch your crew die grizzly deaths all at your command. Strange and annoying alien civilizations await you at every turn. Manage each of your ships roles, focusing on science skills, tactical combat and ship engineering. Prevent alien invaders from taking over your ship and causing massive amounts of damage with sentry guns. Revive dying crew members with new rooms!
 
-[[http://a1.mzstatic.com/us/r30/Purple/v4/e0/3d/b9/e03db9d9-ff91-e97f-2278-f6f417350f9e/screen568x568.jpeg|frame|width=200px]]
+![](http://a1.mzstatic.com/us/r30/Purple/v4/e0/3d/b9/e03db9d9-ff91-e97f-2278-f6f417350f9e/screen568x568.jpeg)
 
 Tiled is used for player's ship and room layouts as well as storing collisions, doors, AI, and other metadata. We are starting to explore using it for boarding enemy ships, touring space ports, and visiting terrain such as planets and moons.  
 
