@@ -145,6 +145,19 @@ Levels are made with Tiled using our own engine
 * **License:** Proprietary
 
 
+## Star Command
+
+Star Command brings to life the challenges and joys of managing a starship. Upgrade your ship, get out into the unknown and watch your crew die grizzly deaths all at your command. Strange and annoying alien civilizations await you at every turn. Manage each of your ships roles, focusing on science skills, tactical combat and ship engineering. Prevent alien invaders from taking over your ship and causing massive amounts of damage with sentry guns. Revive dying crew members with new rooms!
+
+Tiled is used for player's ship and room layouts as well as storing collisions, doors, AI, and other metadata. We are starting to explore using it for boarding enemy ships, touring space ports, and visiting terrain such as planets and moons.  
+
+* **Website iPhone/iPad:** https://itunes.apple.com/us/app/star-command/id632079234?mt=8
+* **Website Android:** https://play.google.com/store/apps/details?id=com.starcommand.scgame&hl=en
+* **Website:** http://www.starcommandgame.com/
+* **Video:** https://www.youtube.com/watch?v=9TFpIwvHa7s
+* **License:** Proprietary
+
+
 ## Stendhal
 
 Stendhal is a free 2D MMORPG in Java. Supports the Tiled map format natively.
