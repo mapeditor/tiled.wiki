@@ -79,6 +79,13 @@ Plugins = plugins
 Translations = translations
 ```
 
+### Building 64-bit version of Tiled on Windows
+
+- Get the latest Tiled source code from github
+- Install "Microsoft Visual Studio Express 2013 with Update 3 for Windows Desktop" - http://www.visualstudio.com/en-us/downloads/download-visual-studio-vs
+- Use the Qt Online Installer for Windows from http://qt-project.org/downloads, unselect everything but "Qt 5.3 - msvc2013 64-bit OpenGL"
+- Open tiled.pro in Qt Creator, it should suggest setting it up with the default kit with Qt 5.3 and VS 2013. - Select 'tiled' in the target selector (above the Run button), optionally select 'Release' for a faster version, then press Run.
+
 ## Contributing Patches
 
 ### Edit Code and Commit
