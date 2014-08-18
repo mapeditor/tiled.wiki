@@ -2,7 +2,7 @@ The TMX (Tile Map XML) map format used by Tiled is a flexible way to describe a 
 
 In this document we'll go through each element found in this map format. The elements are mentioned in the headers and the list of attributes of the elements are listed right below, followed by a short explanation. Attributes that are deprecated or unsupported by the current version of Tiled are formatted in italics.
 
-See the [change log](#changelog) below when you're interested in what changed between Tiled versions.
+See the [change log](#change-log) below when you're interested in what changed between Tiled versions.
 
 # Document Type Definition #
 
