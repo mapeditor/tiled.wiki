@@ -195,7 +195,7 @@ Turquoise is a retro-style 2D action platformer game made with HTML5 and Javascr
 
 * **Website:** http://jbot-42.github.io/turquoise
 * **Video:** https://www.youtube.com/watch?v=vhn8xVc6GNA
-* **License:** Open Source GPL v2
+* **License:** GPL v2
 
 ## Undead Island
 
