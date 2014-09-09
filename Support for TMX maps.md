@@ -7,7 +7,8 @@
 * [libtiled-java port](http://bci.im/devnewton/fossils/libtiled-android/home) is a port of the libtiled-java to be used on Android phones.
 
 ### C/C++
-* [TSXParser](https://github.com/solar-storm-studios/TSXParser) General *.tsx tileset data loader.
+* [TMXParser](https://github.com/solar-storm-studios/TMXParser) General *.tmx tileset data loader. Intended to be used with TSXParser for external tileset loading. (No internal tileset support)
+* [TSXParser](https://github.com/solar-storm-studios/TSXParser) General *.tsx tileset data loader. Intended to be used with TMXParser. 
 * [allegro_tiled](https://github.com/dradtke/allegro_tiled) integrates Tiled support with [Allegro 5](http://alleg.sourceforge.net/).
 * [TMX](https://github.com/baylej/tmx/) XML and JSON map loader with Allegro5 and SDL2 examples (BSD).
 
