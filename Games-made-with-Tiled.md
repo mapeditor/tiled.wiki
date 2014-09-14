@@ -2,8 +2,8 @@ This page lists games that are known for using Tiled to edit their maps. If you 
 
 ## Bounce On
 
+<img src="images/Bounceon.jpg" width="200" align="right"/>
 A side scrolling roll & jump game with 5 worlds. Levels made with Tiled.
-[[images/Bounceon.jpg|frame|width=200px]]
 
 * **Website iOS:** http://itunes.apple.com/us/app/bounce-on/id300438180
 * **Website Android:** https://play.google.com/store/apps/details?id=com.phobicstudios.bounceon
@@ -12,8 +12,8 @@ A side scrolling roll & jump game with 5 worlds. Levels made with Tiled.
 
 ## Bounce On 2: Drallo's Demise
 
+<img src="images/Bounceon2.jpg" width="200" align="right"/>
 The sequel to the Bounce On with many new features such as 2D/3D graphics and levels with branching paths.
-[[images/Bounceon2.jpg|frame|width=200px]]
 
 * **Website:** http://itunes.apple.com/us/app/bounce-on-2-drallos-demise/id363718040?mt=8
 * **Video:** http://www.youtube.com/watch?v=0a7bzutnxFU
@@ -21,8 +21,8 @@ The sequel to the Bounce On with many new features such as 2D/3D graphics and le
 
 ## Epicenter
 
+<img src="images/Epicenter.jpg" width="200" align="right"/>
 Epicenter is a game about shadows. It's a game about the primal fear of the dark that inhabits us all, and the things that lurk within. Take control of David, a man who finds himself in the middle of a testing facility where the dead far outnumber the living. Discover the harrowing truth behind this decrepit complex, and find out who you are along the way. But tread cautiously; you're anything but alone.
-[[images/Epicenter.jpg|frame|width=200px]]
 
 * **Website:** http://epicenter.koode.org/
 * **Video:** http://www.youtube.com/watch?v=QsT-Z_yajgg
@@ -30,17 +30,17 @@ Epicenter is a game about shadows. It's a game about the primal fear of the dark
 
 ## Evol Online
 
+<img src="http://www.gilawhost.com/images/8phdkwvv.png" width="200" align="right"/>
 Evol Online is a free and open source 2D MMORPG set inside the fantasy world of Aemil.
 Using Tiled for map and level design. 
-[[http://www.gilawhost.com/images/8phdkwvv.png|frame|width=200px]]
 
 * **Website:** http://evolonline.org
 * **License:** CC BY-SA 3.0 && GPLv2
 
 ## Freeeq
 
+<img src="images/screen020.png" width="200" align="right"/>
 A remake of the Amiga game "Skweek" in C++. Support the Tiled map format natively with a small library based on tinyxml.
-[[images/screen020.png|frame|width=200px]]
 
 * **Website:** http://home.gna.org/freeeq/
 * **Video:** http://www.youtube.com/watch?v=7213iF7m0k0
@@ -48,8 +48,8 @@ A remake of the Amiga game "Skweek" in C++. Support the Tiled map format nativel
 
 ## GravBot
 
+<img src="images/Gravbot.png" width="200" align="right"/>
 A game where players navigate a robot around a map and rotate gravity to solve puzzles and find all the batteries.
-[[images/Gravbot.png|frame|width=200px]]
 
 * **Website iOS:** http://itunes.apple.com/us/app/gravbot/id383450069
 * **Website Android:** https://play.google.com/store/apps/details?id=com.phobicstudios.gravbot
@@ -58,8 +58,8 @@ A game where players navigate a robot around a map and rotate gravity to solve p
 
 ## FLARE
 
+<img src="images/Osare.jpg" width="200" align="right"/>
 A free software action roleplaying engine. Uses maps in isometric projection.
-[[images/Osare.jpg|frame|width=200px]]
 
 * **Website:** http://flarerpg.org/
 * **Video:** http://www.youtube.com/watch?v=qAJ7ogpcsj4
@@ -67,8 +67,8 @@ A free software action roleplaying engine. Uses maps in isometric projection.
 
 ## Journey to the Center of Hawkthorne
 
+<img src="http://e.thumbs.redditmedia.com/MDzOS4ybeX34NFSd.png" width="200" align="right"/>
 A 2D platformer / RPG based on Community's Digital Estate Planning episode
-[[http://e.thumbs.redditmedia.com/MDzOS4ybeX34NFSd.png|frame|width=200px]]
 
 * **Website:** http://projecthawkthorne.com
 * **Video:** http://www.youtube.com/watch?v=VTUjT9AFyIw
@@ -76,34 +76,31 @@ A 2D platformer / RPG based on Community's Digital Estate Planning episode
 
 ## Legend of Kalevala
 
+<img src="http://ditdahgames.com/temp/legend-of-kalevala.jpg" width="200" align="right"/>
 Legend of Kalevala is an exploration/story game in the style of a 2D platform Metroidvania.  Levels are data-driven via two sources: TMX Tiled source files for the layout (such as tiles, layers, trigger points, etc.) and XML to control in-game logic and flow.  [Post-mortem](http://ditdahgames.com/2011/07/legend-of-kalevala-post-mortem/) contains implementation details of how Tiled was used.
-
-[[http://ditdahgames.com/temp/legend-of-kalevala.jpg|frame|width=200px]]
 
 * **Website:** www.kongregate.com/games/chainedlupine/legend-of-kalevala
 * **License:** Proprietary
 
 ## MegaMan vs CutMan
 
+<img src="http://www.seanba.com/images/mm-vs-cm-screen.png" width="200" align="right"/>
 MegaMan vs Cutman is a recreation of the Cutman level from the NES classic made in Unity. All maps made in Tiled.
-
-[[http://www.seanba.com/images/mm-vs-cm-screen.png|frame|width=200px]]
 
 * **Website:** http://www.seanba.com/mega-man-in-unity.html
 
 ## Nautili
 
+<img src="https://i.imgur.com/W3dyGru.png" width="200" align="right"/>
 Board-style game inspired by the book 'Nautili and tin soldiers' by Oleg Orlov and Riurik Popov.
-
-[[https://i.imgur.com/W3dyGru.png|frame|width=200px]]
 
 * **Website:** https://github.com/aikikode/nautili
 * **Licence:** GPL v3
 
 ## Newton Adventure
 
+<img src="http://tof.canardpc.com/view/96778a43-c254-4fe7-b89e-46941831b581.jpg" width="200" align="right"/>
 A free software platformer with rotatable levels.
-[[http://tof.canardpc.com/view/96778a43-c254-4fe7-b89e-46941831b581.jpg|frame|width=200px]]
 
 * **Website:** http://devnewton.bci.im
 * **Videos:** http://www.dailymotion.com/devnewton
@@ -111,9 +108,9 @@ A free software platformer with rotatable levels.
 
 ## ScubaDiver
 
+<img src="images/scubadiver.jpg" width="200" align="right"/>
 ScubaDiver is best described as an underwater platform adventure where you bravely explore the depths of the ocean for sunken treasures.. on iPad/Android.
 Levels are made with Tiled using [Marmalade SDK](http://www.madewithmarmalade.com/).
-[[images/scubadiver.jpg|frame|width=200px]]
 
 * **Website iPhone/iPad:** http://itunes.apple.com/us/app/scubadiver/id507451190
 * **Website Android:** https://play.google.com/store/apps/details?id=com.bitblitgames.scubadiver
@@ -123,9 +120,9 @@ Levels are made with Tiled using [Marmalade SDK](http://www.madewithmarmalade.co
 
 ## Sentinel 3: Homeworld
 
+<img src="http://www.origin8.com/screenshots/sentinel31.jpg" width="200" align="right"/>
 The third instalment of the highly acclaimed Sentinel sci-fi tower defense series! Now take the fight to the alien Homeworld and unleash a massive arsenal of weaponry! For iOS/Android/Mac & PC. iOS Metacritic score: 87!
 Levels are made with Tiled, handled using our own engine that blends layers down to one at runtime.
-[[http://www.origin8.com/screenshots/sentinel31.jpg|frame|width=200px]]
 
 * **Website iPhone/iPad:** http://itunes.apple.com/app/sentinel-3-homeworld/id396103539
 * **Website Android:** http://play.google.com/store/apps/details?id=com.Origin8.Sentinel3
@@ -136,9 +133,9 @@ Levels are made with Tiled, handled using our own engine that blends layers down
 
 ## Spunk and Moxie
 
+<img src="http://www.spunkandmoxie.com/wp-content/themes/spunkandmoxie/img/screenshots/7.PNG" width="200" align="right"/>
 Spunk & Moxie is a challenging and addictive game that combines classic platforming with fast paced one-touch action. Collect power-ups to smash, dash, and fly through 30 levels across 3 visually distinct themes that introduce new challenges, puzzles, and mechanics. Available for iOS, Android.
 Levels are made with Tiled using our own engine
-[[http://www.spunkandmoxie.com/wp-content/themes/spunkandmoxie/img/screenshots/7.PNG|frame|width=200px]]
 
 * **Website:** http://www.SpunkAndMoxie.com
 * **Video:** https://www.youtube.com/watch?v=4sXISsrHqd4&hd=1
@@ -162,8 +159,8 @@ Tiled is used for player's ship and room layouts as well as storing collisions, 
 
 ## Stendhal
 
+<img src="http://stendhalgame.org/wiki/images/6/65/Fado_fairies.png" width="200" align="right"/>
 Stendhal is a free 2D MMORPG in Java. Supports the Tiled map format natively.
-[[http://stendhalgame.org/wiki/images/6/65/Fado_fairies.png|frame|width=200px]]
 
 * **Website:** http://arianne.sourceforge.net/game/stendhal.html
 * **Video:** http://www.youtube.com/watch?v=795oXixve64
@@ -171,8 +168,8 @@ Stendhal is a free 2D MMORPG in Java. Supports the Tiled map format natively.
 
 ## The Mana World
 
+<img src="images/The_Mana_World_Screenshot.png" width="200" align="right"/>
 The Mana World is a free 2D MMORPG implemented using C++ and SDL. It supports the Tiled map format natively, and loads them using libxml2.
-[[images/The_Mana_World_Screenshot.png|frame|width=200px]]
 
 * **Website:** http://themanaworld.org/
 * **Video:** http://youtu.be/uKyOxWY7fJE
@@ -180,8 +177,8 @@ The Mana World is a free 2D MMORPG implemented using C++ and SDL. It supports th
 
 ## Tunnel Shoot
 
+<img src="images/Tunnelshoot.jpg" width="200" align="right"/>
 Tunnel Shoot is a game where you avoid and shoot enemies at increasing speeds. The enemies come in a random order of predefined waves made with Tiled object layers, which are wrapped around the Tube.
-[[images/Tunnelshoot.jpg|frame|width=200px]]
 
 * **Website:** http://itunes.apple.com/us/app/tunnel-shoot/id376449570?mt=8
 * **Video:** http://www.youtube.com/watch?v=TQp3YEaXYJM
@@ -197,8 +194,8 @@ Turquoise is a retro-style 2D action platformer game made with HTML5 and Javascr
 
 ## Undead Island
 
+<img src="images/Undeadislandscreen.png" width="200" align="right"/>
 An action adventure game following a ninja that must fight her way through zombies and other undead as she explores a mysterious island.
-[[images/Undeadislandscreen.png|frame|width=200px]]
 
 * **Website:** http://www.teamphobic.com/UndeadIsland
 * **Video:** http://www.youtube.com/watch?v=-mf3cTFogoM
@@ -206,8 +203,8 @@ An action adventure game following a ninja that must fight her way through zombi
 
 ## Vibrant Recycling
 
+<img src="images/vibrantrecycling.png" width="200" align="right"/>
 A game that educates about different types of waste while you can score points for picking it up, or bonus points for catching it! Made with [melonJS](http://www.melonjs.org/).
-[[images/vibrantrecycling.png|frame|width=200px]]
 
 * **Website:** http://vibrantrecycling.ciangames.com/
 * **License:** Proprietary
