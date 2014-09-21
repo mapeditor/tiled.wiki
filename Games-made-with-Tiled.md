@@ -37,6 +37,15 @@ Using Tiled for map and level design.
 * **Website:** http://evolonline.org
 * **License:** CC BY-SA 3.0 && GPLv2
 
+## FLARE
+
+<img src="images/Osare.jpg" width="200" align="right"/>
+A free software action roleplaying engine. Uses maps in isometric projection.
+
+* **Website:** http://flarerpg.org/
+* **Video:** http://www.youtube.com/watch?v=qAJ7ogpcsj4
+* **License:** GPL
+
 ## Freeeq
 
 <img src="images/screen020.png" width="200" align="right"/>
@@ -56,14 +65,13 @@ A game where players navigate a robot around a map and rotate gravity to solve p
 * **Video:** http://www.youtube.com/watch?v=tI9iZ9OPakg
 * **License:** Proprietary
 
-## FLARE
+## Hiragana Game
 
-<img src="images/Osare.jpg" width="200" align="right"/>
-A free software action roleplaying engine. Uses maps in isometric projection.
+<img src="http://rocketcrab.com/Image/TiledScreenThumb.png" width="200" height="150" align="right"/>
+A game to revise the Japanese Hiragana characters through RPG like battles. Battle areas were created in Tiled.
 
-* **Website:** http://flarerpg.org/
-* **Video:** http://www.youtube.com/watch?v=qAJ7ogpcsj4
-* **License:** GPL
+* **Website:** http://rocketcrab.com/HiraganaGame
+* **License:** Proprietary
 
 ## Journey to the Center of Hawkthorne
 
