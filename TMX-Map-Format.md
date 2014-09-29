@@ -160,7 +160,7 @@ The following C++ pseudo-code should make it all clear:
 
 (Since the above code was put together on this wiki page and can't be directly tested, please make sure to report any errors you encounter when basing your parsing code on it, thanks.)
 
-### \<tile\> ###
+### \<tile> ###
 
 * <b>gid:</b> The global tile ID.
 
@@ -201,7 +201,7 @@ When the object has a <code>gid</code> set, then it is represented by the image 
 
 Can contain: properties, ellipse (since 0.9.0), polygon, polyline, <i>image</i>
 
-### \<ellipse/> ###
+### \<ellipse> ###
 
 Used to mark an object as an ellipse. The regular x, y, width, height attributes are used to determine the size of the ellipse.
 
