@@ -18,7 +18,7 @@ There is an unofficial Schema-file at <https://raw.githubusercontent.com/xalley/
 * <b>height:</b> The map height in tiles.
 * <b>tilewidth:</b> The width of a tile.
 * <b>tileheight:</b> The height of a tile.
-* <b>backgroundcolor:</b> The background color of the map. (since 0.9.0)
+* <b>backgroundcolor:</b> The background color of the map. (since 0.9.0, optional)
 
 The <code>tilewidth</code> and <code>tileheight</code> properties determine the general grid size of the map. The individual tiles may have different sizes. Larger tiles will extend at the top and right (anchored to the bottom left).
 
