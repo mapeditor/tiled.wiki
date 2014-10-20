@@ -270,7 +270,7 @@ Below are described the changes/additions that were made to the TMX format for r
 ```
 
 * Terrain information was added to tileset definitions (this is generally not very relevant for games):
-```
+```xml
 <tileset>
     ...
     <terraintypes>
@@ -284,14 +284,14 @@ Below are described the changes/additions that were made to the TMX format for r
 * There is preliminary support for a "staggered" (isometric) projection (new value for the `orientation` attribute of the `map` element).
 
 * A basic image layer type was added:
-```
+```xml
 <imagelayer ...>
     <image source="..."/>
 </imagelayer>
 ```
 
 * Added ellipse object shape. Same parameters as rectangular objects, but marked as ellipse with a child element:
-```
+```xml
 <object ...>
     <ellipse/>
 </object>
@@ -303,7 +303,7 @@ Below are described the changes/additions that were made to the TMX format for r
 ```
 
 * Added initial (non-GUI) support for individual and/or embedded tile images (since there is no way to set this up in Tiled Qt but only in Tiled Java or with [pytmxlib](https://github.com/encukou/pytmxlib), this is not very important to support at the moment):
-```
+```xml
 <tileset ...>
     <tile id="[n]">
         <!-- an embedded image -->
@@ -326,7 +326,7 @@ Below are described the changes/additions that were made to the TMX format for r
 * Tilesets can now have custom properties (using the <code>properties</code> child element, just like everything else).
 
 * Tilesets now support defining a drawing offset in pixels, which is to be used when drawing any tiles from that tileset. Example:
-```
+```xml
 <tileset name="perspective_walls" tilewidth="64" tileheight="64">
     <tileoffset x="-32" y="0"/>
     ...
