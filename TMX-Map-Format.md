@@ -46,7 +46,7 @@ This element is used to specify an offset in pixels, to be applied when drawing 
 
 ### \<image> ####
 
-* <b>format:</b> Used for embedded images, in combination with a `data` child element. (since 0.9.0)
+* <b>format:</b> Used for embedded images, in combination with a `data` child element. Valid values are file extensions like `png`, `gif`, `jpg`, `bmp`, etc. (since 0.9.0)
 * <i>id:</i> Used by some versions of Tiled Java. Deprecated and unsupported by Tiled Qt.
 * <b>source:</b> The reference to the tileset image file (Tiled supports most common image formats).
 * <b>trans:</b> Defines a specific color that is treated as transparent (example value: "FF00FF" for magenta).
