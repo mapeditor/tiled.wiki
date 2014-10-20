@@ -13,12 +13,13 @@ There is an unofficial Schema-file at <https://raw.githubusercontent.com/xalley/
 # \<map> #
 
 * <b>version:</b> The TMX format version, generally 1.0.
-* <b>orientation:</b> Map orientation. Tiled supports "orthogonal", "isometric" and "staggered" (since 0.9.0) at the moment.
+* <b>orientation:</b> Map orientation. Tiled supports "orthogonal", "isometric" and "staggered" (since 0.9) at the moment.
 * <b>width:</b> The map width in tiles.
 * <b>height:</b> The map height in tiles.
 * <b>tilewidth:</b> The width of a tile.
 * <b>tileheight:</b> The height of a tile.
-* <b>backgroundcolor:</b> The background color of the map. (since 0.9.0, optional)
+* <b>backgroundcolor:</b> The background color of the map. (since 0.9, optional)
+* <b>renderorder:</b> The order in which tiles on tile layers are rendered. Valid values are `right-down` (the default), `right-up`, `left-down` and `left-up`. In all cases, the map is drawn row-by-row. (since 0.10, but only supported for orthogonal maps at the moment)
 
 The <code>tilewidth</code> and <code>tileheight</code> properties determine the general grid size of the map. The individual tiles may have different sizes. Larger tiles will extend at the top and right (anchored to the bottom left).
 
@@ -251,9 +252,15 @@ Below are described the changes/additions that were made to the TMX format for r
 
 ## Tiled git (master) ##
 
+* Added `hexagonal` to the supported values for the `orientation` attribute on the `map` element. This also adds `staggerindex` (`even` or `odd`) and `staggerdirection` (`rows` or `columns`) and `hexsidelength` (integer value) attributes to the `map` element, in order to support the many variations of staggered hexagonal. The `staggerindex` attribute is now also supported when using the `staggered` map orientation.
+
+## Tiled 0.10.0 ##
+
 * Tile objects can now be horizontally or vertically flipped. This is stored in the `gid` attribute using the same mechanism as for regular tiles. The image is expected to be flipped without affecting its position, same way as flipped tiles.
 
 * Objects can be rotated freely. The rotation is stored in degrees as a `rotation` attribute, with positive rotation going clockwise.
+
+* The render order of the tiles on tile layers can be configured in a number of ways through a new `renderorder` property on the `map` element. Valid values are `right-down` (the default), `right-up`, `left-down` and `left-up`. In all cases, the map is drawn row-by-row. This is only supported for orthogonal maps at the moment.
 
 ## Tiled 0.9.0 ##
 
