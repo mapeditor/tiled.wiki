@@ -23,12 +23,14 @@ There is an unofficial Schema-file at <https://raw.githubusercontent.com/xalley/
 
 The <code>tilewidth</code> and <code>tileheight</code> properties determine the general grid size of the map. The individual tiles may have different sizes. Larger tiles will extend at the top and right (anchored to the bottom left).
 
+A map contains three different kinds of layers. Tile layers were once the only type, and are simply called `layer`, object layers have the `objectgroup` tag and image layers use the `imagelayer` tag. The order in which these layers appear is the order in which the layers are rendered by Tiled.
+
 Can contain: properties, tileset, layer, objectgroup, imagelayer
 
 ## \<tileset> ##
 
 * <b>firstgid:</b> The first global tile ID of this tileset (this global ID maps to the first tile in this tileset).
-* <b>source:</b> If this tileset is stored in an external TSX (Tile Set XML) file, this attribute refers to that file. That TSX file has the same structure as the <tileset> attribute as described here. (There is the <b>firstgid</b> attribute missing and this <b>source</b> attribute is also not there. These two attributes are kept in the TMX map, since they are map specific.)
+* <b>source:</b> If this tileset is stored in an external TSX (Tile Set XML) file, this attribute refers to that file. That TSX file has the same structure as the `<tileset>` element described here. (There is the <b>firstgid</b> attribute missing and this <b>source</b> attribute is also not there. These two attributes are kept in the TMX map, since they are map specific.)
 * <b>name:</b> The name of this tileset.
 * <b>tilewidth:</b> The (maximum) width of the tiles in this tileset.
 * <b>tileheight:</b> The (maximum) height of the tiles in this tileset.
