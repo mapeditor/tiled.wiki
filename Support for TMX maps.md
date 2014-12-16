@@ -105,7 +105,7 @@
 
 ### Python
 * [pytmxlib](http://pytmxlib.readthedocs.org/en/latest/): library for programmatic manipulation of TMX maps
-* [tmx](https://pypi.python.org/pypi/tmx): a simple library for reading and writing TMX files.
+* [tmx](https://www.gitorious.org/python-tmx): a simple library for reading and writing TMX files.
 
 ### Python/Pygame
 * [Pygame map loader](http://www.pygame.org/project/1158/) by dr0id
