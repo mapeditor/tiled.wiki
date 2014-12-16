@@ -106,7 +106,8 @@
 ### Python/Pygame
 * [Pygame map loader](http://www.pygame.org/project/1158/) by dr0id
 * [PyTMX](https://github.com/bitcraft/PyTMX) by Leif Theden (bitcraft)
-* [pytmxlib](http://pytmxlib.readthedocs.org/en/v0.1.0/): library for programmatic manipulation of TMX maps
+* [pytmxlib](http://pytmxlib.readthedocs.org/en/latest/): library for programmatic manipulation of TMX maps
+* [tmx](https://pypi.python.org/pypi/tmx): a simple library for reading and writing TMX files.
 * [tmx.py](https://bitbucket.org/r1chardj0n3s/pygame-tutorial/src/a383dd24790d/tmx.py) by Richard Jones, from his [2012 PyCon 'Introduction to Game Development' talk](http://pyvideo.org/video/615/introduction-to-game-development).
 * [TMX](https://github.com/renfredxh/tmx), a fork of tmx.py and a port to Python3.  A demo called pylletTown can be found [here](https://github.com/renfredxh/pylletTown).
 
