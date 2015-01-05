@@ -8,7 +8,6 @@ Welcome to the Tiled wiki! Here you'll find tutorials, documentation of the [[TM
 * [[Automapping]] - The Automapping feature explained + links to external explanations of automapping 
 * [[Using Commands]] - Running shell commands and other programs from Tiled
 * [[Using the Terrain Tool]] - Easily make sure your sand borders your water properly.
-* [Map-Tiler](https://github.com/NonlinearIdeas/Map-Tiler) - Take a group of "layer images" (walls, floors, etc.) and turn them into a tileset and a Tiled file.  Removes duplicate tiles as it imports, has support for generating rooms, and other features.
 
 ## External articles
 
@@ -21,6 +20,7 @@ Welcome to the Tiled wiki! Here you'll find tutorials, documentation of the [[TM
 * [WBTMXTool](http://wasabibit.org/WasabiBit/Dev_Notes.html) - TMX file HD/SD converter
 * [tmxOptimizer](https://github.com/guava7/tmxOptimizer) - Tool for optimizing a TMX map ([website](http://www.guava7.com/tools-for-developers/))
 * [Remex](https://www.assembla.com/code/rpg-maker-to-tiled-suite/subversion/nodes) - A tool for expanding RPG Maker tilesets for use with Tiled's automapping feature.
+* [Map-Tiler](https://github.com/NonlinearIdeas/Map-Tiler) - Take a group of "layer images" (walls, floors, etc.) and turn them into a tileset and a Tiled file.  Removes duplicate tiles as it imports, has support for generating rooms, and other features.
 
 ---
 
