@@ -8,6 +8,7 @@ Welcome to the Tiled wiki! Here you'll find tutorials, documentation of the [[TM
 * [[Automapping]] - The Automapping feature explained + links to external explanations of automapping 
 * [[Using Commands]] - Running shell commands and other programs from Tiled
 * [[Using the Terrain Tool]] - Easily make sure your sand borders your water properly.
+* [[Map-Tiler]] - Take a group of "layer images" (walls, floors, etc.) and turn them into a tileset and a Tiled file.  Removes duplicate tiles as it imports, has support for generating rooms, and other features.
 
 ## External articles
 
