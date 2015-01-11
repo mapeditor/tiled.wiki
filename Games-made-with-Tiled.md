@@ -216,3 +216,10 @@ A game that educates about different types of waste while you can score points f
 
 * **Website:** http://vibrantrecycling.ciangames.com/
 * **License:** Proprietary
+
+## Titanium Warfare
+
+![](http://www.wailmouse.com/photoblog/wp-content/uploads/2015/01/device-2015-01-01-121224.png)
+Titanium Warfare is 2D turn-based strategy game. It has 21 army units to battle in four epic campaigns and multiplayer.
+* **Website** http://www.wailmouse.com/?page_id=290
+* **Android** https://play.google.com/store/apps/details?id=com.wailmouse.titaniumwarfare&hl=en
