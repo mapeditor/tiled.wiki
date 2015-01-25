@@ -4,7 +4,7 @@
 
 ### Android-java
 * [AndroidTMXLoader](https://github.com/davidmi/Android-TMX-Loader) loads TMX data into an object and renders to an Android Bitmap (limited functionality)
-* [libtiled-java port](http://bci.im/devnewton/fossils/libtiled-android/home) is a port of the libtiled-java to be used on Android phones.
+* [libtiled-java port](http://chiselapp.com/user/devnewton/repository/libtiled-android/index) is a port of the libtiled-java to be used on Android phones.
 
 ### C
 * [allegro_tiled](https://github.com/dradtke/allegro_tiled) integrates Tiled support with [Allegro 5](http://alleg.sourceforge.net/).
