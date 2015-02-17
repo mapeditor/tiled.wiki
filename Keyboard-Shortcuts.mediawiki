@@ -14,17 +14,17 @@ On Mac, replace Ctrl with the Command key.
 * '''Ctrl + Object Move''' - Snaps to the tile grid.
 * '''Middle Click''' or '''space bar''' - Hold to reposition the tile map.
 * '''F5''' - Run the [[Using Commands|default command]]
+* '''Ctrl + X''' - Cut
 * '''Ctrl + C''' - Copy
 * '''Ctrl + V''' - Paste
-* '''Ctrl + X''' - Cut
 * '''Del''' - Delete (since 0.8.0)
 * '''H''' - Toggle highlighting of the current layer (since 0.8.0)
 * '''A''' - [[Automapping]] (since 0.8.0)
 * '''Alt + C''' - Copy current position of mouse cursor to clipboard (in tile coordinates) (since 0.8.0)
 * '''Ctrl + Shift + D''' - Duplicate active layer
 * '''F2''' - Rename current layer
-* '''PgUp''' - Select previous layer (above current layer)
-* '''PgDown''' - Select next layer (below current layer)
+* '''Ctrl + PgUp''' - Select previous layer (above current layer)
+* '''Ctrl + PgDown''' - Select next layer (below current layer)
 * '''Ctrl + Shift + Up''' - Move current layer up 
 * '''Ctrl + Shift + Down''' - Move current layer up 
 * '''Ctrl + Shift + H''' - Toggle visibility (only active layer visible / all layers visible)
@@ -50,11 +50,17 @@ On Mac, replace Ctrl with the Command key.
 === When an object layer is selected ===
 
 * '''S''' - Activate Select Objects tool
+** '''PgUp''' - Raise selected objects (with Manual object drawing order)
+** '''PgDown''' - Lower selected objects (with Manual object drawing order)
+** '''Home''' - Move selected objects to Top (with Manual object drawing order)
+** '''End''' - Move selected objects to Bottom (with Manual object drawing order)
 * '''E''' - Activate Edit Polygons tool
 * '''R''' - Activate Insert Rectangle tool
 * '''C''' - Activate Insert Ellipse tool
 * '''P''' - Activate Insert Polygon tool
 * '''L''' - Activate Insert Polyline tool
+** '''Enter''' - Finish creating object
+** '''Escape''' - Cancel creating object
 * '''T''' - Activate Insert Tile tool
 
 === When using the brush tool ===
