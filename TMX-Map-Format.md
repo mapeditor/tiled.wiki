@@ -184,6 +184,7 @@ Can contain: properties, object
 
 ### \<object> ###
 
+* <i>id:</i> Id of the object. Each object that is placed on map gets unique id. And even if object was deleted no one gets it's id again. Can not be changed in Tiled Qt.
 * <b>name:</b> The name of the object. An arbitrary string.
 * <b>type:</b> The type of the object. An arbitrary string.
 * <b>x:</b> The x coordinate of the object in pixels.
