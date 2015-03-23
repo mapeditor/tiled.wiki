@@ -141,5 +141,8 @@
 * [UniTMX](https://bitbucket.org/PolCPP/unitmx/overview) imports TMX files into a mesh.
 * [X-UniTMX](https://bitbucket.org/Chaoseiro/x-unitmx) supports almost all Tiled 0.10 features. Imports TMX/XML files into Sprite Objects or Meshes.
 
+### Unreal Engine 4
+* [Paper2D](https://forums.unrealengine.com/showthread.php?3539-Project-Paper2D) provides built-in support for tile maps and tile sets, importing JSON exported from Tiled.
+
 ### Vala
 * [librpg](https://github.com/JumpLink/librpg) A library to load and handle spritesets (own format) and orthogonal TMX maps. 
