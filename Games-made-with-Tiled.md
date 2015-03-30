@@ -82,6 +82,19 @@ A 2D platformer / RPG based on Community's Digital Estate Planning episode
 * **Video:** http://www.youtube.com/watch?v=VTUjT9AFyIw
 * **License:** MIT
 
+## Kisnard Online
+
+Kisnard Online is a free to play, 2d, 32 bit graphics, live action, fantasy, medieval mmorpg.  It has been in active development since 2009 and runs on computers with Java 1.7+ installed.  It features many systems and features - Backpack/Bank, Character, Race/Stats, Skills/Leveling, Quests, Shops, Guilds, PvM/PvP, Crafting, Spells, Gemology, Enchantments, Friends, Parties, and more.
+
+![](http://www.kisnardonline.com/images/misc/zzzz_promo672x372.png)
+
+Tiled is used for a gigantic 6000 x 3000 world map.  Tiled makes building immersive worlds possible.
+
+* **Website:** http://www.KisnardOnline.com/
+* **Facebook:** https://www.facebook.com/KisnardOnline
+* **Features:** http://www.KisnardOnline.com/features.php
+* **License:** Proprietary
+
 ## Legend of Kalevala
 
 <img src="http://ditdahgames.com/temp/legend-of-kalevala.jpg" width="200" align="right"/>
