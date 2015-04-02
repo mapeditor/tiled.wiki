@@ -148,20 +148,10 @@ Here, the second line tells Git to add all changes to already tracked files to t
 
 ### Feeding Your Change Back Upstream
 
-There's many ways to do this. If you are unsure about your change, have somebody review it. Export your commits using:
+Generally this guide should have all you need to know for the github workflow:
 
-```sh
-git format-patch origin/master
-```
+https://help.github.com/articles/using-pull-requests/
 
-Then, send the file to the mailing list or show it to somebody on IRC. If you want to contribute to the project longer term, you may prefer to create a fork of the Tiled repository on github.com, and push changes there. That allows you to do "pull requests" via the website, and it allows everybody to see what you are changing in Tiled in general.
-
-When your patch is good for inclusion, it will be pushed to the main repository. When updating your local repository, make sure your local changes are rebased on top of the remote ones, by pulling as follows:
-
-```sh
-git pull --rebase
-```
-
-This ensures that accepted commits are dropped, and no unnecessary merge commits are created for commits which haven't been accepted yet.
+Alternatively, feel free to e-mail me raw patch files produced with `git format-patch` if this has your preference.
 
 _Happy coding!_
