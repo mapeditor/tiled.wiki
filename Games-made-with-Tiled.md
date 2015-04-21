@@ -67,10 +67,10 @@ A game where players navigate a robot around a map and rotate gravity to solve p
 
 ## Hiragana Game
 
-<img src="http://rocketcrab.com/Image/TiledScreenThumb.png" width="200" height="150" align="right"/>
+<img src="https://rocketcrab.com/Image/TiledScreenThumb.png" width="200" height="150" align="right"/>
 A game to revise the Japanese Hiragana characters through RPG like battles. Battle areas were created in Tiled.
 
-* **Website:** http://rocketcrab.com/HiraganaGame
+* **Website:** https://rocketcrab.com/HiraganaGame
 * **License:** Proprietary
 
 ## Journey to the Center of Hawkthorne
