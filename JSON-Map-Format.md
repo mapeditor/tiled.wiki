@@ -15,8 +15,8 @@ The following fields can be found in a Tiled JSON file:
 | tilewidth       | int      | Map grid width.                               |
 | tileheight      | int      | Map grid height.                              |
 | orientation     | string   | Orthogonal, isometric, or staggered           |
-| layers          | array    | Array of [Layers](#Layer)                     |
-| tilesets        | array    | Array of [Tilesets](#Tileset)                 |
+| layers          | array    | Array of [Layers](#layer)                     |
+| tilesets        | array    | Array of [Tilesets](#tileset)                 |
 | backgroundcolor | string   | Hex-formatted color (#RRGGBB) (Optional)      |
 | renderorder     | string   | Rendering direction (orthogonal maps only)    |
 | properties      | object   | String key-value pairs                        |
@@ -55,7 +55,7 @@ The following fields can be found in a Tiled JSON file:
 | x          | int    | Horizontal layer offset. Always 0 in Tiled Qt.   |
 | y          | int    | Vertical layer offset. Always 0 in Tiled Qt.     |
 | data       | int    | Array of GIDs. `tilelayer` only.                 |
-| objects    | object | Array of [Objects](#Object). `objectgroup` only. |
+| objects    | object | Array of [Objects](#object). `objectgroup` only. |
 | properties | object | string key-value pairs.                          |
 | opacity    | float  | Value between 0 and 1                            |
 | draworder  | string | ???                                              |
@@ -169,7 +169,7 @@ The following fields can be found in a Tiled JSON file:
         } 
 ```
 
-## <a id="tiles"></a> Tilemap Tiles ##
+## Tiles ##
 | Field          | Type   | Description                                       |
 | -------------- | ------ | ------------------------------------------------- |
 | terrain        | array  | index of terrain for each corner of tile          |
@@ -200,7 +200,7 @@ Example:
 }
 ```
 
-## <a id="tiles"></a> Tilemap Terrain ##
+## Terrain ##
 | Field          | Type   | Description                                       |
 | -------------- | ------ | ------------------------------------------------- |
 | name           | string | Name of terrain                                   |
