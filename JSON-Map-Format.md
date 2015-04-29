@@ -22,6 +22,28 @@ The following fields can be found in a Tiled JSON file:
 | properties      | object   | String key-value pairs                        |
 | nextobjectid    | int      | Auto-increments for each placed object        |
 
+## Map Example ##
+```json
+{ 
+  "backgroundcolor":"#656667",
+  "height":4,
+  "layers":[ ],
+  "nextobjectid":1,
+  "orientation":"orthogonal",
+  "properties":
+  {
+    "mapProperty1":"one",
+    "mapProperty2":"two"
+  },
+  "renderorder":"right-down",
+  "tileheight":32,
+  "tilesets":[ ],
+  "tilewidth":32,
+  "version":1,
+  "width":4
+}
+```
+
 # <a id="layer"></a> Layer #
 | Field      | Type   | Description                                      |
 | ---------- | ------ | ------------------------------------------------ |
@@ -38,6 +60,45 @@ The following fields can be found in a Tiled JSON file:
 | opacity    | float  | Value between 0 and 1                            |
 | draworder  | string | ???                                              |
 
+## Tile Layer Example ##
+```json
+{
+  "data":[1, 2, 1, 2, 3, 1, 3, 1, 2, 2, 3, 3, 4, 4, 4, 1],
+  "height":4,
+  "name":"ground",
+  "opacity":1,
+  "properties":
+     {
+      "tileLayerProp":"1"
+     },
+  "type":"tilelayer",
+  "visible":true,
+  "width":4,
+  "x":0,
+  "y":0
+}
+```
+
+## Object Layer Example ##
+```json
+{
+  "draworder":"topdown",
+    "height":0,
+    "name":"people",
+    "objects":[ ],
+    "opacity":1,
+    "properties":
+    {
+      "layerProp1": "someStringValue"
+    },
+    "type":"objectgroup",
+    "visible":true,
+    "width":0,
+    "x":0,
+    "y":0
+}
+```
+
 # <a id="object"></a> Object #
 | Field      | Type   | Description                                    |
 | ---------- | ------ | ---------------------------------------------- |
@@ -53,6 +114,26 @@ The following fields can be found in a Tiled JSON file:
 | rotation   | float  | Angle in degrees clockwise                     |
 | gid        | int    | GID, only if object comes from a Tilemap       |
 
+## Object Example ##
+```json
+{
+  "gid":5,
+  "height":0,
+  "id":1,
+  "name":"villager",
+  "properties":
+  {
+    "hp":"12"
+  },
+  "rotation":0,
+  "type":"npc",
+  "visible":true,
+  "width":0,
+  "x":32,
+  "y":32
+}
+```
+
 # <a id="tileset"></a> Tileset #
 | Field          | Type   | Description                                       |
 | -------------- | ------ | ------------------------------------------------- |
@@ -67,3 +148,77 @@ The following fields can be found in a Tiled JSON file:
 | margin         | int    | Buffer between image edge and first tile (pixels) |
 | spacing        | int    | Spacing between adjacent tiles in image (pixels)  |
 | tileproperties | object | Per-tile properties, indexed by gid as string     |
+| terrains       | array  | Array of [Terrains](#terrain) (optional)          |
+| tiles          | object | Gid-indexed [Tiles](#tiles) (optional)            |
+
+## Tileset Example ##
+```json
+        {
+         "firstgid":1,
+         "image":"..\/image\/terrain.png",
+         "imageheight":192,
+         "imagewidth":256,
+         "margin":0,
+         "name":"terrain",
+         "properties":
+            {
+
+            },
+         "spacing":0,
+         "tilewidth":32
+        } 
+```
+
+## <a id="tiles"></a> Tilemap Tiles ##
+| Field          | Type   | Description                                       |
+| -------------- | ------ | ------------------------------------------------- |
+| terrain        | array  | index of terrain for each corner of tile          |
+
+A tilemap with terrain definitions may include a "tiles" JSON object.
+Each key is a local ID of a tile within the tileset.
+Each value is an length-4 array where each element is the index of a
+[terrain](#terrain) on one corner of the tile.
+The order of indices is: top-left, top-right, bottom-left, bottom-right.
+
+Example:
+
+```json
+"tiles":
+{
+  "0":
+  {
+    "terrain":[0, 0, 0, 0]
+  },
+  "11":
+  {
+    "terrain":[0, 1, 0, 1]
+  },
+  "12":
+  {
+    "terrain":[1, 1, 1, 1]
+  }
+}
+```
+
+## <a id="tiles"></a> Tilemap Terrain ##
+| Field          | Type   | Description                                       |
+| -------------- | ------ | ------------------------------------------------- |
+| name           | string | Name of terrain                                   |
+| tile           | int    | Local ID of tile representing terrain             |
+
+Example:
+```json
+"terrains":[
+{
+  "name":"ground",
+    "tile":0
+}, 
+{
+  "name":"chasm",
+  "tile":12
+}, 
+{
+  "name":"cliff",
+  "tile":36
+}],
+```
