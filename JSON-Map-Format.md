@@ -44,7 +44,7 @@ The following fields can be found in a Tiled JSON file:
 }
 ```
 
-# <a id="layer"></a> Layer #
+# Layer #
 | Field      | Type   | Description                                      |
 | ---------- | ------ | ------------------------------------------------ |
 | width      | int    | Column count. Same as map width in Tiled Qt.     |
@@ -99,7 +99,7 @@ The following fields can be found in a Tiled JSON file:
 }
 ```
 
-# <a id="object"></a> Object #
+# Object #
 | Field      | Type   | Description                                    |
 | ---------- | ------ | ---------------------------------------------- |
 | id         | int    | Incremental id - unique across all objects     |
@@ -134,7 +134,7 @@ The following fields can be found in a Tiled JSON file:
 }
 ```
 
-# <a id="tileset"></a> Tileset #
+# Tileset #
 | Field          | Type   | Description                                       |
 | -------------- | ------ | ------------------------------------------------- |
 | firstgid       | int    | GID corresponding to the first tile in the set    |
