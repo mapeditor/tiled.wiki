@@ -184,7 +184,7 @@ Can contain: properties, object
 
 ### \<object> ###
 
-* <i>id:</i> Id of the object. Each object that is placed on map gets unique id. And even if object was deleted no one gets it's id again. Can not be changed in Tiled Qt.
+* <b>id:</b> Unique ID of the object. Each object that is placed on a map gets a unique id. Even if an object was deleted, no object gets the same ID. Can not be changed in Tiled Qt. (since Tiled 0.11.0)
 * <b>name:</b> The name of the object. An arbitrary string.
 * <b>type:</b> The type of the object. An arbitrary string.
 * <b>x:</b> The x coordinate of the object in pixels.
@@ -255,7 +255,10 @@ Below are described the changes/additions that were made to the TMX format for r
 
 ## Tiled git (master) ##
 
+## Tiled 0.11.0 ##
+
 * Added `hexagonal` to the supported values for the `orientation` attribute on the `map` element. This also adds `staggerindex` (`even` or `odd`) and `staggerdirection` (`rows` or `columns`) and `hexsidelength` (integer value) attributes to the `map` element, in order to support the many variations of staggered hexagonal. The `staggerindex` attribute is now also supported when using the `staggered` map orientation.
+* Added an `id` attribute to the `object` element, which stores a map-unique ID of the object.
 
 ## Tiled 0.10.0 ##
 
