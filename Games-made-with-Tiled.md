@@ -151,15 +151,23 @@ Levels are made with Tiled, handled using our own engine that blends layers down
 * **Video:** http://www.youtube.com/watch?feature=player_embedded&v=oY4UYnBEttQ
 * **License:** Proprietary
 
+## Freeeq
 
-## Spunk and Moxie
+<img src="images/screen020.png" width="200" align="right"/>
+A remake of the Amiga game "Skweek" in C++. Support the Tiled map format natively with a small library based on tinyxml.
 
-<img src="http://www.spunkandmoxie.com/wp-content/themes/spunkandmoxie/img/screenshots/7.PNG" width="200" align="right"/>
-Spunk & Moxie is a challenging and addictive game that combines classic platforming with fast paced one-touch action. Collect power-ups to smash, dash, and fly through 30 levels across 3 visually distinct themes that introduce new challenges, puzzles, and mechanics. Available for iOS, Android.
-Levels are made with Tiled using our own engine
+* **Website:** http://home.gna.org/freeeq/
+* **Video:** http://www.youtube.com/watch?v=7213iF7m0k0
+* **License:** GPL
 
-* **Website:** http://www.SpunkAndMoxie.com
-* **Video:** https://www.youtube.com/watch?v=4sXISsrHqd4&hd=1
+
+## Shovel Knight
+
+<img src="http://cdn.akamai.steamstatic.com/steam/apps/250760/ss_c10f7b4ff13255c54fd54a8df92b30d102df3c8f.600x338.jpg?t=1429819516" width="200" align="right"/>
+Shovel Knight is a sweeping classic action adventure game with awesome gameplay, memorable characters, and an 8-bit retro aesthetic. It's a hot mashup of new and old! You play as the eponymous Shovel Knight, a small knight with a huge quest. Shovel Knight has come to this land with two goals: to defeat the evil Enchantress and quest for his lost beloved. He wields a Shovel Blade: a multipurpose weapon whose techniques have now been lost to the ages. Always honest and helpful, Shovel Knight is a shining example of the code of Shovelry: Slash Mercilessly and Dig Tirelessly! 
+
+* **Website:** http://yachtclubgames.com/shovel-knight/
+* **Video:** https://www.youtube.com/watch?v=BHvJ5GQoTac
 * **License:** Proprietary
 
 
