@@ -163,7 +163,7 @@ A remake of the Amiga game "Skweek" in C++. Support the Tiled map format nativel
 
 ## Shovel Knight
 
-<img src="http://cdn.akamai.steamstatic.com/steam/apps/250760/ss_c10f7b4ff13255c54fd54a8df92b30d102df3c8f.600x338.jpg?t=1429819516" width="200" align="right"/>
+<img src="http://upload.wikimedia.org/wikipedia/en/c/c8/Shovel_knight_cover.jpg" width="200" align="right"/>
 Shovel Knight is a sweeping classic action adventure game with awesome gameplay, memorable characters, and an 8-bit retro aesthetic. It's a hot mashup of new and old! You play as the eponymous Shovel Knight, a small knight with a huge quest. Shovel Knight has come to this land with two goals: to defeat the evil Enchantress and quest for his lost beloved. He wields a Shovel Blade: a multipurpose weapon whose techniques have now been lost to the ages. Always honest and helpful, Shovel Knight is a shining example of the code of Shovelry: Slash Mercilessly and Dig Tirelessly! 
 
 * **Website:** http://yachtclubgames.com/shovel-knight/
