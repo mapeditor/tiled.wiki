@@ -29,6 +29,13 @@ These libraries typically include only a TMX parser, but no rendering support. T
 ### Objective-C` & `Swift
 * [TilemapKit](http://tilemapkit.com) is an actively maintained TMX loader and hierarchical tilemap object model for use with iOS projects. Can be integrated with any C/C++/Objective-C/Swift codebase and used for custom renderers.
 
+### Python
+* [pytmxlib](http://pytmxlib.readthedocs.org/en/latest/): library for programmatic manipulation of TMX maps
+* [python-tmx](http://python-tmx.nongnu.org): a simple library for reading and writing TMX files.
+
+### Ruby
+* [tmx gem](https://github.com/shawn42/tmx) by erisdiscord
+
 ## TMX Support by Game Engine
 
 Following entries are integrated solutions for specific game engines. They are typically of little to no use if you're not using said game engine.
@@ -111,10 +118,6 @@ Following entries are integrated solutions for specific game engines. They are t
 ### Pike
 * [TMX parser](https://gitorious.org/tmx-parser): a simple loader for TMX maps (CSV format only).
 
-### Python
-* [pytmxlib](http://pytmxlib.readthedocs.org/en/latest/): library for programmatic manipulation of TMX maps
-* [python-tmx](http://python-tmx.nongnu.org): a simple library for reading and writing TMX files.
-
 ### Python/Pygame
 * [Pygame map loader](http://www.pygame.org/project/1158/) by dr0id
 * [PyTMX](https://github.com/bitcraft/PyTMX) by Leif Theden (bitcraft)
@@ -123,9 +126,6 @@ Following entries are integrated solutions for specific game engines. They are t
 
 ### Python/Pyglet
 * [JSON map loader/renderer for pyglet](https://github.com/reidrac/pyglet-tiled-json-map) by Juan J. Martínez (reidrac)
-
-### Ruby
-* [tmx gem](https://github.com/shawn42/tmx) by erisdiscord
 
 ### SDL
 * [C++/TinyXML/SDL based loader](http://usefulgamedev.weebly.com/c-tiled-map-loader.html) example by Rohin Knight (limited functionality)
