@@ -7,7 +7,6 @@ These libraries typically include only a TMX parser, but little to no rendering 
 
 ### C++
 * [C++/Boost](http://www.catnapgames.com/blog/2011/10/10/simple-tmx-tilemap-parser.html) by Tomas Andrle (limited functionality, single cpp file)
-* [C++/TinyXML based loader](http://usefulgamedev.weebly.com/c-tiled-map-loader.html) example by Rohin Knight (limited functionality)
 * [C++/TinyXML based tmx-parser](http://code.google.com/p/tmx-parser/) by KonoM (BSD)
   - [andrewrk](https://github.com/andrewrk)'s [fork](https://github.com/andrewrk/tmxparser)
 * C++/Qt based libtiled, used by Tiled itself and included at [`src/libtiled`](https://github.com/bjorn/tiled/tree/master/src/libtiled) (BSD)
@@ -137,6 +136,9 @@ Following entries are integrated solutions for specific game engines. They are t
 
 ### Ruby
 * [tmx gem](https://github.com/shawn42/tmx) by erisdiscord
+
+### SDL
+* [C++/TinyXML/SDL based loader](http://usefulgamedev.weebly.com/c-tiled-map-loader.html) example by Rohin Knight (limited functionality)
 
 ### SFML
 * [STP](https://github.com/edoren/STP) (SFML TMX Parser) by edoren
