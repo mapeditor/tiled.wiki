@@ -76,6 +76,10 @@ Following entries are integrated solutions for specific game engines. They are t
 ### Construct 2 - Scirra
 * [Construct 2](http://www.scirra.com), since the Beta Release 149, officially supports TMX maps, and importing it by simple dragging the file inside the editor. [Official Note](https://www.scirra.com/construct2/releases/r149)
 
+### Corona SDK
+
+* [Lime](https://github.com/OutlawGameTools/Lime2DTileEngine) is a 2D engine for making tile-based games with Corona SDK and Tiled
+
 ### Flixel
 * Lithander demonstrated his [Flash TMX parser combined with Flixel rendering](http://blog.pixelpracht.net/?p=59) 
 
