@@ -23,6 +23,12 @@ These libraries typically include only a TMX parser, but no rendering support. T
 ### D
 * [tiledMap.d](https://gist.github.com/gdm85/9896961) simple single-layer and single-tileset example to load a map and its tileset in [D language](http://dlang.org/). It also contains basic rendering logic using [DSFML](https://github.com/Jebbs/DSFML/)
 
+### Eclipse 
+* [eclipse-tiled-mapper](https://code.google.com/p/eclipse-tiled-mapper/) Eclipse plugin aimed to provide TMX editing support. [Source](http://code.google.com/p/eclipse-tiled-mapper/source/checkout)
+
+### Haskell
+* [htiled](http://hackage.haskell.org/package/htiled) by [Christian Rødli Amble](https://github.com/chrra).
+
 ### Java
 * A library for loading TMX files is included with Tiled at [`util/java/libtiled-java`](https://github.com/bjorn/tiled/tree/master/util/java/libtiled-java).
 * Android-Specific:
@@ -50,25 +56,19 @@ Following entries are integrated solutions for specific game engines. They are t
 * [allegro_tiled](https://github.com/dradtke/allegro_tiled) integrates Tiled support with [Allegro 5](http://alleg.sourceforge.net/).
 
 ### cocos2d
-* [tiled2cocos](http://bitbucket.org/maikg/tiled2cocos/src/) converts TMX files to a [cocos2d] (http://cocos2d.org/) MapLayer
-* [cocos2d-x](http://www.cocos2d-x.org/) supports loading TMX maps through the [CCTMXTiledMap](http://www.cocos2d-x.org/reference/native-cpp/V2.1.4/da/d68/classcocos2d_1_1_c_c_t_m_x_tiled_map.html) class.
-* [cocos2d-objc](http://www.cocos2d-objc.org/) (previously known as: cocos2d-iphone, cocos2d-swift, cocos2d-spritebuilder) supports loading TMX maps through [CCTiledMap](http://www.cocos2d-objc.org/docs/api/Classes/CCTiledMap.html)
+* [tiled2cocos](http://bitbucket.org/maikg/tiled2cocos/src/) converts TMX files to a [cocos2d (Python)] (http://cocos2d.org/) MapLayer
+* [cocos2d-x (C++)](http://www.cocos2d-x.org/) supports loading TMX maps through the [CCTMXTiledMap](http://www.cocos2d-x.org/reference/native-cpp/V2.1.4/da/d68/classcocos2d_1_1_c_c_t_m_x_tiled_map.html) class.
+* [cocos2d-objc (Objective-C, Swift)](http://www.cocos2d-objc.org/) (previously known as: cocos2d-iphone, cocos2d-swift, cocos2d-spritebuilder) supports loading TMX maps through [CCTiledMap](http://www.cocos2d-objc.org/docs/api/Classes/CCTiledMap.html)
 * [TilemapKit](http://tilemapkit.com) is an actively maintained tilemapping framework for Cocos2D. It supports all TMX tilemap types, including staggered iso and all hex variations.
 
 ### Construct 2 - Scirra
 * [Construct 2](http://www.scirra.com), since the Beta Release 149, officially supports TMX maps, and importing it by simple dragging the file inside the editor. [Official Note](https://www.scirra.com/construct2/releases/r149)
 
-### Eclipse 
-* [eclipse-tiled-mapper](http://code.google.com/p/eclipse-tiled-mapper/downloads/list) Eclipse plugin aimed to provide TMX editing support. [Source](http://code.google.com/p/eclipse-tiled-mapper/source/checkout)
-
-### Flash/Flixel
-* Lithander demonstrated his [Flash TMX parser combined with Flixel rendering](http://blog.pixelpracht.net/?p=59) (a [FlashPunk version](http://flashpunk.net/forums/index.php?topic=2654.0) is also available) 
+### Flixel
+* Lithander demonstrated his [Flash TMX parser combined with Flixel rendering](http://blog.pixelpracht.net/?p=59) 
 
 ### Game Maker
 * [Tiled2GM Converter](http://gmc.yoyogames.com/index.php?showtopic=539494) by Dmi7ry
-
-### Haskell
-* [htiled](http://hackage.haskell.org/package/htiled) by [Christian Rødli Amble](https://github.com/chrra).
 
 ### Haxe
 * [HaxePunk](https://github.com/HaxePunk/tiled) Tiled Loader for HaxePunk
