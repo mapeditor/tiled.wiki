@@ -1,22 +1,21 @@
 ## TMX Support by Programming Language
 
-These libraries typically include only a TMX parser, but little to no rendering support. They can be used universally and should not require a specific game engine.
+These libraries typically include only a TMX parser, but no rendering support. They can be used universally and should not require a specific game engine or graphics library.
 
 ### C
 * [TMX](https://github.com/baylej/tmx/) XML and JSON map loader with Allegro5 and SDL2 examples (BSD).
 
 ### C++
 * [C++/Boost](http://www.catnapgames.com/blog/2011/10/10/simple-tmx-tilemap-parser.html) by Tomas Andrle (limited functionality, single cpp file)
-* [C++/TinyXML based tmx-parser](http://code.google.com/p/tmx-parser/) by KonoM (BSD)
-  - [andrewrk](https://github.com/andrewrk)'s [fork](https://github.com/andrewrk/tmxparser)
+* [C++/TinyXML based tmx-parser](https://github.com/andrewrk/tmxparser) (BSD)
+  - [Original version](http://code.google.com/p/tmx-parser/) by KonoM is discontinued.
 * C++/Qt based libtiled, used by Tiled itself and included at [`src/libtiled`](https://github.com/bjorn/tiled/tree/master/src/libtiled) (BSD)
-* [C++/SfTileEngine](https://github.com/Tresky/sf_tile_engine) by Tresky (currently limited functionality)
 * [C++11x/TinyXml2 libtmx-parser](https://github.com/halsafar/libtmx-parser) by halsafar. (zlib/tinyxml2)
 * [C++11/TinyXml2 libtmx](https://github.com/jube/libtmx) by jube, for reading only (ISC licence). See [documentation](http://jube.github.io/libtmx/index.html).
 * [TMXParser](https://github.com/solar-storm-studios/TMXParser) General *.tmx tileset data loader. Intended to be used with TSXParser for external tileset loading. (No internal tileset support)
 * [TSXParser](https://github.com/solar-storm-studios/TSXParser) General *.tsx tileset data loader. Intended to be used with TMXParser. 
 
-### C#
+### C\#
 * [XNA map loader](https://github.com/zachmu/tiled-xna) by Kevin Gadd, extended by Stephen Belanger and Zach Musgrave
 * [TiledSharp](https://github.com/marshallward/TiledSharp): Yet another C# TMX importer library, with Tiled 0.11 support. TiledSharp is a generic parser which can be used in any framework, but it cannot be used to render the maps. Available via NuGet.
 * [NTiled](https://github.com/patriksvensson/ntiled): Generic parser for 0.9.1 tiled maps. Available via NuGet.
@@ -143,6 +142,7 @@ Following entries are integrated solutions for specific game engines. They are t
 ### SFML
 * [STP](https://github.com/edoren/STP) (SFML TMX Parser) by edoren
 * [C++/SFML Tiled map loader](http://trederia.blogspot.co.uk/2013/05/tiled-map-loader-for-sfml.html) by fallahn. (Zlib/libpng)
+* [C++/SfTileEngine](https://github.com/Tresky/sf_tile_engine) by Tresky (currently limited functionality)
 
 ### Slick2D
 * [Slick2D](http://www.slick2d.org/) supports loading TMX maps with the [org.newdawn.slick.tiled](http://slick.cokeandcode.com/javadoc/org/newdawn/slick/tiled/package-summary.html) package.
