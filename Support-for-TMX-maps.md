@@ -115,14 +115,18 @@ Following entries are integrated solutions for specific game engines. They are t
 ### Pike
 * [TMX parser](https://gitorious.org/tmx-parser): a simple loader for TMX maps (CSV format only).
 
-### Python/Pygame
+### Pygame
 * [Pygame map loader](http://www.pygame.org/project/1158/) by dr0id
 * [PyTMX](https://github.com/bitcraft/PyTMX) by Leif Theden (bitcraft)
 * [tmx.py](https://bitbucket.org/r1chardj0n3s/pygame-tutorial/src/a383dd24790d/tmx.py) by Richard Jones, from his [2012 PyCon 'Introduction to Game Development' talk](http://pyvideo.org/video/615/introduction-to-game-development).
 * [TMX](https://github.com/renfredxh/tmx), a fork of tmx.py and a port to Python3.  A demo called pylletTown can be found [here](https://github.com/renfredxh/pylletTown).
 
-### Python/Pyglet
+### Pyglet
 * [JSON map loader/renderer for pyglet](https://github.com/reidrac/pyglet-tiled-json-map) by Juan J. Martínez (reidrac)
+* [PyTMX](https://github.com/bitcraft/PyTMX) by Leif Theden (bitcraft)
+
+### PySDL2
+* [PyTMX](https://github.com/bitcraft/PyTMX) by Leif Theden (bitcraft)
 
 ### SDL
 * [C++/TinyXML/SDL based loader](http://usefulgamedev.weebly.com/c-tiled-map-loader.html) example by Rohin Knight (limited functionality)
@@ -133,7 +137,7 @@ Following entries are integrated solutions for specific game engines. They are t
 * [C++/SfTileEngine](https://github.com/Tresky/sf_tile_engine) by Tresky (currently limited functionality)
 
 ### Slick2D
-* [Slick2D](http://www.slick2d.org/) supports loading TMX maps with the [org.newdawn.slick.tiled](http://slick.cokeandcode.com/javadoc/org/newdawn/slick/tiled/package-summary.html) package.
+* [Slick2D](http://slick.ninjacave.com) supports loading TMX maps through [TiledMap](http://slick.ninjacave.com/javadoc/org/newdawn/slick/tiled/TiledMap.html).
 
 ### Sprite Kit Framework
 * [TilemapKit](http://tilemapkit.com) is an actively maintained tilemapping framework for Sprite Kit. It supports all TMX tilemap types, including staggered iso and all hex variations.
