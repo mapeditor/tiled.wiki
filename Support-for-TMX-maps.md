@@ -26,7 +26,7 @@ These libraries typically include only a TMX parser, but little to no rendering 
 * [tiledMap.d](https://gist.github.com/gdm85/9896961) simple single-layer and single-tileset example to load a map and its tileset in [D language](http://dlang.org/). It also contains basic rendering logic using [DSFML](https://github.com/Jebbs/DSFML/)
 
 ### Java
-* A library for loading TMX files is included with Tiled at `util/java/libtiled-java`.
+* A library for loading TMX files is included with Tiled at [`util/java/libtiled-java`](https://github.com/bjorn/tiled/tree/master/util/java/libtiled-java).
 
 ### Objective-C & Swift
 * [TilemapKit](http://tilemapkit.com) is an actively maintained TMX loader and hierarchical tilemap object model for use with iOS projects. Can be integrated with any C/C++/Objective-C/Swift codebase and used for custom renderers.
