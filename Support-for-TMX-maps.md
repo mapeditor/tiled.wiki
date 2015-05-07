@@ -10,7 +10,7 @@ These libraries typically include only a TMX parser, but little to no rendering 
 * [C++/TinyXML based loader](http://usefulgamedev.weebly.com/c-tiled-map-loader.html) example by Rohin Knight (limited functionality)
 * [C++/TinyXML based tmx-parser](http://code.google.com/p/tmx-parser/) by KonoM (BSD)
   - [andrewrk](https://github.com/andrewrk)'s [fork](https://github.com/andrewrk/tmxparser)
-* C++/Qt based libtiled, used by Tiled itself and included at `src/libtiled` (BSD)
+* C++/Qt based libtiled, used by Tiled itself and included at [`src/libtiled`](https://github.com/bjorn/tiled/tree/master/src/libtiled) (BSD)
 * [C++/SfTileEngine](https://github.com/Tresky/sf_tile_engine) by Tresky (currently limited functionality)
 * [C++11x/TinyXml2 libtmx-parser](https://github.com/halsafar/libtmx-parser) by halsafar. (zlib/tinyxml2)
 * [C++11/TinyXml2 libtmx](https://github.com/jube/libtmx) by jube, for reading only (ISC licence). See [documentation](http://jube.github.io/libtmx/index.html).
