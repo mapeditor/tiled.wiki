@@ -1,3 +1,10 @@
+This list is divided into two sections:
+
+- TMX Support by Programming Language
+- TMX Support by Game Engine
+
+First list is for developers who plan on implementing their own renderer. Second list is for developers already using (or considering) a particular game engine / graphics library who would rather pass on having to write their own tilemap renderer.
+
 ## TMX Support by Programming Language
 
 These libraries typically include only a TMX parser, but no rendering support. They can be used universally and should not require a specific game engine or graphics library.
