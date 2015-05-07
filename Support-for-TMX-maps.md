@@ -25,10 +25,9 @@ These libraries typically include only a TMX parser, but no rendering support. T
 
 ### Java
 * A library for loading TMX files is included with Tiled at [`util/java/libtiled-java`](https://github.com/bjorn/tiled/tree/master/util/java/libtiled-java).
-
-#### Java (Android-Specific)
-* [AndroidTMXLoader](https://github.com/davidmi/Android-TMX-Loader) loads TMX data into an object and renders to an Android Bitmap (limited functionality)
-* [libtiled-java port](http://chiselapp.com/user/devnewton/repository/libtiled-android/index) is a port of the libtiled-java to be used on Android phones.
+* Android-Specific:
+    - [AndroidTMXLoader](https://github.com/davidmi/Android-TMX-Loader) loads TMX data into an object and renders to an Android Bitmap (limited functionality)
+    - [libtiled-java port](http://chiselapp.com/user/devnewton/repository/libtiled-android/index) is a port of the libtiled-java to be used on Android phones.
 
 ### Objective-C` & `Swift
 * [TilemapKit](http://tilemapkit.com) is an actively maintained TMX loader and hierarchical tilemap object model for use with iOS projects. Can be integrated with any C/C++/Objective-C/Swift codebase and used for custom renderers.
