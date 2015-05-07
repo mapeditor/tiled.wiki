@@ -38,6 +38,9 @@ These libraries typically include only a TMX parser, but no rendering support. T
 ### Objective-C` & `Swift
 * [TilemapKit](http://tilemapkit.com) is an actively maintained TMX loader and hierarchical tilemap object model for use with iOS projects. Can be integrated with any C/C++/Objective-C/Swift codebase and used for custom renderers.
 
+### PHP
+* [PHP TMX Viewer](https://github.com/sebbu2/php-tmx-viewer) by sebbu : render the map as an image (allow some modifications as well)
+
 ### Python
 * [pytmxlib](http://pytmxlib.readthedocs.org/en/latest/): library for programmatic manipulation of TMX maps
 * [python-tmx](http://python-tmx.nongnu.org): a simple library for reading and writing TMX files.
@@ -73,7 +76,6 @@ Following entries are integrated solutions for specific game engines. They are t
 ### Haxe
 * [HaxePunk](https://github.com/HaxePunk/tiled) Tiled Loader for HaxePunk
 * [HaxeFlixel](https://github.com/HaxeFlixel/flixel-addons/tree/dev/flixel/addons/editors/tiled)
-* [Flambe](https://github.com/markknol/Flambe-TMX-tilemap/tree/master/source/flambe/tmx) Tiled support for Flambe
 * [OpenFL](https://github.com/Kasoki/openfl-tiled) "openfl-tiled" is a library, which gives OpenFL developers the ability to use the Tiled Map Editor.
 * [OpenFL + Tiled + Flixel](https://github.com/kasoki/openfl-tiled-flixel) Experimental glue to use "openfl-tiled" with HaxeFlixel
 
@@ -109,9 +111,6 @@ Following entries are integrated solutions for specific game engines. They are t
 
 ### Node.js
 * [node-tmx-parser](https://github.com/andrewrk/node-tmx-parser) - loads the TMX file into a JavaScript object
-
-### PHP
-* [PHP TMX Viewer](https://github.com/sebbu2/php-tmx-viewer) by sebbu : render the map as an image (allow some modifications as well)
 
 ### Pike
 * [TMX parser](https://gitorious.org/tmx-parser): a simple loader for TMX maps (CSV format only).
