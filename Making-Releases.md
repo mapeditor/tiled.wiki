@@ -4,7 +4,7 @@ First, make sure you can compile Tiled. See [[Contributing to Tiled]] for instru
 
 Open the Terminal, and cd into the base folder of your tiled checkout.
 
-Run `qmake` to set up the release configuration. The following command will set it up to build in release mode for 32 and 64 bit systems. The `-spec macx-g++` will make sure it generates a makefile and not an Xcode project.
+Run `qmake` to set up the release configuration. The following command will set it up to build in release mode for 32 and 64 bit systems.
 
 	qmake -r CONFIG+=release CONFIG+=x86 CONFIG+=x86_64
 
