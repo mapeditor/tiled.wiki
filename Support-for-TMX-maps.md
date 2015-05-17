@@ -34,7 +34,7 @@ These libraries typically include only a TMX parser, but no rendering support. T
 
 ### Go
 
-* [salviati/go-tmx](https://github.com/salviati/go-tmx)
+* [github.com/salviati/go-tmx/tmx](https://github.com/salviati/go-tmx)
 
 ### Haskell
 * [htiled](http://hackage.haskell.org/package/htiled) by [Christian Rødli Amble](https://github.com/chrra).
