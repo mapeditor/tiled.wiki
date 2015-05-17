@@ -32,6 +32,10 @@ These libraries typically include only a TMX parser, but no rendering support. T
 ### D
 * [tiledMap.d](https://gist.github.com/gdm85/9896961) simple single-layer and single-tileset example to load a map and its tileset in [D language](http://dlang.org/). It also contains basic rendering logic using [DSFML](https://github.com/Jebbs/DSFML/)
 
+### Go
+
+* [salviati/go-tmx](https://github.com/salviati/go-tmx)
+
 ### Haskell
 * [htiled](http://hackage.haskell.org/package/htiled) by [Christian Rødli Amble](https://github.com/chrra).
 
