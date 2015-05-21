@@ -2,7 +2,10 @@ This page lists Qt issues that are or have been relevant to Tiled.
 
 === Current Issues ===
 
-No unfixed issues are known, however at the moment no Qt version exists where all of the below issues are fixed due to new regressions. Hoping for the best until Qt 5.2.1 is out.
+The following issues currently prevent OpenGL-accelerated rendering from being available on OS X:
+
+* [https://bugreports.qt.io/browse/QTBUG-39210 QTBUG-39210] - Rendering issues when using OpenGL and unified toolbar on Mac OS X
+* [https://bugreports.qt.io/browse/QTBUG-43299 QTBUG-43299] - QmainWindow doesn't switch to full screen on Mac OS 10.10 properly when there is a native widget
 
 === Fixed Issues ===
 
