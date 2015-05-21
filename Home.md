@@ -9,6 +9,7 @@ Welcome to the Tiled wiki! This wiki supplements the [Tiled Documentation](http:
 
 The following pages used to be available here but have moved to the [Tiled Documentation](http://doc.mapeditor.org/) site:
 
+* [TMX Map Format](http://doc.mapeditor.org/reference/tmx-map-format/) - The official reference
 * [Support for TMX maps](http://doc.mapeditor.org/reference/support-for-tmx-maps/) - A lot of frameworks can already load your tile maps!
 * [Using Commands](http://doc.mapeditor.org/manual/using-commands/) - Running shell commands and other programs from Tiled
 * [Using the Terrain Tool](http://doc.mapeditor.org/manual/using-the-terrain-tool/) - Easily make sure your sand borders your water properly.
