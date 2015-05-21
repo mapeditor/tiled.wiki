@@ -1,13 +1,17 @@
-Welcome to the Tiled wiki! Here you'll find tutorials, documentation of the [[TMX map format]], maybe some future planning and last but not least a list of [[games made with Tiled]].
+Welcome to the Tiled wiki! This wiki supplements the [Tiled Documentation](http://doc.mapeditor.org/) with  more dynamic pages, pages related to development and 3rd party articles.
 
+* [[Games made with Tiled]] - Showing various games that have used Tiled for their levels.
 * [[Contributing to Tiled]] - How to check out Tiled from git, compile it, and send changes back.
 * [[Best Practices]] - How you can work with Tiled.
 * [[Keyboard Shortcuts]] - Get to know your way around Tiled.
-* [[Support for TMX maps]] - A lot of frameworks can already load your tile maps!
 * [[Import from Image]] - Generating Tiled maps from bitmaps
 * [[Automapping]] - The Automapping feature explained + links to external explanations of automapping 
-* [[Using Commands]] - Running shell commands and other programs from Tiled
-* [[Using the Terrain Tool]] - Easily make sure your sand borders your water properly.
+
+The following pages used to be available here but have moved to the [Tiled Documentation](http://doc.mapeditor.org/) site:
+
+* [Support for TMX maps](http://doc.mapeditor.org/reference/support-for-tmx-maps/) - A lot of frameworks can already load your tile maps!
+* [Using Commands](http://doc.mapeditor.org/manual/using-commands/) - Running shell commands and other programs from Tiled
+* [Using the Terrain Tool](http://doc.mapeditor.org/manual/using-the-terrain-tool/) - Easily make sure your sand borders your water properly.
 
 ## External articles
 
@@ -21,7 +25,3 @@ Welcome to the Tiled wiki! Here you'll find tutorials, documentation of the [[TM
 * [tmxOptimizer](https://github.com/phamdaniel/tmxOptimizer) - Tool for optimizing a TMX map
 * [Remex](https://www.assembla.com/code/rpg-maker-to-tiled-suite/subversion/nodes) - A tool for expanding RPG Maker tilesets for use with Tiled's automapping feature.
 * [Map-Tiler](https://github.com/NonlinearIdeas/Map-Tiler) - Take a group of "layer images" (walls, floors, etc.) and turn them into a tileset and a Tiled file.  Removes duplicate tiles as it imports, has support for generating rooms, and other features.  This is very handy when you create maps or levels in layers in a vector or pixel art editor.
-
----
-
-Currently the wiki content is in process of being ported over from the [MediaWiki hosted at SourceForge](http://sourceforge.net/apps/mediawiki/tiled/index.php?title=Main_Page).
