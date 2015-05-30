@@ -4,6 +4,7 @@ Since I've reached the first milestone on [Patreon](https://www.patreon.com/bjor
 
 ### Tiled 0.13
 
+* Use tile probability also in random mode
 * Variation mapping (library of tile stamps with random variation picking)
 * Add encoding and compression to exports as well [#343](https://github.com/bjorn/tiled/issues/343)
 * Mark the start or end point of lines [#601](https://github.com/bjorn/tiled/issues/601)
