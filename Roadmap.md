@@ -1,0 +1,24 @@
+Since I've reached the first milestone on [Patreon](https://www.patreon.com/bjorn) I'm working on Tiled for one full day per week (every Monday). On this page I will maintain a list of the tasks I plan to work on next (in top to bottom order) and roughly associate them with future Tiled releases.
+
+*This page is always a work-in-progress. Feedback is welcome!*
+
+### Tiled 0.13
+
+* Variation mapping (library of tile stamps with random variation picking)
+* Add encoding and compression to exports as well [#343](https://github.com/bjorn/tiled/issues/343)
+* Mark the start or end point of lines [#601](https://github.com/bjorn/tiled/issues/601)
+
+### Tiled 0.14
+
+* Write and read external tileset references in JSON files [#801](https://github.com/bjorn/tiled/issues/801)
+
+### Tiled 1.0
+
+* Unable to change tileset image source in UI [#331](https://github.com/bjorn/tiled/issues/331)
+* Allow editing tileset parameters [#773](https://github.com/bjorn/tiled/issues/773)
+* Tiled Doesn't Load TMX If Files Have Been Moved [#913](https://github.com/bjorn/tiled/issues/913)
+* Write basic user manual
+
+### Tiled 1.1
+
+* Added tools to create and modify bezier objects [#776](https://github.com/bjorn/tiled/issues/776)
