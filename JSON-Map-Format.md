@@ -58,7 +58,7 @@ The following fields can be found in a Tiled JSON file:
 | objects    | object | Array of [Objects](#object). `objectgroup` only. |
 | properties | object | string key-value pairs.                          |
 | opacity    | float  | Value between 0 and 1                            |
-| draworder  | string | "topdown" (default) or "index"                   |
+| draworder  | string | "topdown" (default) or "index". `objectgroup` only. |
 
 ## Tile Layer Example ##
 ```json
