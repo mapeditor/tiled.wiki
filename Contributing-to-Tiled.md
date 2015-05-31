@@ -1,4 +1,4 @@
-If you already know a bit of C++, contributing to the Qt version of Tiled is not hard! All you need to do is learn how to use the [Git version control system](http://git-scm.com/) and the [Qt application framework](http://qt-project.org/). But you can do either as you go along.
+If you already know a bit of C++, contributing to the Qt version of Tiled is not hard! All you need to do is learn how to use the [Git version control system](http://git-scm.com/) and the [Qt application framework](http://www.qt.io/developers/). But you can do either as you go along.
 
 ## Checking Out the Source Using Git
 
@@ -30,9 +30,9 @@ As the last command shows, this not only gives you a local copy of the source co
 
 ### Install Qt and zlib
 
-Get Qt from http://qt-project.org/downloads. The default package ships with Qt Creator, which provides an easy way to compile & run Tiled, as well as being a powerful IDE for making changes to Tiled.
+Get Qt from http://www.qt.io/download-open-source/. The default package ships with Qt Creator, which provides an easy way to compile & run Tiled, as well as being a powerful IDE for making changes to Tiled.
 
-Tiled also depends directly on [zlib](http://zlib.net/) for supporting compression. On Debian and Ubuntu, zlib can be installed as follows:
+Tiled also depends on [zlib](http://zlib.net/) for supporting compression. On Debian and Ubuntu, zlib can be installed as follows:
 
 ```sh
 sudo apt-get install zlib1g-dev
