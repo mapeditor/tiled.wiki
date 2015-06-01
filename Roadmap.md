@@ -23,3 +23,4 @@ Since I've reached the first milestone on [Patreon](https://www.patreon.com/bjor
 ### Tiled 1.1
 
 * Added tools to create and modify bezier objects [#776](https://github.com/bjorn/tiled/issues/776)
+* Simple object type property library [#367](https://github.com/bjorn/tiled/issues/367)
