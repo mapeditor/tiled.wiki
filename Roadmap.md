@@ -5,13 +5,14 @@ Since I've reached the first milestone on [Patreon](https://www.patreon.com/bjor
 ### Tiled 0.13
 
 * Use tile probability also in random mode
-*  Add tile stamp memory with support for variations [#969](https://github.com/bjorn/tiled/issues/969)
+* Add tile stamp memory with support for variations [#969](https://github.com/bjorn/tiled/issues/969)
 * Add encoding and compression to exports as well [#343](https://github.com/bjorn/tiled/issues/343)
 * Mark the start or end point of lines [#601](https://github.com/bjorn/tiled/issues/601)
 
 ### Tiled 0.14
 
 * Write and read external tileset references in JSON files [#801](https://github.com/bjorn/tiled/issues/801)
+* Adjustable tilelayer horizontal and vertical pixel offset [#627](https://github.com/bjorn/tiled/issues/627)
 
 ### Tiled 1.0
 
