@@ -2,6 +2,8 @@ Since I've reached the first milestone on [Patreon](https://www.patreon.com/bjor
 
 *This page is always a work-in-progress. Feedback is welcome!*
 
+**The roadmap is currently also [available on Trello](https://trello.com/b/yl3PAtN0/tiled-roadmap), where public members can vote on the cards.**
+
 ### Tiled 0.13
 
 * Use tile probability also in random mode
