@@ -30,12 +30,12 @@ Epicenter is a game about shadows. It's a game about the primal fear of the dark
 
 ## Evol Online
 
-<img src="http://www.gilawhost.com/images/8phdkwvv.png" width="200" align="right"/>
+<img src="http://wiki.evolonline.org/_media/manaplus_screenshot_7.png" width="200" align="right"/>
 Evol Online is a free and open source 2D MMORPG set inside the fantasy world of Aemil.
 Using Tiled for map and level design. 
 
 * **Website:** http://evolonline.org
-* **License:** CC BY-SA 3.0 && GPLv2
+* **License:** CC BY-SA 3.0 && GPLv2+
 
 ## FLARE
 
