@@ -1,3 +1,11 @@
+## Preparing for a new release
+
+* Bump the version number in `src/tiled/Info.plist` and `src/tiled/main.cpp`
+* Make sure copyright year in About Dialog is up-to-date
+* Update the `NEWS` file with the main changes since the last release
+* Update the translation files (by running `make ts` in the `translations` folder)
+* Announce the string freeze to the translators
+
 ## Making a Mac Release
 
 First, make sure you can compile Tiled. See [[Contributing to Tiled]] for instructions on setting up and building.
