@@ -41,7 +41,7 @@ On Windows there is no need to install zlib because Tiled can rely on the functi
 
 ### Compile and Run
 
-Once you have everything installed, you should be able to just open `tiled.pro` in Qt Creator. If Qt Creator did not auto-detect your Qt libraries, set those up in the preferences (under Build & Run -> Qt Versions, and then set up a Kit for it and add this kit in the 'Projects' mode). Then, make sure the run target is set to 'tiled' and not one of the other applications shipping with Tiled. Finally you can press the Run button to have it compile and run the application.
+Once you have everything installed, you should be able to just open `tiled.qbs` in Qt Creator (on OS X, open `tiled.pro` instead). If Qt Creator did not auto-detect your Qt libraries, set those up in the preferences (under Build & Run -> Qt Versions, and then set up a Kit for it and add this kit in the 'Projects' mode). Then, make sure the run target is set to 'tiled' and not one of the other applications shipping with Tiled. Finally you can press the Run button to have it compile and run the application.
 
 If you prefer to stick with the command line, you'll find that you can compile and run Tiled using the following commands:
 
