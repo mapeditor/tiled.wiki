@@ -1,6 +1,6 @@
 Experimente estes atalhos de teclado para ajudar a poupar tempo.
 
-No Mac, substitua Ctrl com a tecla Command.
+No Mac, substitua Ctrl pela tecla Command.
 
 == Lista de Atalhos ==
 
