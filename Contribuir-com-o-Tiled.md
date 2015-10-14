@@ -23,7 +23,7 @@ Os últimos comandos mostrados, não só lhe darão uma cópia local do código 
 
 ### Instale um compilador C++
 
-* No Linux, certifique-se de possuir o g++ instalado.
+* No Linux, certifique-se de possuir o `g++` instalado.
 * No Windows, eu recomendaria começar com o pacote Qt que inclui MinGW (disponível desde o Qt 5.0.1).
 * No MacOS X, eu acredito que você precisa instalar o Xcode.
 
@@ -31,7 +31,7 @@ Os últimos comandos mostrados, não só lhe darão uma cópia local do código 
 
 Obtenha o Qt em http://www.qt.io/download-open-source/. O pacote padrão vem com Qt Creator, que fornece uma maneira fácil de compilar e executar o Tiled, e também uma IDE poderosa para fazer mudanças no Tiled.
 
-Tiled também depende da zlib para suportar compressão. No Debian e Ubuntu, a biblioteca zlib pode ser instalada da seguinte forma:
+Tiled também depende da [zlib](http://zlib.net/) para suportar compressão. No Debian e Ubuntu, a biblioteca zlib pode ser instalada da seguinte forma:
 
 ```sh
 sudo apt-get install zlib1g-dev
@@ -49,7 +49,7 @@ qmake        # Generate the Makefiles
 make         # Compile Tiled
 bin/tiled    # Run Tiled
 ```
-Note que em alguns sistemas, o comando qmake não está disponível (ou pode estar definido como padrão para o Qt 3, versão à qual o Tiled não compila). Nesse caso, use `qmake-qt4`, `qmake-qt5` ou qualquer outra coisa que seja apropriada para seu sistema.
+Note que em alguns sistemas, o comando `qmake` não está disponível (ou pode estar definido como padrão para o Qt 3, versão à qual o Tiled não compila). Nesse caso, use `qmake-qt4`, `qmake-qt5` ou qualquer outra coisa que seja apropriada para seu sistema.
 
 ### Construindo uma versão 64-bit do Tiled no Windows
 
