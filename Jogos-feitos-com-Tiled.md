@@ -69,7 +69,6 @@ Um jogo onde os jogadores controlam um robô pelo mapa e utilizam a gravidade pa
 
 ## Hiragana Game
 
-<img src="https://rocketcrab.com/Image/TiledScreenThumb.png" width="200" height="150" align="right"/>
 Um jogo que utiliza os caracteres Hiragana japoneses através de um sistema de RPG com batalhas. As áreas de batalha foram criadas com o Tiled.
 
 * **Website:** https://rocketcrab.com/HiraganaGame
@@ -99,7 +98,7 @@ Tiled torna possível a construção de mundos imersivos.
 
 ## Legend of Kalevala
 
-<img src="http://ditdahgames.com/temp/legend-of-kalevala.jpg" width="200" align="right"/>
+<img src="http://images.jayisgames.com/tricky_kalevala_image1.jpg" width="200" align="right"/>
 Legend of Kalevala é um jogo de plataforma 2D de exploração e história no estilo Metroidvania.
 
 Os níveis são criados através de duas fontes: os arquivos de origem TMX em mosaico para o layout (como tiles, camadas, pontos de gatilho, etc.) e XML para controlar a lógica do jogo e fluxo. [Post-mortem](http://ditdahgames.com/2011/07/legend-of-kalevala-post-mortem/) contém detalhes de implementação de como o Tiled foi usado. (inglês)
@@ -157,15 +156,6 @@ Os níveis são feitos com o Tiled, e manipulados usando uma engine própria que
 * **Vídeo:** http://www.youtube.com/watch?feature=player_embedded&v=oY4UYnBEttQ
 * **Licença:** Proprietária
 
-## Freeeq
-
-<img src="images/screen020.png" width="200" align="right"/>
-Um remake do jogo Skweek para computadores Amiga escrito em C++. Suporta o formato de mapas do Tiled nativamente através de uma pequena biblioteca baseada em TinyXML.
-
-* **Website:** http://home.gna.org/freeeq/
-* **Vídeo:** http://www.youtube.com/watch?v=7213iF7m0k0
-* **Licença:** GPL
-
 ## Shovel Knight
 
 <img src="http://upload.wikimedia.org/wikipedia/en/c/c8/Shovel_knight_cover.jpg" width="200" align="right"/>
@@ -180,6 +170,7 @@ Shovel Knight é um clássico jogo de ação e aventura com uma jogabilidade inc
 Star Command traz à vida os desafios e alegrias da gestão de uma nave estelar. Atualizar a sua nave, sair para o desconhecido e assistir a sua tripulação matar e morrer sob seu comando. Civilizações alienígenas estranhas e irritantes esperam por você em cada turno. Gerencie cada uma de suas naves, com foco em habilidades de ciência, combate tático e engenharia de naves. Impeça invasores alienígenas de assumir a sua nave e cause grandes quantidades de dano com armas sentinelas.
 
 ![](http://a1.mzstatic.com/us/r30/Purple/v4/e0/3d/b9/e03db9d9-ff91-e97f-2278-f6f417350f9e/screen568x568.jpeg)
+
 Tiled é usado para o navio do jogador e layouts de salas, bem como colisões, portas, AI e outros metadados. Você pode explorar navios inimigos, portos espaciais, visitar vilarejos, tais como planetas e luas.
 
 * **iPhone/iPad:** https://itunes.apple.com/us/app/star-command/id632079234?mt=8
