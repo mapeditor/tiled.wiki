@@ -61,6 +61,6 @@ Note que em alguns sistemas, o comando `qmake` não está disponível (ou pode e
 
 ## Contribuir com o Tiled
 
-O principal objetivo desta página, como o título indica, era que você contribua com patches para o Tiled. Costumava haver uma breve introdução a linha de comando do Git aqui, mas eu não acho que isso é muito útil atualmente. Por favor, leia a página a seguir, se você for novo em relação à como contribuir com projetos hospedados no GitHub:
+O principal objetivo desta página, como o título indica, é que você contribua com patches para o Tiled. Costumava haver uma breve introdução a linha de comando do Git aqui, mas eu não acho que isso seja muito útil atualmente. Por favor, leia a página à seguir, se você for novo em relação à como contribuir com projetos hospedados no GitHub:
 
 https://guides.github.com/activities/contributing-to-open-source/#contributing (inglês)
