@@ -1,5 +1,3 @@
-## OBS.: Página em Tradução
-
 Esta página lista os jogos que são conhecidos por usarem o Tiled para editar seus mapas. Se você usar o Tiled para ser mais produtivo na produção de mapas para o seu jogo, sinta-se livre para adicionar seu jogo! Claro, alguma menção do editor de mapas Tiled em seu site seria apreciado.
 
 ## Bounce On
@@ -50,7 +48,7 @@ Usa mapas com projeção isométrica.
 * **Licença:** GPL
 
 ## Freeeq
-![](http://home.gna.org/freeeq/ikiwiki/screenshots/screen020.png)
+![](http://home.gna.org/freeeq/ikiwiki/screenshots/screen020.png width="200" align="right")
 <img src="images/screen020.png" width="200" align="right"/>
 Um remake do jogo Skweek para computadores Amiga desenvolvido usando a linguagem C++.
 Suporta o formato de mapas do Tiled nativamente através de uma pequena biblioteca baseada no TinyXML.
