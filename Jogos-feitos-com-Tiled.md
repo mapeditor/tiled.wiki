@@ -48,8 +48,7 @@ Usa mapas com projeção isométrica.
 * **Licença:** GPL
 
 ## Freeeq
-![](http://home.gna.org/freeeq/ikiwiki/screenshots/screen020.png width="200" align="right")
-<img src="images/screen020.png" width="200" align="right"/>
+![](http://home.gna.org/freeeq/ikiwiki/screenshots/screen020.png)
 Um remake do jogo Skweek para computadores Amiga desenvolvido usando a linguagem C++.
 Suporta o formato de mapas do Tiled nativamente através de uma pequena biblioteca baseada no TinyXML.
 
