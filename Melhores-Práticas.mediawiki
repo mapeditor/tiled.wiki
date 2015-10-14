@@ -2,7 +2,9 @@
 Aqui estão alguns métodos para ajudá-lo a tirar o melhor proveito do Tiled.
 
 === '''Criando um Pincel''' ===
-Existem diferentes métodos para criar o padrão da ferramenta Pincel Stamp. O método mais básico seria a seleção de um único tile do seu Tileset. No entanto, a pintura de tiles individuais pode ser demorado. (ex. um edifício inteiro composto de várias tiles). Felizmente, o Tiled tem uma solução. Clique e segure o botão esquerdo do mouse no início do tile do prédio e arraste até que a seleção abranja todo o edifício. Agora, o seu padrão é todo o edifício e não um único tile do edifício.
+Existem diferentes métodos para criar o padrão da ferramenta Carimbo. O método mais básico seria a seleção de um único tile do seu Tileset. No entanto, a pintura de tiles individuais pode ser demorado. (ex. um edifício inteiro composto de várias tiles). Felizmente, o Tiled tem uma solução. 
+
+Clique e segure o botão esquerdo do mouse no início do tile do prédio e arraste até que a seleção abranja todo o edifício. Agora, o seu padrão é todo o edifício e não um único tile do edifício.
 
 === '''Criando um Pincel Avançado''' ===
 Então, o que acontece quando você precisa repetir um único tile várias vezes? Fácil, a mesma técnica é aplicada. Em vez de criar o padrão usando seu Tileset, utilize o Tilegrid. (ex. pincel com 5 tiles de grama para o Grid). Clique e segure o botão direito do mouse sobre o tile inicial e arraste até chegar ao último tile de grama. Excelente, o carimbo (stamp) agora possui 5 tiles. Isso é ótimo se o seu Tileset estiver desorganizado, com isso você será capaz de criar sequências de tiles organizadas.
