@@ -62,7 +62,7 @@ Suporta o formato de mapas do Tiled nativamente através de uma pequena bibliote
 ## GravBot
 
 <img src="images/Gravbot.png" width="200" align="right"/>
-Um jogo onde os jogadores controlam um robô pelo mapa e de utilizam a gravidade para resolver quebra-cabeças e encontrar todas as baterias.
+Um jogo onde os jogadores controlam um robô pelo mapa e utilizam a gravidade para resolver quebra-cabeças e encontrar todas as baterias.
 
 * **Website iOS:** http://itunes.apple.com/us/app/gravbot/id383450069
 * **Website Android:** https://play.google.com/store/apps/details?id=com.phobicstudios.gravbot
@@ -72,7 +72,7 @@ Um jogo onde os jogadores controlam um robô pelo mapa e de utilizam a gravidade
 ## Hiragana Game
 
 <img src="https://rocketcrab.com/Image/TiledScreenThumb.png" width="200" height="150" align="right"/>
-Um jogo para revisar os caracteres Hiragana japoneses através de um RPG com batalhas. As áreas de batalha foram criadas com o Tiled.
+Um jogo que utiliza os caracteres Hiragana japoneses através de um sistema de RPG com batalhas. As áreas de batalha foram criadas com o Tiled.
 
 * **Website:** https://rocketcrab.com/HiraganaGame
 * **Licença:** Proprietária
@@ -87,7 +87,7 @@ Um jogo 2D de plataformas/RPG baseado em episódios da Community's Digital Estat
 * **Licença:** MIT
 
 ## Kisnard Online
-Kisnard Online é um jogo livre para jogar, que mistura sprites 2D, gráficos 32 bits, live action, fantasia e MMORPG medieval. Ele já está em desenvolvimento ativo desde 2009 e é executado em computadores com Java 1.7+ instalado ou superior. Dispõe de muitos sistemas e recursos - Mochila, Bancos, Caráter, Raças, Status, Habilidades, Níveis, Quests, Lojas, Guildas, PvM, PvP, Crafting, Feitiços, Gemologia, Encantamentos, Amigos, Festas e muito mais.
+Kisnard Online é um jogo livre para jogar, que mistura sprites 2D, gráficos 32 bits, live action, fantasia e MMORPG medieval. Ele está em desenvolvimento ativo desde 2009 e é executado em computadores com Java 1.7+ instalado ou superior. Dispõe de muitos sistemas e recursos - Mochila, Bancos, Caráter, Raças, Status, Habilidades, Níveis, Quests, Lojas, Guildas, PvM, PvP, Crafting, Feitiços, Gemologia, Encantamentos, Amigos, Festas e muito mais.
 
 ![](http://www.kisnardonline.com/images/misc/zzzz_promo672x372.png)
 
@@ -102,7 +102,7 @@ Tiled torna possível a construção de mundos imersivos.
 ## Legend of Kalevala
 
 <img src="http://ditdahgames.com/temp/legend-of-kalevala.jpg" width="200" align="right"/>
-Legend of Kalevala é um jogo de plataforma 2D de exploração/história no estilo Metroidvania.
+Legend of Kalevala é um jogo de plataforma 2D de exploração e história no estilo Metroidvania.
 
 Os níveis são criados através de duas fontes: os arquivos de origem TMX em mosaico para o layout (como tiles, camadas, pontos de gatilho, etc.) e XML para controlar a lógica do jogo e fluxo. [Post-mortem](http://ditdahgames.com/2011/07/legend-of-kalevala-post-mortem/) contém detalhes de implementação de como o Tiled foi usado. (inglês)
 
@@ -127,126 +127,125 @@ Jogo estilo tabuleiro inspirado no livro 'Nautili and tin soldiers' por Oleg Orl
 ## Newton Adventure
 
 <img src="http://tof.canardpc.com/view/96778a43-c254-4fe7-b89e-46941831b581.jpg" width="200" align="right"/>
-A free software platformer with rotatable levels.
+Um jogo software livre de plataformas com níveis rotativos.
 
 * **Website:** http://devnewton.bci.im
-* **Videos:** http://www.dailymotion.com/devnewton
-* **License:** BSD, CC-BY-SA 3.0
+* **Vídeos:** http://www.dailymotion.com/devnewton
+* **Licença:** BSD, CC-BY-SA 3.0
 
 ## ScubaDiver
 
 <img src="images/scubadiver.jpg" width="200" align="right"/>
-ScubaDiver is best described as an underwater platform adventure where you bravely explore the depths of the ocean for sunken treasures.. on iPad/Android.
-Levels are made with Tiled using [Marmalade SDK](http://www.madewithmarmalade.com/).
+ScubaDiver é melhor descrito como uma aventura de plataforma subaquática onde você bravamente explora as profundezas do oceano em busca de tesouros afundados .. no iPad/Android.
+
+Os níveis são feitos com Tiled usando [Marmalade SDK](http://www.madewithmarmalade.com/).
 
 * **Website iPhone/iPad:** http://itunes.apple.com/us/app/scubadiver/id507451190
 * **Website Android:** https://play.google.com/store/apps/details?id=com.bitblitgames.scubadiver
-* **Video:** http://www.youtube.com/watch?feature=player_embedded&v=PHEwCV_PR0Q
+* **Vídeo:** http://www.youtube.com/watch?feature=player_embedded&v=PHEwCV_PR0Q
 * **Facebook:** http://www.facebook.com/ScubaDiverGame
-* **License:** Proprietary
+* **Licença:** Proprietária
 
 ## Sentinel 3: Homeworld
 
 <img src="http://www.origin8.com/screenshots/sentinel31.jpg" width="200" align="right"/>
-The third instalment of the highly acclaimed Sentinel sci-fi tower defense series! Now take the fight to the alien Homeworld and unleash a massive arsenal of weaponry! For iOS/Android/Mac & PC. iOS Metacritic score: 87!
-Levels are made with Tiled, handled using our own engine that blends layers down to one at runtime.
+
+A terceira parte da aclamada série sci-fi tower defense Sentinela! Agora a luta vai para além da fronteira estrangeira! Para iOS/Android/Mac & PC. A versão para iOS alcançou 87 pontos no Metacritic!
+Os níveis são feitos com o Tiled, e manipulados usando uma engine própria que combina camadas em tempo de execução.
 
 * **Website iPhone/iPad:** http://itunes.apple.com/app/sentinel-3-homeworld/id396103539
 * **Website Android:** http://play.google.com/store/apps/details?id=com.Origin8.Sentinel3
 * **Website PC:** http://www.gamersgate.com/DD-S3HW/sentinel-3-homeworld
-* **Video:** http://www.youtube.com/watch?feature=player_embedded&v=oY4UYnBEttQ
-* **License:** Proprietary
+* **Vídeo:** http://www.youtube.com/watch?feature=player_embedded&v=oY4UYnBEttQ
+* **Licença:** Proprietária
 
 ## Freeeq
 
 <img src="images/screen020.png" width="200" align="right"/>
-A remake of the Amiga game "Skweek" in C++. Support the Tiled map format natively with a small library based on tinyxml.
+Um remake do jogo Skweek para computadores Amiga escrito em C++. Suporta o formato de mapas do Tiled nativamente através de uma pequena biblioteca baseada em TinyXML.
 
 * **Website:** http://home.gna.org/freeeq/
-* **Video:** http://www.youtube.com/watch?v=7213iF7m0k0
-* **License:** GPL
-
+* **Vídeo:** http://www.youtube.com/watch?v=7213iF7m0k0
+* **Licença:** GPL
 
 ## Shovel Knight
 
 <img src="http://upload.wikimedia.org/wikipedia/en/c/c8/Shovel_knight_cover.jpg" width="200" align="right"/>
-Shovel Knight is a sweeping classic action adventure game with awesome gameplay, memorable characters, and an 8-bit retro aesthetic. It's a hot mashup of new and old! You play as the eponymous Shovel Knight, a small knight with a huge quest. Shovel Knight has come to this land with two goals: to defeat the evil Enchantress and quest for his lost beloved. He wields a Shovel Blade: a multipurpose weapon whose techniques have now been lost to the ages. Always honest and helpful, Shovel Knight is a shining example of the code of Shovelry: Slash Mercilessly and Dig Tirelessly! 
+Shovel Knight é um clássico jogo de ação e aventura com uma jogabilidade incrível, personagens memoráveis e uma estética 8-bit retro. É um jogo que mistura o novo e o velho! Você joga como o homônimo Shovel Knight, um pequeno cavaleiro com uma enorme quest. Shovel Knight veio a esta terra com dois objetivos: derrotar o demônio Enchantress e busca de sua amada perdida. Ele empunha uma Shovel Blade: uma arma polivalente cujas técnicas já foram perdidos com a idade. Sempre honesto e útil, Shovel Knight é um brilhante exemplo do código de Shovelry: Slash Mercilessly e Dig Tirelessly!
 
 * **Website:** http://yachtclubgames.com/shovel-knight/
-* **Video:** https://www.youtube.com/watch?v=BHvJ5GQoTac
-* **License:** Proprietary
-
+* **Vídeo:** https://www.youtube.com/watch?v=BHvJ5GQoTac
+* **Licença:** Proprietária
 
 ## Star Command
 
-Star Command brings to life the challenges and joys of managing a starship. Upgrade your ship, get out into the unknown and watch your crew die grizzly deaths all at your command. Strange and annoying alien civilizations await you at every turn. Manage each of your ships roles, focusing on science skills, tactical combat and ship engineering. Prevent alien invaders from taking over your ship and causing massive amounts of damage with sentry guns. Revive dying crew members with new rooms!
+Star Command traz à vida os desafios e alegrias da gestão de uma nave estelar. Atualizar a sua nave, sair para o desconhecido e assistir a sua tripulação matar e morrer sob seu comando. Civilizações alienígenas estranhas e irritantes esperam por você em cada turno. Gerencie cada uma de suas naves, com foco em habilidades de ciência, combate tático e engenharia de naves. Impeça invasores alienígenas de assumir a sua nave e cause grandes quantidades de dano com armas sentinelas.
 
 ![](http://a1.mzstatic.com/us/r30/Purple/v4/e0/3d/b9/e03db9d9-ff91-e97f-2278-f6f417350f9e/screen568x568.jpeg)
-
-Tiled is used for player's ship and room layouts as well as storing collisions, doors, AI, and other metadata. We are starting to explore using it for boarding enemy ships, touring space ports, and visiting terrain such as planets and moons.  
+Tiled é usado para o navio do jogador e layouts de salas, bem como colisões, portas, AI e outros metadados. Você pode explorar navios inimigos, portos espaciais, visitar vilarejos, tais como planetas e luas.
 
 * **iPhone/iPad:** https://itunes.apple.com/us/app/star-command/id632079234?mt=8
 * **Android:** https://play.google.com/store/apps/details?id=com.starcommand.scgame
 * **Website:** http://www.starcommandgame.com/
-* **Video:** https://www.youtube.com/watch?v=9TFpIwvHa7s
-* **License:** Proprietary
-
+* **Vídeo:** https://www.youtube.com/watch?v=9TFpIwvHa7s
+* **Licença:** Proprietária
 
 ## Stendhal
 
 <img src="http://stendhalgame.org/wiki/images/6/65/Fado_fairies.png" width="200" align="right"/>
-Stendhal is a free 2D MMORPG in Java. Supports the Tiled map format natively.
+Stendhal é um MMORPG 2D livre escrito em Java. Suporta o formato de mapas do Tiled nativamente.
 
 * **Website:** http://arianne.sourceforge.net/game/stendhal.html
-* **Video:** http://www.youtube.com/watch?v=795oXixve64
-* **License:** GPL
+* **Vídeo:** http://www.youtube.com/watch?v=795oXixve64
+* **Licença:** GPL
 
 ## The Mana World
 
 <img src="images/The_Mana_World_Screenshot.png" width="200" align="right"/>
-The Mana World is a free 2D MMORPG implemented using C++ and SDL. It supports the Tiled map format natively, and loads them using libxml2.
+The Mana World é um MMORPG 2D gratuito implementado usando C++ e SDL. Ele suporta o formato de mapa do Tiled nativamente, e carrega-os usando libxml2.
 
 * **Website:** http://themanaworld.org/
-* **Video:** http://youtu.be/uKyOxWY7fJE
-* **License:** GPL
+* **Vídeo:** http://youtu.be/uKyOxWY7fJE
+* **Licença:** GPL
 
 ## Tunnel Shoot
 
 <img src="images/Tunnelshoot.jpg" width="200" align="right"/>
-Tunnel Shoot is a game where you avoid and shoot enemies at increasing speeds. The enemies come in a random order of predefined waves made with Tiled object layers, which are wrapped around the Tube.
+Tunnel Shoot é um jogo onde você deve evitar inimigos e atirar em velocidades cada vez maiores. Os inimigos vêm em uma ordem aleatória de ondas predefinidas feitas com camadas de objetos do Tiled.
 
 * **Website:** http://itunes.apple.com/us/app/tunnel-shoot/id376449570?mt=8
-* **Video:** http://www.youtube.com/watch?v=TQp3YEaXYJM
-* **License:** Proprietary
+* **Vídeo:** http://www.youtube.com/watch?v=TQp3YEaXYJM
+* **Licença:** Proprietária
 
 ## Turquoise
 
-Turquoise is a retro-style 2D action platformer game made with HTML5 and Javascript, using no engine.
+Turquoise é um jogo de plataforma 2D estilo retrô feito com HTML5 e Javascript, não usa nenhuma engine.
 
 * **Website:** http://jbot-42.github.io/turquoise
-* **Video:** https://www.youtube.com/watch?v=vhn8xVc6GNA
-* **License:** GPL v2
+* **Vídeo:** https://www.youtube.com/watch?v=vhn8xVc6GNA
+* **Licença:** GPL v2
 
 ## Undead Island
 
 <img src="images/Undeadislandscreen.png" width="200" align="right"/>
-An action adventure game following a ninja that must fight her way through zombies and other undead as she explores a mysterious island.
+Um jogo de aventura e ação onde o jogador é uma ninja que deve lutar e abrir caminho através de zumbis e outros mortos-vivos enquanto ela explora uma ilha misteriosa.
 
 * **Website:** http://www.teamphobic.com/UndeadIsland
 * **Video:** http://www.youtube.com/watch?v=-mf3cTFogoM
-* **License:** Proprietary
+* **Licença:** Proprietária
 
 ## Vibrant Recycling
 
 <img src="images/vibrantrecycling.png" width="200" align="right"/>
-A game that educates about different types of waste while you can score points for picking it up, or bonus points for catching it! Made with [melonJS](http://www.melonjs.org/).
+Um jogo que educa sobre os diferentes tipos de resíduos, enquanto você pode marca pontos ao pegá-los, ou pontos de bônus ao captura-lo! Feito com [melonJS] (http://www.melonjs.org/).
 
 * **Website:** http://vibrantrecycling.ciangames.com/
-* **License:** Proprietary
+* **Licença:** Proprietária
 
 ## Titanium Warfare
 
 ![](http://www.wailmouse.com/photoblog/wp-content/uploads/2015/01/device-2015-01-01-121224.png)
-Titanium Warfare is 2D turn-based strategy game. It has 21 army units to battle in four epic campaigns and multiplayer.
+Titanium Warfare é jogo 2D de estratégia baseado em turnos. Tem 21 unidades do exército para a batalha de quatro campanhas épicas e suporte multiplayer.
+
 * **Website** http://www.wailmouse.com/?page_id=290
 * **Android** https://play.google.com/store/apps/details?id=com.wailmouse.titaniumwarfare&hl=en
