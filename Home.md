@@ -18,7 +18,7 @@ Here you will find the latest documentation on the Tiled.
 * [[Japanese (Japan)]]
 * [[Latvian (Latvia)]]
 * [[Polish (Poland)]]
-* [[Portuguese (Brasil)]] (Incomplete/Incompleto)
+* [[Portuguese (Brasil)]] (Incompleto)
 * [[Portuguese (Portugal)]]
 * [[Russian (Russia)]]
 * [[Spanish (Spain)]]
