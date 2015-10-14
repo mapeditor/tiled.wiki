@@ -1,3 +1,5 @@
+## OBS.: Página em Tradução
+
 Esta página lista os jogos que são conhecidos por usarem o Tiled para editar seus mapas. Se você usar o Tiled para ser mais produtivo na produção de mapas para o seu jogo, sinta-se livre para adicionar seu jogo! Claro, alguma menção do editor de mapas Tiled em seu site seria apreciado.
 
 ## Bounce On
