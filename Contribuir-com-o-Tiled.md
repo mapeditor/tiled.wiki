@@ -51,7 +51,7 @@ bin/tiled    # Run Tiled
 ```
 Note que em alguns sistemas, o comando qmake não está disponível (ou pode estar definido como padrão para o Qt 3, versão à qual o Tiled não compila). Nesse caso, use `qmake-qt4`, `qmake-qt5` ou qualquer outra coisa que seja apropriada para seu sistema.
 
-### Construindo uma versão 64-bit do Azulejo no Windows
+### Construindo uma versão 64-bit do Tiled no Windows
 
 - Obtenha o código fonte mais recente do Tiled no github
 - Instale o "Microsoft Visual Studio Express 2013 com Update 3" para o Windows - http://www.visualstudio.com/en-us/downloads/download-visual-studio-vs
