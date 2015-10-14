@@ -1,4 +1,4 @@
-Bem-vindo ao Tiled wiki! Este wiki complementa a documentação em [Tiled Documentation](http://doc.mapeditor.org/) (em inglês) com as páginas mais dinâmicas, páginas relacionadas ao desenvolvimento e artigos escritos por terceiros.
+Bem-vindo ao Tiled wiki! Este wiki complementa a documentação em [Tiled Documentation](http://doc.mapeditor.org/) (em inglês) com os artigos oficiais mais recentes, páginas relacionadas ao desenvolvimento e artigos escritos por terceiros.
 
 * [[Jogos feitos com Tiled]] - Mostra vários jogos que usaram o software Tiled para os seus níveis.
 * [[Contribuir com o Tiled]] - Como baixar o Tiled via git, compilá-lo e enviar alterações de volta.
