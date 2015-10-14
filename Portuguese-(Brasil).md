@@ -3,7 +3,7 @@ Bem-vindo ao Tiled wiki! Este wiki complementa a documentação em [Tiled Docume
 * [[Jogos feitos com Tiled]] - Mostra vários jogos que usaram o software Tiled para os seus níveis.
 * [[Contribuir com o Tiled]] - Como baixar o Tiled via git, compilá-lo e enviar alterações de volta.
 * [[Melhores Práticas]] - Como você pode trabalhar com o Tiled.
-* [[Atalhos de teclado]] - Conheça seu caminho em torno do Tiled.
+* [[Atalhos de Teclado]] - Conheça seu caminho em torno do Tiled.
 * [[Importar Imagem]] - Geração de mapas no Tiled com bitmaps.
 * [[Automapear]] - O recurso Automapping (Automapear) explicado + links para explicações externas de mapeamento automático.
 
