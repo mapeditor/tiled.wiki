@@ -1,0 +1,82 @@
+Experimente estes atalhos de teclado para ajudar a poupar tempo.
+
+No Mac, substitua Ctrl com a tecla Command.
+
+== Lista de Atalhos ==
+
+=== Geral ===
+
+* '''Clique com Botão Direito no Tile''' - Copia o tile para a ferramenta Carimbo (arraste para copiar áreas maiores).
+* '''Ctrl + MouseWheel''' - Zoom in/out no tileset e mapa
+* '''Ctrl + Mais/Menos''' - Zoom in/out no mapa
+* '''Ctrl + 0''' - Zoom para tamanho padrão no mapa
+* '''Ctrl + Redimensionar Objeto''' - Alinha à grade de tiles.
+* '''Ctrl + Mover Objeto''' - Alinha à grade de tiles.
+* '''Clique com Botão do Meio''' ou '''Barra de Espaço''' - Segure para reposicionar o mapa de tiles.
+* '''F5''' - Execute o [[Usando Comandos|comando padrão]]
+* '''Ctrl + X''' - Recortar
+* '''Ctrl + C''' - Copiar
+* '''Ctrl + V''' - Colar
+* '''Del''' - Deletar (desde 0.8.0)
+* '''H''' - Alternar o realce da camada atual (desde 0.8.0)
+* '''A''' - [[Automapear]] (desde 0.8.0)
+* '''Alt + C''' - Copia a posição atual do cursor do mouse para a área de transferência (em coordenadas de tile) (desde 0.8.0)
+* '''Ctrl + Shift + D''' - Duplicar camada ativa
+* '''F2''' - Renomear camada atual
+* '''Ctrl + PgUp''' - Selecionar camada anterior (acima da camada atual)
+* '''Ctrl + PgDown''' - Selecionar camada seguinte (abaixo da camada atual)
+* '''Ctrl + Shift + Up''' - Mover camada atual para cima
+* '''Ctrl + Shift + Down''' - Mover camada atual para baixo
+* '''Ctrl + Shift + H''' - Alternar a visibilidade (apenas camada ativa visível / todas as camadas visíveis)
+* '''Ctrl + PgUp''' - Mudar para documento à esquerda
+* '''Ctrl + Tab''' - Mudar para documento à esquerda (desde 0.8.0)
+* '''Ctrl + PgDown''' - Mudar para documento à direita
+* '''Ctrl + Shift + Tab''' - Mudar para documento à direita (desde 0.8.0)
+* '''Ctrl + G''' - Mostrar grade de tile
+* '''Ctrl + W''' - Fechar documento atual
+* '''Ctrl + Shift + W''' - Fechar todos os documentos
+* '''Ctrl + E''' - Exportar documento atual
+* '''Ctrl + T''' - Forçar recarregamento de todos os tilesets usados pelo mapa atual (útil principalmente quando não utilizar o recarregamento automático) (no mestre)
+
+=== Quando uma camada de tile é selecionada ===
+
+* '''B''' - Ativa a ferramenta Carimbo
+* '''F''' - Ativa a ferramenta de Preenchimento
+* '''E''' - Ativa a ferramenta Borracha
+* '''R''' - Ativa a ferramenta de Seleção Retangular
+* '''Ctrl + 1..9''' - Copia a seleção de tile atual (semelhante a '''Ctrl + C''')
+* '''1..9''' - Recordar a seleção anterior (semelhante a '''Ctrl + V''')
+
+=== Quando uma camada de objeto é selecionada ===
+
+* '''S''' - Ativa ferramenta Selecionar Objetos
+** '''PgUp''' - Levantar objetos selecionados (com ordem manual de desenho do objeto)
+** '''PgDown''' - Abaixe objetos selecionados (com ordem manual de desenho do objeto)
+** '''Home''' - Mover objetos selecionados para Top (com ordem manual de desenho do objeto)
+** '''End''' - Mover objetos selecionados para baixo (com ordem manual de desenho do objeto)
+* '''E''' - Ativa ferramenta Editar Polígonos
+* '''R''' - Ativa ferramenta Inserir Retângulo
+* '''C''' - Ativa ferramenta Inserir Elipse
+* '''P''' - Ativa ferramenta Inserir Polígono
+* '''L''' - Ativa ferramenta Inserir Polilinha
+** '''Enter''' - Concluir a criação de objeto
+** '''Escape''' - Cancela a criação de objeto
+* '''T' '' - Ativa ferramenta Inserir Tile
+
+=== Ao usar a ferramenta pincel ===
+
+* '''Shift + Clique''' - Ferramenta de Linha, auto ligar tiles entre duas células.
+* '''Ctrl + Shift + Clique''' - Ferramenta Círculo, auto ligar tiles em torno de um raio.
+* '''X''' - Inverter seleção horizontalmente (desde 0.7.0)
+* '''Y''' - Inverter seleção verticalmente (desde 0.7.0)
+* '''Z''' - Rotacionar seleção no sentido horário (desde 0.8.0)
+* '''Shift + Z''' - Rotacionar a seleção em sentido anti-horário (desde 0.8.0)
+
+=== Ao usar a ferramenta Seleção Retangular ===
+
+* '''Ctrl + A''' - Selecionar toda a camada
+* '''Ctrl + Shift + A''' - Selecionar nada
+
+=== Na caixa de diálogo propriedades ===
+
+* '''Del''' ou '''Backspace''' - Exclui uma propriedade
