@@ -72,55 +72,57 @@ Um jogo onde os jogadores controlam um robô pelo mapa e de utilizam a gravidade
 ## Hiragana Game
 
 <img src="https://rocketcrab.com/Image/TiledScreenThumb.png" width="200" height="150" align="right"/>
-A game to revise the Japanese Hiragana characters through RPG like battles. Battle areas were created in Tiled.
+Um jogo para revisar os caracteres Hiragana japoneses através de um RPG com batalhas. As áreas de batalha foram criadas com o Tiled.
 
 * **Website:** https://rocketcrab.com/HiraganaGame
-* **License:** Proprietary
+* **Licença:** Proprietária
 
 ## Journey to the Center of Hawkthorne
 
 <img src="http://e.thumbs.redditmedia.com/MDzOS4ybeX34NFSd.png" width="200" align="right"/>
-A 2D platformer / RPG based on Community's Digital Estate Planning episode
+Um jogo 2D de plataformas/RPG baseado em episódios da Community's Digital Estate Planning.
 
 * **Website:** http://projecthawkthorne.com
-* **Video:** http://www.youtube.com/watch?v=VTUjT9AFyIw
-* **License:** MIT
+* **Vídeo:** http://www.youtube.com/watch?v=VTUjT9AFyIw
+* **Licença:** MIT
 
 ## Kisnard Online
-
-Kisnard Online is a free to play, 2d, 32 bit graphics, live action, fantasy, medieval mmorpg.  It has been in active development since 2009 and runs on computers with Java 1.7+ installed.  It features many systems and features - Backpack/Bank, Character, Race/Stats, Skills/Leveling, Quests, Shops, Guilds, PvM/PvP, Crafting, Spells, Gemology, Enchantments, Friends, Parties, and more.
+Kisnard Online é um jogo livre para jogar, que mistura sprites 2D, gráficos 32 bits, live action, fantasia e MMORPG medieval. Ele já está em desenvolvimento ativo desde 2009 e é executado em computadores com Java 1.7+ instalado ou superior. Dispõe de muitos sistemas e recursos - Mochila, Bancos, Caráter, Raças, Status, Habilidades, Níveis, Quests, Lojas, Guildas, PvM, PvP, Crafting, Feitiços, Gemologia, Encantamentos, Amigos, Festas e muito mais.
 
 ![](http://www.kisnardonline.com/images/misc/zzzz_promo672x372.png)
 
-Tiled is used for a gigantic 6000 x 3000 world map.  Tiled makes building immersive worlds possible.
+Tiled é usado para a criação do gigantesco mapa do mundo, com 6000x3000 pixles.
+Tiled torna possível a construção de mundos imersivos.
 
 * **Website:** http://www.KisnardOnline.com/
 * **Facebook:** https://www.facebook.com/KisnardOnline
 * **Features:** http://www.KisnardOnline.com/features.php
-* **License:** Proprietary
+* **Licença:** Proprietária
 
 ## Legend of Kalevala
 
 <img src="http://ditdahgames.com/temp/legend-of-kalevala.jpg" width="200" align="right"/>
-Legend of Kalevala is an exploration/story game in the style of a 2D platform Metroidvania.  Levels are data-driven via two sources: TMX Tiled source files for the layout (such as tiles, layers, trigger points, etc.) and XML to control in-game logic and flow.  [Post-mortem](http://ditdahgames.com/2011/07/legend-of-kalevala-post-mortem/) contains implementation details of how Tiled was used.
+Legend of Kalevala é um jogo de plataforma 2D de exploração/história no estilo Metroidvania.
+
+Os níveis são criados através de duas fontes: os arquivos de origem TMX em mosaico para o layout (como tiles, camadas, pontos de gatilho, etc.) e XML para controlar a lógica do jogo e fluxo. [Post-mortem](http://ditdahgames.com/2011/07/legend-of-kalevala-post-mortem/) contém detalhes de implementação de como o Tiled foi usado. (inglês)
 
 * **Website:** www.kongregate.com/games/chainedlupine/legend-of-kalevala
-* **License:** Proprietary
+* **Licença:** Proprietária
 
 ## MegaMan vs CutMan
 
 <img src="http://www.seanba.com/images/mm-vs-cm-screen.png" width="200" align="right"/>
-MegaMan vs Cutman is a recreation of the Cutman level from the NES classic made in Unity. All maps made in Tiled.
+MegaMan vs Cutman é uma recriação do nível Cutman do clássico NES feito na engine Unity. Todos os mapas foram feitos no Tiled.
 
 * **Website:** http://www.seanba.com/mega-man-in-unity.html
 
 ## Nautili
 
 <img src="https://i.imgur.com/W3dyGru.png" width="200" align="right"/>
-Board-style game inspired by the book 'Nautili and tin soldiers' by Oleg Orlov and Riurik Popov.
+Jogo estilo tabuleiro inspirado no livro 'Nautili and tin soldiers' por Oleg Orlov e Riurik Popov.
 
 * **Website:** https://github.com/aikikode/nautili
-* **Licence:** GPL v3
+* **Licença:** GPL v3
 
 ## Newton Adventure
 
