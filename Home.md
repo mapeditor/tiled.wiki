@@ -1,5 +1,30 @@
 Welcome to the Tiled wiki! This wiki supplements the [Tiled Documentation](http://doc.mapeditor.org/) with  more dynamic pages, pages related to development and 3rd party articles.
 
+Here you will find the latest documentation on the Tiled.
+
+## Languages
+
+* [[Arabic (Algeria)]]
+* [[Bulgarian (Bulgaria)]]
+* [[Chinese (China)]]
+* [[Chinese (Taiwan)]]
+* [[Czech (Czech Republic)]]
+* [[Dutch (Netherlands)]]
+* [[English (United States)]]
+* [[French (France)]]
+* [[German (Germany)]]
+* [[Hebrew (Israel)]]
+* [[Italian (Italy)]]
+* [[Japanese (Japan)]]
+* [[Latvian (Latvia)]]
+* [[Polish (Poland)]]
+* [[Portuguese (Brasil)]]
+* [[Portuguese (Portugal)]]
+* [[Russian (Russia)]]
+* [[Spanish (Spain)]]
+
+## Original Articles
+
 * [[Games made with Tiled]] - Showing various games that have used Tiled for their levels.
 * [[Contributing to Tiled]] - How to check out Tiled from git, compile it, and send changes back.
 * [[Best Practices]] - How you can work with Tiled.
