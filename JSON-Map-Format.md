@@ -3,7 +3,7 @@ To do so, simply select "File > Export As" and select the JSON file type.
 You can export json from the command line with the "--export-map" option.
 
 The fields found in the JSON format differ slightly from those in the
-[TMX Map Format](http://doc.mapeditor.org/reference/tmx-map-format/), but the should meanings remain the same.
+[TMX Map Format](http://doc.mapeditor.org/reference/tmx-map-format/), but the meanings should remain the same.
 
 The following fields can be found in a Tiled JSON file:
 
