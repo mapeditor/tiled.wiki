@@ -4,24 +4,8 @@ Here you will find the latest documentation on the Tiled.
 
 ## Languages
 
-* [[Arabic (Algeria)]]
-* [[Bulgarian (Bulgaria)]]
-* [[Chinese (China)]]
-* [[Chinese (Taiwan)]]
-* [[Czech (Czech Republic)]]
-* [[Dutch (Netherlands)]]
 * [[English (United States)]]
-* [[French (France)]]
-* [[German (Germany)]]
-* [[Hebrew (Israel)]]
-* [[Italian (Italy)]]
-* [[Japanese (Japan)]]
-* [[Latvian (Latvia)]]
-* [[Polish (Poland)]]
 * [[Portuguese (Brasil)]] (Incompleto)
-* [[Portuguese (Portugal)]]
-* [[Russian (Russia)]]
-* [[Spanish (Spain)]]
 
 ## Wiki translation
 
