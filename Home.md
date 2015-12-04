@@ -10,3 +10,6 @@ Here you will find the latest documentation on the Tiled.
 ## Wiki translation
 
 If you want to collaborate with the translation of this Wiki, please feel free to do so.
+
+
+dfgdfgdfg
