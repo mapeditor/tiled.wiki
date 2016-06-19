@@ -1,8 +1,13 @@
 ## Preparing for a new release
 
-* Bump the version number in `src/tiled/Info.plist` and `src/tiled/main.cpp`
+#### For any release
+
+* Bump the version number in `src/tiled/Info.plist`, `tiled.qbs` and `tiled.pro`
+* Update the `NEWS.md` file with the main changes since the last release
+
+#### For new feature releases
+
 * Make sure copyright year in About Dialog is up-to-date
-* Update the `NEWS` file with the main changes since the last release
 * Update the translation files (by running `make ts` in the `translations` folder)
 * Announce the string freeze to the translators
 
@@ -10,24 +15,26 @@
 
 First, make sure you can compile Tiled. See [[Contributing to Tiled]] for instructions on setting up and building.
 
-Open the Terminal, and cd into the base folder of your tiled checkout.
+Open the Terminal, and cd into the base folder of your Tiled checkout.
 
-Run `qmake` to set up the release configuration. The following command will set it up to build in release mode for 32 and 64 bit systems.
+Run `qmake` to set up the release configuration. The following command will set it up to build in release mode:
 
-	qmake -r CONFIG+=release CONFIG+=x86 CONFIG+=x86_64
+	qmake -r CONFIG+=release
+
+To include the auto-updater feature, add `CONFIG+=sparkle`. This requires the `Sparkle.framework` to be installed in `/Library/Frameworks`.
 
 Use make to build it. Just in case, you can use `make clean` to make sure any old build files don't interfere with anything.
 
 	make clean
 	make
 
-If it builds, you should have a Tiled.app in the bin folder. You should open it and make sure it works properly.
+If it builds, you should have a `Tiled.app` in the bin folder. You should open it and make sure it works properly.
 
 	open bin/Tiled.app
 
 If everything is running smoothly, invoke the distribution script from the Terminal with the version number of the release. This bundles Qt within the app (so end users don't need Qt installed to run it), and it makes a .dmg file containing the app and related readmes and examples.
 
-	./dist/make-dist-mac.sh 0.6.2
+	./dist/make-dist-mac.sh 0.16.2
 
 The dmg will be placed in the current folder. Make sure you mount and test it in case the distribution script broke. If it works, the dmg is ready to be distributed.
 
