@@ -53,4 +53,4 @@ The process of making a Windows release is entirely automated on [AppVeyor](http
 * Install the [WiX toolset](http://wixtoolset.org/).
 * Build Tiled using Qbs (`tiled.qbs`), passing the `--all-products` parameter to enable building of the installer.
 
-If the build succeeds, you should find a `tiled-...-win32.msi` file in the build directory.
+If the build succeeds, you should find a `tiled-...-winXX.msi` file in the build directory.
