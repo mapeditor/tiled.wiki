@@ -53,13 +53,6 @@ bin/tiled    # Run Tiled
 
 Note that on some systems the `qmake` command is not available (or may default to Qt 3, which Tiled does not compile against). In that case, use `qmake-qt4`, `qmake-qt5` or whatever else is appropriate for your system.
 
-### Building 64-bit version of Tiled on Windows
-
-- Get the latest Tiled source code from github
-- Install "Microsoft Visual Studio Express 2013 with Update 3 for Windows Desktop" - http://www.visualstudio.com/en-us/downloads/download-visual-studio-vs
-- Use the Qt Online Installer for Windows from http://qt-project.org/downloads, unselect everything but "Qt 5.3 - msvc2013 64-bit OpenGL"
-- Open `tiled.qbs` in Qt Creator, it should suggest setting it up with the default kit with Qt 5.3 and VS 2013. - Select 'tiled' in the target selector (above the Run button), optionally select 'Release' for a faster version, then press Run.
-
 ## Contributing to Tiled
 
 The main purpose of this page, as the title indicates, was to get you contributing patches back to Tiled. There used to be a short introduction to git command line here, but I don't think that's very helpful anymore. Please read the following page if you're new to contributing to projects hosted on GitHub:
