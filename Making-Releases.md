@@ -47,31 +47,10 @@ For the Sparkle auto-updater to work, the release needs to be signed. The signat
 
 ## Making a Windows Release
 
-*This section was copied from [[Contributing to Tiled]] since it's relevant for making releases. However, these are not up-to-date instructions for the current process of making a release!*
+The process of making a Windows release is entirely automated on [AppVeyor](https://ci.appveyor.com/project/bjorn/tiled). It is triggered when a tag is pushed. The following steps are required for manual creation of an installer:
 
-### Building Tiled with the Qt Creator and Qt 5.0.1 with MinGW on Windows systems
+* Install Qt. Releases can be made based on either MinGW 4.9 (32-bit) or Visual Studio 2013 (32-bit or 64-bit).
+* Install the [WiX toolset](http://wixtoolset.org/).
+* Build Tiled using Qbs (`tiled.qbs`), passing the `--all-products` parameter to enable building of the installer.
 
-Since the libraries and the structure of Qt have changed with the new release there are some more dependencies to be resolved. Once Tiled is being run out of Qt Creator it will work out of the box, but if you try to run it by directly invoking the executable errors will pop up. You have to copy and paste the following dll files from the `QT_DIR\5.0.1\mingw47_32\bin` directory into the root directory where the executable can be found:
-* `icudt49.dll`
-* `icuin49.dll`
-* `icuuc49.dll`
-* `libEGL.dll`
-* `libgcc_s_sjlj-1.dll`
-* `libGLESv2.dll`
-* `libstdc++-6.dll`
-* `libwinpthread-1.dll`
-* `Qt5Core.dll`
-* `Qt5Gui.dll`
-* `Qt5OpenGL.dll`
-* `Qt5Widgets.dll`
-
-To use the delay-loaded dlls you have to copy the files from `QT_DIR\5.0.1\mingw47_32\plugins\imageformats` to `plugins\imageformats`. It is recommended to include all files without the `d` suffix that is using `qjpeg.dll` and not `qjpegd.dll`.
-
-Since Qt 5 you have to copy `qminimal.dll` and `qwindows.dll` from `QT_DIR\5.0.1\mingw47_32\plugins\platforms` to `plugins\platforms`. The last file to be created is `qt.conf` in the root directory with the following contents
-
-```
-[Paths]
-Plugins = plugins
-Translations = translations
-```
-
+If the build succeeds, you should fine a `tiled-...-win32.msi` file in the build directory.
