@@ -28,7 +28,7 @@ As the last command shows, this not only gives you a local copy of the source co
 * On Windows, I'd recommend getting the Qt package that includes MinGW (available since Qt 5.0.1).
 * On MacOS X, I believe you need to install Xcode.
 
-### Install Qt, zlib and NSIS
+### Install Qt and zlib
 
 Get Qt from http://www.qt.io/download-open-source/. The default package ships with Qt Creator, which provides an easy way to compile & run Tiled, as well as being a powerful IDE for making changes to Tiled.
 
@@ -38,9 +38,6 @@ Tiled also depends on [zlib](http://zlib.net/) for supporting compression. On De
 sudo apt-get install zlib1g-dev
 ```
 On Windows there is no need to install zlib because Tiled can rely on the functions exported from the Qt Core library.
-
-OnWindows, install NSIS (NullSoft install system), required by Qt
-http://nsis.sourceforge.net/Download
 
 ### Compile and Run
 
