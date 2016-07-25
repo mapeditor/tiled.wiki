@@ -1,29 +1,25 @@
-Since I've reached the first milestone on [Patreon](https://www.patreon.com/bjorn) I'm working on Tiled for one full day per week (every Monday). On this page I will maintain a list of the tasks I plan to work on next (in top to bottom order) and roughly associate them with future Tiled releases.
+Since I've almost reached the second milestone on [Patreon](https://www.patreon.com/bjorn) I'm working on Tiled for two full days per week (usually Sunday and Monday). On this page I will maintain a list of the tasks I plan to work on next (in top to bottom order) and roughly associate them with future Tiled releases.
 
-*This page is always a work-in-progress. Feedback is welcome!*
+*Please vote & comment on issues if you'd like to see them on the roadmap.*
 
-**The roadmap is currently also [available on Trello](https://trello.com/b/yl3PAtN0/tiled-roadmap), where public members can vote on the cards.**
+### Tiled 0.17 (August 2016)
 
-### Tiled 0.13
-
-* Use tile probability also in random mode
-* Add tile stamp memory with support for variations [#969](https://github.com/bjorn/tiled/issues/969)
-* Add encoding and compression to exports as well [#343](https://github.com/bjorn/tiled/issues/343)
-* Mark the start or end point of lines [#601](https://github.com/bjorn/tiled/issues/601)
-
-### Tiled 0.14
-
-* Write and read external tileset references in JSON files [#801](https://github.com/bjorn/tiled/issues/801)
-* Adjustable tilelayer horizontal and vertical pixel offset [#627](https://github.com/bjorn/tiled/issues/627)
+* Dark Theme (tweaking in progress) [#786](https://github.com/bjorn/tiled/issues/786)
 
 ### Tiled 1.0
 
-* Unable to change tileset image source in UI [#331](https://github.com/bjorn/tiled/issues/331)
-* Allow editing tileset parameters [#773](https://github.com/bjorn/tiled/issues/773)
-* Tiled Doesn't Load TMX If Files Have Been Moved [#913](https://github.com/bjorn/tiled/issues/913)
+* Allow editing of external tilesets [#242](https://github.com/bjorn/tiled/issues/242)
 * Write basic user manual
 
 ### Tiled 1.1
 
+* Ability to lock layers [#734](https://github.com/bjorn/tiled/issues/734)
+* Layer groups / hierarchy [#1038](https://github.com/bjorn/tiled/issues/1038)
+
+### Some Future Release
+
+* Add script API / make it scriptable [#949](https://github.com/bjorn/tiled/issues/949)
+* Tile sheet with different sized tiles [#1008](https://github.com/bjorn/tiled/issues/1008)
 * Added tools to create and modify bezier objects [#776](https://github.com/bjorn/tiled/issues/776)
-* Simple object type property library [#367](https://github.com/bjorn/tiled/issues/367)
+* Add placement preview to "Insert Tile" tool [#537](https://github.com/bjorn/tiled/issues/537)
+* Enable custom grid sizes or guidelines [#368](https://github.com/bjorn/tiled/issues/368)
