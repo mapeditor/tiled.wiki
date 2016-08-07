@@ -23,8 +23,8 @@ The translation files can be found here:
 
 https://github.com/bjorn/tiled/tree/master/translations
 
-Making updates on Transifex is also an option:
+Making updates on Weblate is also an option:
 
-http://www.transifex.net/projects/p/tiled/resource/master/
+https://hosted.weblate.org/projects/tiled/translations/
 
-The easiest method is probably by using Qt Linguist, but it's up to you. The most convenient way for me to receive a translation update is by pull request. Alternatively, translations can be sent back to me by mail or by updating/uploading on transifex.com and then asking me to pull it from there.
+The easiest method is probably by using Qt Linguist, but it's up to you. The most convenient way for me to receive a translation update is by pull request. Alternatively, translations can be sent back to me by mail or by updating/uploading on weblate.org (and notifying me when to pull it from there).
