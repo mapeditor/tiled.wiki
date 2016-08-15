@@ -14,6 +14,7 @@ Since I've almost reached the second milestone on [Patreon](https://www.patreon.
 ### Tiled 1.1
 
 * Ability to lock layers [#734](https://github.com/bjorn/tiled/issues/734)
+* Connecting Objects [#707](https://github.com/bjorn/tiled/issues/707)
 * Layer groups / hierarchy [#1038](https://github.com/bjorn/tiled/issues/1038)
 
 ### Some Future Release
