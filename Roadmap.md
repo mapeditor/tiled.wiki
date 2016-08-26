@@ -2,10 +2,6 @@ Since I've almost reached the second milestone on [Patreon](https://www.patreon.
 
 *Please vote & comment on issues if you'd like to see them on the roadmap.*
 
-### Tiled 0.17 (August 2016)
-
-* Dark Theme (tweaking in progress) [#786](https://github.com/bjorn/tiled/issues/786)
-
 ### Tiled 1.0
 
 * Allow editing of external tilesets [#242](https://github.com/bjorn/tiled/issues/242)
