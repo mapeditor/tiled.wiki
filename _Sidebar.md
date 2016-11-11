@@ -1,6 +1,7 @@
 [Home](https://github.com/bjorn/tiled/wiki)
 
 * [Keyboard Shorcuts](https://github.com/bjorn/tiled/wiki/Keyboard-Shortcuts)
+* [Roadmap](https://github.com/bjorn/tiled/wiki/Roadmap)
 * [Contributing to Tiled](https://github.com/bjorn/tiled/wiki/Contributing-to-Tiled)
 * [JSON Map Format](https://github.com/bjorn/tiled/wiki/JSON-Map-Format)
 * [Automapping](https://github.com/bjorn/tiled/wiki/Automapping)
