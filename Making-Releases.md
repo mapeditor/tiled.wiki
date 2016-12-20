@@ -21,7 +21,7 @@ Run `qmake` to set up the release configuration. The following command will set 
 
     qmake -r CONFIG+=release
 
-To include the auto-updater feature, add `CONFIG+=sparkle`. This requires the `Sparkle.framework` to be installed in `/Library/Frameworks`.
+To include the auto-updater feature based on [Sparkle](https://sparkle-project.org/), add `CONFIG+=sparkle`. This requires the `Sparkle.framework` to be installed in `/Library/Frameworks`.
 
 Use make to build it. Just in case, you can use `make clean` to make sure any old build files don't interfere with anything.
 
