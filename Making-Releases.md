@@ -54,3 +54,15 @@ The process of making a Windows release is entirely automated on [AppVeyor](http
 * Build Tiled using Qbs (`tiled.qbs`), passing the `--all-products` parameter to enable building of the installer.
 
 If the build succeeds, you should find a `tiled-...-winXX.msi` file in the build directory.
+
+## Making a Linux Release
+
+Since Linux is very fragmented, I'm relying on others to package Tiled for various distributions. I'm personally releasing an [AppImage](http://appimage.org/) through [itch.io](https://thorbjorn.itch.io/tiled), which should run on most Linux systems.
+
+The Tiled AppImage is built on Travis CI. Currently for releases, I upload manually using their `butler` command-line tool:
+
+```
+mkdir release
+mv Tiled-X-x86_64.AppImage release
+butler push release thorbjorn/tiled:linux-64bit
+```
