@@ -64,5 +64,5 @@ The Tiled AppImage is built on Travis CI. Currently for releases, I upload manua
 ```
 mkdir release
 mv Tiled-X-x86_64.AppImage release
-butler push release thorbjorn/tiled:linux-64bit
+butler push --userversion=$TILED_VERSION release thorbjorn/tiled:linux-64bit
 ```
