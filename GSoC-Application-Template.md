@@ -25,7 +25,7 @@ Twitter:
 ## Code sample
 Link to your fork with a patch/code sample for Tiled.
 
-**Note: Tiled requires all students to submit a patch. This does not need to be accepted and merged into your project, but it does need to be online and available for potential mentors to inspect. Contact your mentors if you have questions about what constitutes an appropriate sample. Applications without a valid code sample will be rejected.**
+**Note: Tiled requires all students to submit a patch. This does not need to be accepted and merged, but it does need to be online and available for potential mentors to inspect. Contact your mentors if you have questions about what constitutes an appropriate sample. Applications without a valid code sample will be rejected.**
 
 ## Proposal 
 
