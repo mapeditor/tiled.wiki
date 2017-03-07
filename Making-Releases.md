@@ -66,3 +66,7 @@ mkdir release
 mv Tiled-X-x86_64.AppImage release
 butler push --userversion=$TILED_VERSION release thorbjorn/tiled:linux-64bit
 ```
+
+### Arch Linux
+
+Remember to flag the [Arch Linux package](https://www.archlinux.org/packages/community/x86_64/tiled/) as Out-of-Date.
