@@ -36,7 +36,7 @@ The name of your proposal. This should explain in a few words what you plan to d
 A short description of your proposed project
 
 ### Proposal Detailed Description / Timeline
-Please include timeline with milestones, preferably weekly ones. You may wish to read the GSoC student guide which includes several examples of good proposals with timelines, or our own information at SummerOfCode/Application
+Please include timeline with milestones, preferably weekly ones. You may wish to read the [GSoC student guide](http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/) which includes several examples of good proposals with timelines, or our own information at SummerOfCode/Application
 Note that any pre-work such as setup and reading documentation should take place before GSoC starts.
 
 ### Acknowledgements
