@@ -34,7 +34,7 @@ If it builds, you should have a `Tiled.app` in the bin folder. You should open i
 
 If everything is running smoothly, invoke the distribution script from the Terminal with the version number of the release. This bundles Qt within the app (so end users don't need Qt installed to run it), and it makes a .dmg file containing the app and related readmes and examples.
 
-    ./dist/make-dist-mac.rb 0.16.2
+    ./dist/make-dist-mac.rb
 
 The dmg will be placed in the current folder. Make sure you mount and test it in case the distribution script broke. If it works, the dmg is ready to be distributed.
 
