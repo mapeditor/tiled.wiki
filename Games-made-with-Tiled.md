@@ -19,6 +19,14 @@ The sequel to the Bounce On with many new features such as 2D/3D graphics and le
 * **Video:** http://www.youtube.com/watch?v=0a7bzutnxFU
 * **License:** Proprietary
 
+## Dispersio
+
+<img src="http://cdn.edgecast.steamstatic.com/steam/apps/563180/ss_55bda2e637238512d7bd02063f3c3cb2b87be572.jpg" width="200" align="right"/>
+Dispersio is a retro-styled action platformer. As you progress through the game, you will have to use and combine special abilities, such as dashing, wall-jumping and more. There's even a hard mode for hardcore players.
+
+* **Steam page:** http://store.steampowered.com/app/563180
+* **Trailer:** https://www.youtube.com/watch?v=Jx254GyFb5I
+
 ## Epicenter
 
 <img src="images/Epicenter.jpg" width="200" align="right"/>
