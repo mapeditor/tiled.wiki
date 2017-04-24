@@ -5,7 +5,6 @@ Here you will find the latest documentation on the Tiled.
 * [[Games made with Tiled]] - Showing various games that have used Tiled for their levels.
 * [[Contributing to Tiled]] - How to check out Tiled from git, compile it, and send changes back.
 * [[Best Practices]] - How you can work with Tiled.
-* [[Keyboard Shortcuts]] - Get to know your way around Tiled.
 * [[Import from Image]] - Generating Tiled maps from bitmaps
 * [[Automapping]] - The Automapping feature explained + links to external explanations of automapping 
 
@@ -15,6 +14,7 @@ The following pages used to be available here but have moved to the [Tiled Docum
 * [Support for TMX maps](http://doc.mapeditor.org/reference/support-for-tmx-maps/) - A lot of frameworks can already load your tile maps!
 * [Using Commands](http://doc.mapeditor.org/manual/using-commands/) - Running shell commands and other programs from Tiled
 * [Using the Terrain Tool](http://doc.mapeditor.org/manual/using-the-terrain-tool/) - Easily make sure your sand borders your water properly.
+* [Keyboard Shortcuts](http://doc.mapeditor.org/manual/keyboard-shortcuts/) - Get to know your way around Tiled.
 
 ## External articles
 
