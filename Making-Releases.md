@@ -52,7 +52,7 @@ The process of making a Windows release is entirely automated on [AppVeyor](http
 * Install Qt. Releases can be made based on either MinGW 4.9 (32-bit) or Visual Studio 2013 (32-bit or 64-bit).
 * Install the [WiX toolset](http://wixtoolset.org/).
 * Set either the `TILED_SNAPSHOT` or `TILED_RELEASE` environment variable to `true`.
-* Build Tiled using Qbs (`tiled.qbs`), passing the `--all-products` parameter to enable building of the installer.
+* Build Tiled using Qbs (`tiled.qbs`), passing `all-products Tiled.windowsInstaller:true` to enable building of the installer.
 
 If the build succeeds, you should find a `tiled-...-winXX.msi` file in the build directory.
 
