@@ -81,6 +81,15 @@ A game to revise the Japanese Hiragana characters through RPG like battles. Batt
 * **Website:** https://rocketcrab.com/HiraganaGame
 * **License:** Proprietary
 
+## I.C.S. II
+
+A Flash game about a man with Instantaneous Combustion Syndrome, living his life.
+* **Website:** http://www.newgrounds.com/portal/view/669884
+
+## Icecream From Space
+A Flash game starring a bunch of characters from Newgrounds.
+* **Website:** http://www.newgrounds.com/portal/view/657662
+
 ## Journey to the Center of Hawkthorne
 
 <img src="http://e.thumbs.redditmedia.com/MDzOS4ybeX34NFSd.png" width="200" align="right"/>
