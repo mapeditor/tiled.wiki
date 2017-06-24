@@ -85,10 +85,12 @@ A game to revise the Japanese Hiragana characters through RPG like battles. Batt
 
 <img src="http://knight52.somee.com/contents/ics ii screenshot.png" width="200" height="150" align="right"/>
 A Flash game about a man with Instantaneous Combustion Syndrome, living his life.
+
 * **Website:** http://www.newgrounds.com/portal/view/669884
 
 ## Icecream From Space
 A Flash game starring a bunch of characters from Newgrounds.
+
 * **Website:** http://www.newgrounds.com/portal/view/657662
 
 ## Journey to the Center of Hawkthorne
