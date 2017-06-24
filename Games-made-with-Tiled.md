@@ -83,6 +83,7 @@ A game to revise the Japanese Hiragana characters through RPG like battles. Batt
 
 ## I.C.S. II
 
+<img src="http://knight52.somee.com/contents/ics ii screenshot.png" width="200" height="150" align="right"/>
 A Flash game about a man with Instantaneous Combustion Syndrome, living his life.
 * **Website:** http://www.newgrounds.com/portal/view/669884
 
