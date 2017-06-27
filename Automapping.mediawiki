@@ -17,7 +17,7 @@ So the goal of Automapping is that you only need to draw within one layer and ev
 ==external links==
 
 [http://www.youtube.com/watch?v=UUi0lD1pxyQ Automapping explained(Youtube) for tiled version 0.9 and later]
-
+[https://youtu.be/A_A6rz7cvG4 Tiled Map Editor Tutorial Part Three: AutoMap]
 [https://github.com/stefanbeller/tiled_examples Examples on Automapping] [https://github.com/stefanbeller/tiled_examples/zipball/master as zip file]
 
 <Add your link here>
