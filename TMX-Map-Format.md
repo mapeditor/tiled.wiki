@@ -1,1 +1,1 @@
-Moved to http://doc.mapeditor.org/manual/keyboard-shortcuts/
+Moved to http://doc.mapeditor.org/reference/tmx-map-format/
