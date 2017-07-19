@@ -83,19 +83,19 @@ The following fields can be found in a Tiled JSON file:
 ```json
 {
   "draworder":"topdown",
-    "height":0,
-    "name":"people",
-    "objects":[ ],
-    "opacity":1,
-    "properties":
-    {
-      "layerProp1": "someStringValue"
-    },
-    "type":"objectgroup",
-    "visible":true,
-    "width":0,
-    "x":0,
-    "y":0
+  "height":0,
+  "name":"people",
+  "objects":[ ],
+  "opacity":1,
+  "properties":
+  {
+    "layerProp1": "someStringValue"
+  },
+  "type":"objectgroup",
+  "visible":true,
+  "width":0,
+  "x":0,
+  "y":0
 }
 ```
 
