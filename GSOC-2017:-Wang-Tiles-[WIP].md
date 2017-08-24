@@ -38,13 +38,13 @@ Despite completing the main goals, there is still much which can be done. There 
 Such things as:
 - An automatic way to assign a wang set
 - Generating a true maze with wang tiles
-- Comparability between wang tiles and terrain info
+- Compatibility between wang tiles and terrain info
 
 Overall I am very pleased with how far I got, and feel there is now a solid foundation for someone to build on in the future.
 
 ## Final Thoughts
 This has been an outstanding learning experience in so many ways. Before GSOC, I had not looked much into open source, and was quite unfamiliar with the territory. Further than that, I had not previously even worked on a project which used more than my own code. It has been a great, and challenging, time learning to work efficiently in a team environment; it has been interesting not only solving challenges in my code, but needing to learn, and work with the bulk of code which was written by others.
 
-Past learning to work with a team, over the past three months I've acquired a great range of new skills. One of my favorite parts of the project became learning and using git for version control; it became a mini-game of problem solving between writing code. Before the project I had never worked with c++ before, and now I can barely operate without it.
+Past learning to work with a team, over the past three months I've acquired a great range of new skills. One of my favorite parts of the project became learning and using git for version control; it became a mini-game of problem solving between writing code. Before the project I had never worked with c++, and now I can barely operate without it.
 
 All said, I think there was no better project fit for me than Tiled. It force me to traverse previously uncharted territory throughout computer science, and learn a great deal about many diverse topics. It has been a summer very well spent.
