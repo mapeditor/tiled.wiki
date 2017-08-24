@@ -1,0 +1,1 @@
+Moved to http://doc.mapeditor.org/en/latest/manual/automapping/
