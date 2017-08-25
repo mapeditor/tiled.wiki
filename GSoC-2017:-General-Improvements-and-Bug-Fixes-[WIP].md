@@ -14,7 +14,7 @@ I also tried to maintain regular blogs which showed my progress for that particu
 
 ### Code
 
-#### Automap
+#### Autocrop
 
 Pull request: [#1574](https://github.com/bjorn/tiled/pull/1574)
 
