@@ -4,7 +4,7 @@ This project aims to create a template system in Tiled, templates will save the 
 
 # Code
 
-These are the pull request created and merged during the project period
+These are the pull requests created and merged during the project period
 
 - [#1587](https://github.com/bjorn/tiled/pull/1587)
 - [#1612](https://github.com/bjorn/tiled/pull/1612)
@@ -13,3 +13,13 @@ These are the pull request created and merged during the project period
 - [#1663](https://github.com/bjorn/tiled/pull/1663)
 - [#1666](https://github.com/bjorn/tiled/pull/1666)
 - [#1667](https://github.com/bjorn/tiled/pull/1667)
+
+# Demonstration
+
+# Other links
+
+Introduction and discussion about the project on the [forum](http://discourse.mapeditor.org/t/reusable-object-templates/2340).
+
+Detailed description of the project offered at the [official documentation](http://tiled.readthedocs.io/en/latest/) (link will be updated).
+
+# Future Work
