@@ -20,7 +20,7 @@ These are the pull requests created and merged during the project period
 
 Introduction and discussion about the project on the [forum](http://discourse.mapeditor.org/t/reusable-object-templates/2340).
 
-Detailed description of the project offered at the [official documentation](http://tiled.readthedocs.io/en/latest/) (link will be updated).
+Detailed description of the project is available at the [official documentation](http://tiled.readthedocs.io/en/latest/manual/using-templates/).
 
 # Future Work
 
