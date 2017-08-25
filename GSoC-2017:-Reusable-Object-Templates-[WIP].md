@@ -23,3 +23,9 @@ Introduction and discussion about the project on the [forum](http://discourse.ma
 Detailed description of the project offered at the [official documentation](http://tiled.readthedocs.io/en/latest/) (link will be updated).
 
 # Future Work
+
+The core functionality of the project is done but there are still many improvements that could be added:
+- Reseting overridden properties.
+- Locking template properties.
+- Handling wrong file paths.
+- Managing template groups, e.g. removing a template or a template group.
