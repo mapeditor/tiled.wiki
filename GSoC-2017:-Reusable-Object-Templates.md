@@ -13,8 +13,13 @@ These are the pull requests created and merged during the project period
 - [#1663](https://github.com/bjorn/tiled/pull/1663)
 - [#1666](https://github.com/bjorn/tiled/pull/1666)
 - [#1667](https://github.com/bjorn/tiled/pull/1667)
+- [#1703](https://github.com/bjorn/tiled/pull/1703)
 
 # Demonstration
+
+![Creating Template Instances](https://raw.githubusercontent.com/bjorn/tiled/master/docs/manual/images/templates/creating-instances.gif)
+
+![Editing Templates](https://raw.githubusercontent.com/bjorn/tiled/master/docs/manual/images/templates/editing-templates.gif)
 
 # Other links
 
