@@ -112,3 +112,47 @@ For infinite maps, we obviously cannot store the whole `bounds()` of the TileLay
   </data>
 </layer>
 ```
+
+#### Polygon Editing Tools
+
+Pull requests: [#1674](https://github.com/bjorn/tiled/pull/1674) (closed), [#1682](https://github.com/bjorn/tiled/pull/1682), [#1683](https://github.com/bjorn/tiled/pull/1683) (open), [#1685](https://github.com/bjorn/tiled/pull/1685), [#1693](https://github.com/bjorn/tiled/pull/1693), [#1705](https://github.com/bjorn/tiled/pull/1705) (open)
+
+The first pull request was closed since I added a lot of features in one pull request itself. So it was decided that I open separate pull requests for each of the feature. Here's an explanation for each pull request after the first one:
+
+##### Delete key deletes selected nodes [#1682](https://github.com/bjorn/tiled/pull/1682)
+
+This was requested in [#1555](https://github.com/bjorn/tiled/issues/1555), and was a small addition to make sure that if atleast 1 node is selected in the polygon, then the delete key should delete the selected nodes instead of the whole polygon.
+
+##### Allows extending of the polyline [#1683](https://github.com/bjorn/tiled/pull/1683)
+
+Requested in [#157](https://github.com/bjorn/tiled/issues/157), the primary goal was to allow extending of a polyline. Currently, you can split a segment, then move around the nodes. But this is obviously a bad solution if the user wants to add multiple nodes. The pull request is stil open, but I expect it to get merged soon.
+##### Adds option to remove an edge from polygon [#1685](https://github.com/bjorn/tiled/pull/1685)
+
+This allowed conversion of a polygon to a polyline. Two consecutive nodes can be selected and the segment between them can be deleted to allow formation of a polyline.
+
+##### Option to split polyline [#1693](https://github.com/bjorn/tiled/pull/1693)
+
+This was another important feature and a bit tricky to implement. The primary motive was to allow splitting of a polyline into two polylines.
+
+##### Double click splits a segment [#1705](https://github.com/bjorn/tiled/pull/1705)
+
+Just like Inkscape, the idea of clicking on a segment to select both the nodes and double clicking it to split the segment into another node was pretty helpful. This pull request aims to implement that in Tiled. Currently it requires some feedback but it will be a nice addition to Tiled!
+
+#### Other Improvements and Bug Fixes
+
+Apart from the above mentioned contributions, I also made some minor changes: [#1588](https://github.com/bjorn/tiled/pull/1588), [#1706](https://github.com/bjorn/tiled/pull/1706) (open)
+
+#### Documentation
+
+I added most of the documentation in [#1701](https://github.com/bjorn/tiled/pull/1701). Currently the documentation for infinite maps is left, which I expect to write soon.
+
+### What's Left
+
+The following tasks are still left:
+
+- Allow closing of a polyline into a polygon.
+- Add documentation for Infinite Maps
+
+### The GSoC Experience
+
+The past few months have been great working with Tiled! I learned a lot of new things about various technologies and gained a lot of exposure. I had been a bit active in open source before, but working with Tiled gave me a far more better experience in the open source world than what I had been involved in previously. I still plan to contribute to Tiled after GSoC ends, and possibly learn a lot more! :slightly_smiling_face: 
