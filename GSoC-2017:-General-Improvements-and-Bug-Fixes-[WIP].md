@@ -62,7 +62,7 @@ This feature was requested in [#734](https://github.com/bjorn/tiled/issues/734).
 
 The second pull request was a minor addition which previewed a red highlight in case the layer is locked. This gave a clear indication to the user that the current layer is locked.
 
-### Infinite Maps
+#### Infinite Maps
 
 Pull requests: [#1635](https://github.com/bjorn/tiled/pull/1635), [#1640](https://github.com/bjorn/tiled/pull/1640), [#1651](https://github.com/bjorn/tiled/pull/1651), [#1692](https://github.com/bjorn/tiled/pull/1692) (open), [#1696](https://github.com/bjorn/tiled/pull/1696) (open)
 
