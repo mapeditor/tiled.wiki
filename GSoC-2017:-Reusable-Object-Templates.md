@@ -1,26 +1,26 @@
 # Summary
 
-This project aims to create a template system in Tiled, Any created object can be saved as a template. These templates can be instantiated elsewhere as objects that inherit the template’s properties.
+This project aims to create a template system in Tiled. Any created object can be saved as a template. These templates can be instantiated elsewhere as objects that inherit the template’s properties.
 
 # Code
 
 These are the pull requests created and merged during the project period
 
-- [#1587](https://github.com/bjorn/tiled/pull/1587)
-- [#1612](https://github.com/bjorn/tiled/pull/1612)
-- [#1623](https://github.com/bjorn/tiled/pull/1623)
-- [#1652](https://github.com/bjorn/tiled/pull/1652)
-- [#1663](https://github.com/bjorn/tiled/pull/1663)
-- [#1666](https://github.com/bjorn/tiled/pull/1666)
-- [#1667](https://github.com/bjorn/tiled/pull/1667)
-- [#1703](https://github.com/bjorn/tiled/pull/1703)
+- [#1587 Reusable object templates.](https://github.com/bjorn/tiled/pull/1587)
+- [#1612 Templates dock.](https://github.com/bjorn/tiled/pull/1612)
+- [#1623 Template instances.](https://github.com/bjorn/tiled/pull/1623)
+- [#1652 Creating template instances.](https://github.com/bjorn/tiled/pull/1652)
+- [#1663 Editing templates.](https://github.com/bjorn/tiled/pull/1663)
+- [#1666 Templates dock enhancements.](https://github.com/bjorn/tiled/pull/1666)
+- [#1667 Add JSON support for reusable object templates.](https://github.com/bjorn/tiled/pull/1667)
+- [#1703 Add templates docs.](https://github.com/bjorn/tiled/pull/1703)
+- [#1698 Various improvements for templates.](https://github.com/bjorn/tiled/pull/1698)
 
 # Project Overview
 
-The project required creating a new way for Tiled to store templates. Templates are stored as template groups, Template Group Format .tgx, standing for tempalte group XML.
-Which stored the format, you can read more about it [here](http://tiled.readthedocs.io/en/latest/reference/tmx-map-format/#templategroup).
+The project required creating a way for Tiled to store templates. Templates are stored as template groups, Template Group Format .tgx, standing for template group XML. You can read more about the format here [here](http://tiled.readthedocs.io/en/latest/reference/tmx-map-format/#templategroup).
 
-Consequently, The map reader and writer were updated to be able to read the new file format so that templates are displayed properly. The templates dock was created to list the available templates and allow browsing, previewing and editing. Here is a demonstration of instantiating templates, by using the templates dock
+Consequently, the map reader and writer were updated to be able to read the new file format so that templates are displayed properly. The templates dock was created to list the available templates and allow browsing, previewing and editing. Here is a demonstration of instantiating templates, by using the templates dock
 
 ![Creating Template Instances](https://raw.githubusercontent.com/bjorn/tiled/master/docs/manual/images/templates/creating-instances.gif)
 
