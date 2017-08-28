@@ -18,7 +18,7 @@ These are the pull requests created and merged during the project period
 
 # Project Overview
 
-The project required creating a way for Tiled to store templates. Templates are stored as template groups, Template Group Format .tgx, standing for template group XML. You can read more about the format here [here](http://tiled.readthedocs.io/en/latest/reference/tmx-map-format/#templategroup).
+The project required creating a way for Tiled to store templates. Templates are stored as template groups, Template Group Format .tgx, standing for template group XML. You can read more about the format [here](http://tiled.readthedocs.io/en/latest/reference/tmx-map-format/#templategroup).
 
 Consequently, the map reader and writer were updated to be able to read the new file format so that templates are displayed properly. The templates dock was created to list the available templates and allow browsing, previewing and editing. Here is a demonstration of instantiating templates, by using the templates dock
 
