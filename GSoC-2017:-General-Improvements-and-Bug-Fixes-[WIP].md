@@ -58,7 +58,7 @@ Pull requests: [#1627](https://github.com/bjorn/tiled/pull/1627), [#1658](https:
 
 ![layer locking](https://image.ibb.co/hekQHQ/Screenshot_from_2017_08_23_23_22_47.png)
 
-This feature was requested in [#734](https://github.com/bjorn/tiled/issues/734). Apart from implementing layer locking, the visibility icon was shifted as well. In the above image, the chagne in the layer dock is quite visible. Layer locking is recursive, i.e. if a parent layer is locked, then the child layer is automatically locked.
+This feature was requested in [#734](https://github.com/bjorn/tiled/issues/734). Apart from implementing layer locking, the visibility icon was shifted as well. In the above image, the change in the layer dock is quite visible. Layer locking is recursive, i.e. if a parent layer is locked, then the child layer is automatically locked.
 
 The second pull request was a minor addition which previewed a red highlight in case the layer is locked. This gave a clear indication to the user that the current layer is locked.
 
