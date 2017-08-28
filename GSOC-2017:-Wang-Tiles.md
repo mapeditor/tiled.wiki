@@ -30,6 +30,8 @@ Tiling is a common idea when dealing with square textures or tiles. The idea is 
 
 In addition to adding wang tiles, to further improve on filling, I have added a new tool, the shape fill tool. Previously, to fill a rectangular area, one would have to first select an area then fill it. The new tool allows one to simply click and drag to fill the area. It also supports ellipse and custom polygon filling. Of course this tool can also use wang filing methods.
 
+Some more detail and description of how to use the new feature in [Tiled's docs](http://doc.mapeditor.org/en/latest/manual/using-wang-tiles/).
+
 ## What is done
 Though I ended up being a bit behind on my timeline, everything came together in the end, and I completed all the main project goals I had in the beginning. Wang Tiles is fully merged into master, and works very closely to how I originally outlined. At the time of writing, the shape fill tool is yet to be merged, but works very well and does what I hoped.
 
