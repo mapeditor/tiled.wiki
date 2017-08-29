@@ -12,6 +12,8 @@ You can take a look into my proposal here: [Proposal](https://docs.google.com/do
 
 I also tried to maintain regular blogs which showed my progress for that particular period. You can read all the updates [here](http://ketangupta.in/blog/archive/).
 
+Apart from my blogs, I also maintained a workflowy to-do list which you can see here: [Notes](https://workflowy.com/s/E6IW.NbDfz39WLJ)
+
 ### Code
 
 #### Autocrop
