@@ -64,7 +64,7 @@ The second pull request was a minor addition which previewed a red highlight in 
 
 #### Infinite Maps
 
-Pull requests: [#1635](https://github.com/bjorn/tiled/pull/1635), [#1640](https://github.com/bjorn/tiled/pull/1640), [#1651](https://github.com/bjorn/tiled/pull/1651), [#1692](https://github.com/bjorn/tiled/pull/1692) (open), [#1696](https://github.com/bjorn/tiled/pull/1696) (open)
+Pull requests: [#1635](https://github.com/bjorn/tiled/pull/1635), [#1640](https://github.com/bjorn/tiled/pull/1640), [#1651](https://github.com/bjorn/tiled/pull/1651), [#1692](https://github.com/bjorn/tiled/pull/1692), [#1696](https://github.com/bjorn/tiled/pull/1696)
 
 This feature was requested in [#260](https://github.com/bjorn/tiled/issues/260), and it was a major project in itself. It took me about 1-2 months to complete it (two small pull requests are still left to be merged). Here's a working prototype of this feature:
 
@@ -86,7 +86,7 @@ This was the base pull request for adding infinite maps. The `TileLayer::bounds(
 
 ##### Fix automap [#1692](https://github.com/bjorn/tiled/pull/1692)
 
-This pull request is still open but I expect this one to get merged soon. This adds the feature of Automapping to infinite maps as well.
+After modifying the `TileLayer::bounds()` function, it introduced a bug in Automapping of infinite maps. This adds the feature of Automapping to infinite maps as well.
 
 ##### New chunk based format for infinite maps [#1696](https://github.com/bjorn/tiled/pull/1696)
 
@@ -100,7 +100,7 @@ Currently each tile layer is stored in the following format:
 </layer>
 ```
 
-For infinite maps, we obviously cannot store the whole `bounds()` of the TileLayer (otherwise what would be the point of allowing infinite maps in the first place if you store it in the grid eventually). So this pull request aims to store chunks of Tile Layer Data for memory optimisation.
+For infinite maps, we obviously cannot store the whole `bounds()` of the TileLayer (otherwise what would be the point of allowing infinite maps in the first place if you store it in the grid eventually). So this pull request aimed to store chunks of Tile Layer Data for memory optimisation.
 
 ```
 <layer name=".." width=".." height="..">
@@ -140,18 +140,25 @@ Just like Inkscape, the idea of clicking on a segment to select both the nodes a
 
 #### Other Improvements and Bug Fixes
 
-Apart from the above mentioned contributions, I also made some minor changes: [#1588](https://github.com/bjorn/tiled/pull/1588), [#1706](https://github.com/bjorn/tiled/pull/1706) (open)
+Apart from the above mentioned contributions, I also made some minor changes: [#1588](https://github.com/bjorn/tiled/pull/1588), [#1706](https://github.com/bjorn/tiled/pull/1706)
+
+##### Rename Polygon tool icon names [#1588](https://github.com/bjorn/tiled/pull/1588)
+
+This was a minor bug created during the release of Tiled 1.0. The icons for Polyline and Polygon tool were swapped.
+
+##### Adds icon for animation editor in the tileset editor [#1706](https://github.com/bjorn/tiled/pull/1706)
+
+This was requested in [#1686](https://github.com/bjorn/tiled/issues/1686). This patch added an icon for opening the animation editor in Tileset Editor in the main toolbar.
 
 #### Documentation
 
-I added most of the documentation in [#1701](https://github.com/bjorn/tiled/pull/1701). Currently the documentation for infinite maps is left, which I expect to write soon.
+I added most of the documentation in [#1701](https://github.com/bjorn/tiled/pull/1701). Currently the documentation for infinite maps is left, which I've already made a pull request and will get merged soon: [#1708](https://github.com/bjorn/tiled/pull/1708)
 
 ### What's Left
 
 The following tasks are still left:
 
 - Allow closing of a polyline into a polygon.
-- Add documentation for Infinite Maps
 
 ### The GSoC Experience
 
