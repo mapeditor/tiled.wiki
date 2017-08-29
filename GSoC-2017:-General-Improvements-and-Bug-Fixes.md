@@ -152,6 +152,8 @@ This was requested in [#1686](https://github.com/bjorn/tiled/issues/1686). This 
 
 #### Documentation
 
+Pull requests: [#1701](https://github.com/bjorn/tiled/pull/1701), [#1708](https://github.com/bjorn/tiled/pull/1708) (open)
+
 I added most of the documentation in [#1701](https://github.com/bjorn/tiled/pull/1701). Currently the documentation for infinite maps is left, which I've already made a pull request and will get merged soon: [#1708](https://github.com/bjorn/tiled/pull/1708)
 
 ### What's Left
