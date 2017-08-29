@@ -32,7 +32,7 @@ If it builds, you should have a `Tiled.app` in the bin folder. You should open i
 
     open bin/Tiled.app
 
-If everything is running smoothly, invoke the distribution script from the Terminal with the version number of the release. This bundles Qt within the app (so end users don't need Qt installed to run it), and it makes a .dmg file containing the app and related readmes and examples.
+If everything is running smoothly, invoke the distribution script from the Terminal with the version number of the release. This bundles Qt within the app (so end users don't need Qt installed to run it), and it makes a .dmg file containing the app and related READMEs and examples.
 
     ./dist/make-dist-mac.rb
 
@@ -58,16 +58,43 @@ If the build succeeds, you should find a `tiled-...-winXX.msi` file in the build
 
 ## Making a Linux Release
 
-Since Linux is very fragmented, I'm relying on others to package Tiled for various distributions. I'm personally releasing an [AppImage](http://appimage.org/) through [itch.io](https://thorbjorn.itch.io/tiled), which should run on most Linux systems.
+Since Linux is very fragmented, I'm relying on others to package Tiled for various distributions. I'm personally releasing an [AppImage](http://appimage.org/) on GitHub and [itch.io](https://thorbjorn.itch.io/tiled), which should run on most Linux systems.
 
-The Tiled AppImage is built on Travis CI. Currently for releases, I upload manually using their `butler` command-line tool:
-
-```
-mkdir release
-mv Tiled-X-x86_64.AppImage release
-butler push --userversion=$TILED_VERSION release thorbjorn/tiled:linux-64bit
-```
+The Tiled AppImage is built on Travis CI and uploaded to GitHub releases. You can find the commands in the `.travis.yml` file in the repository.
 
 ### Arch Linux
 
 Remember to flag the [Arch Linux package](https://www.archlinux.org/packages/community/x86_64/tiled/) as Out-of-Date.
+
+## Publishing the release on Itch.io
+
+While snapshot builds are pushed to itch.io automatically, releases are done manually as follows:
+
+```
+mkdir windows-64bit
+mkdir windows-32bit
+mkdir macos
+mkdir linux-64bit
+
+mv Tiled-$TILED_VERSION-win64.msi windows-64bit
+mv Tiled-$TILED_VERSION-win32.msi windows-32bit
+mv Tiled-$TILED_VERSION.dmg macos
+mv Tiled-$TILED_VERSION-x86_64.AppImage linux-64bit
+
+butler push --userversion=$TILED_VERSION windows-64bit thorbjorn/tiled:windows-64bit
+butler push --userversion=$TILED_VERSION windows-32bit thorbjorn/tiled:windows-32bit
+butler push --userversion=$TILED_VERSION macos thorbjorn/tiled:macos
+butler push --userversion=$TILED_VERSION linux-64bit thorbjorn/tiled:linux-64bit
+```
+
+## Updating the AppCasts
+
+On https://update.mapeditor.org/ I'm hosting the AppCast files that Tiled uses to check for updates on MacOS and Windows. For snapshot builds these files are updated automatically from their respective CI system, but for releases they need to be updated manually.
+
+The manual updates are based on AppCast files generated as part of GitHub pages:
+
+* http://www.mapeditor.org/appcast-win64.xml
+* http://www.mapeditor.org/appcast-win32.xml
+* http://www.mapeditor.org/appcast-osx.xml
+
+The macOS AppCast is extended with the DSA signature described above.
