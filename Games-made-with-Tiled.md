@@ -4,7 +4,7 @@ This page lists games that are known for using Tiled to edit their maps. If you 
 <img src="http://alwasawakening.com/files/github/alwa_header_1.png">
 
 Alwa's Awakening is a 2D adventure platformer where you progress through a large interconnected world while solving puzzles, fighting enemies and defeating bosses in order to help free the land of Alwa. The game was released in early 2017 and has been received very well.
-Tiled is used to create the entire Metroidvania world by using around 20 different maps that connect to each other with noticeable loading times. 
+Tiled is used to create the entire Metroidvania world by using around 20 different maps that connect to each other without noticeable loading times. 
 
 * **Website:** http://alwasawakening.com
 * **Steam page:** http://store.steampowered.com/app/549260/
