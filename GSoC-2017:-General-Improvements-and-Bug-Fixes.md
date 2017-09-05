@@ -1,3 +1,5 @@
+Final version at: http://ketangupta.in/blog/gsoc/development/2017/08/29/gsoc-final-report/
+
 ## General Improvements and Bug Fixes
 
 This is the final report for Google Summer of Code written by Ketan Gupta.
