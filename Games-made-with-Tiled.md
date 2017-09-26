@@ -1,5 +1,13 @@
 This page lists games that are known for using Tiled to edit their maps. If you use Tiled to be more productive in producing maps for your game, feel free to add your game! Of course, some mention of the Tiled map editor on your website would be appreciated.
 
+## Swipy Ball-E
+<img src="https://indiezex.files.wordpress.com/2017/06/01.png">
+
+Swipy Ball-E is a casual game for Android. The object of the game is very simple - push the ball into a goal. Swipe in any direction across the screen and the ball will follow your finger. The faster you swipe the farther it goes. Avoid obstacles, collect coins for bonuses and complete a total of 64 levels. All levels are made with Tiled.
+
+* **Play Store:** https://play.google.com/store/apps/details?id=com.zex.balle
+* **Video:** https://youtu.be/f5ufhDWMgqo
+
 ## Alwa's Awakening
 <img src="http://alwasawakening.com/files/github/alwa_header_1.png">
 
