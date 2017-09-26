@@ -6,7 +6,6 @@ Here you will find the latest documentation on the Tiled.
 * [[Contributing to Tiled]] - How to check out Tiled from git, compile it, and send changes back.
 * [[Best Practices]] - How you can work with Tiled.
 * [[Import from Image]] - Generating Tiled maps from bitmaps
-* [[Automapping]] - The Automapping feature explained + links to external explanations of automapping 
 
 The following pages used to be available here but have moved to the [Tiled Documentation](http://doc.mapeditor.org/) site:
 
@@ -15,6 +14,7 @@ The following pages used to be available here but have moved to the [Tiled Docum
 * [Using Commands](http://doc.mapeditor.org/manual/using-commands/) - Running shell commands and other programs from Tiled
 * [Using the Terrain Tool](http://doc.mapeditor.org/manual/using-the-terrain-tool/) - Easily make sure your sand borders your water properly.
 * [Keyboard Shortcuts](http://doc.mapeditor.org/manual/keyboard-shortcuts/) - Get to know your way around Tiled.
+* [Automapping](http://doc.mapeditor.org/en/latest/manual/automapping/) - The Automapping feature explained + links to external explanations of Automapping
 
 ## External articles
 
