@@ -24,7 +24,7 @@ The following pages used to be available here but have moved to the [Tiled Docum
 ## Related tools
 
 * [tileset_baker](https://github.com/falanxia/tileset_baker/wiki) - physically merges overlapping tiles, creating a new tileset with the unique combinations for any number of maps. This can make rendering the map a lot faster.
-* [WBTMXTool](http://wasabibit.org/WasabiBit/Dev_Notes.html) - TMX file HD/SD converter
+* [WBTMXTool](https://www.wasabibit.com/wbtmxtool/) - TMX file HD/SD converter
 * [tmxOptimizer](https://github.com/phamdaniel/tmxOptimizer) - Tool for optimizing a TMX map
 * [Remex](https://www.assembla.com/code/rpg-maker-to-tiled-suite/subversion/nodes) - A tool for expanding RPG Maker tilesets for use with Tiled's automapping feature.
 * [Map-Tiler](https://github.com/NonlinearIdeas/Map-Tiler) - Take a group of "layer images" (walls, floors, etc.) and turn them into a tileset and a Tiled file.  Removes duplicate tiles as it imports, has support for generating rooms, and other features.  This is very handy when you create maps or levels in layers in a vector or pixel art editor.
