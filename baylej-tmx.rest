@@ -1,0 +1,45 @@
+:Library: `baylej/tmx <https://github.com/baylej/tmx>`__
+:Language: C
+:Links: `documentation <https://github.com/baylej/tmx/wiki>`__, `issues <https://github.com/baylej/tmx/issues>`__
+
+Summary
+=======
+
+**baylej/tmx** is well-maintained and implements all features of the TMX 1.0 format. It can read TMX and TSX files, either from disk or from memory. It comes with examples showing how to render the maps using either `Allegro 5 <http://liballeg.org/>`__ or `SDL 2 <https://www.libsdl.org/>`__.
+
+It depends on `libxml2 <http://xmlsoft.org/>`__ for XML-parsing (using `XmlTextReader <http://xmlsoft.org/xmlreader.html>`__) and `zlib <https://zlib.net/>`__ for decompressing tile layer data. It uses `cmake <https://cmake.org/>`__ for compilation.
+
+Examples
+========
+
+The project already ships with `several examples <https://github.com/baylej/tmx/tree/master/examples>`__ that show how to access all the data and how to render the map. To compile the examples it is necessary to invoke the compiler with the options necessary for it to find the includes files and libraries of the dependencies.
+
+Compiling the SDL 2 Example on Linux
+------------------------------------
+
+First compile the library itself. It is not necessary to install the library, so provided you have installed the dependencies you can just run:
+
+```
+cmake .
+make
+```
+
+And then compile and link the example, which in addition to libxml2 and zlib depends on `SDL 2 <https://www.libsdl.org/>`__ and `SDL2_image <https://www.libsdl.org/projects/SDL_image/>`__:
+
+```
+cd examples/sdl
+g++ sdl.c -o sdl -I../../src `pkg-config --cflags --libs sdl2 SDL2_image libxml-2.0 zlib` ../../libtmx.a
+```
+
+The above command compiles ``sdl.c`` into an executable called ``sdl``. It passes ``../../src`` as include folder for finding the TMX library includes. Then it uses ``pkg-config`` to pass the needed compiler and linker flags based on the listed dependencies. Finally it links with the static ``libtmx.a`` library.
+
+You can then run the example as follows:
+
+```
+./sdl <map-file-to-render.tmx>
+```
+
+Projects Using This Library
+===========================
+
+The author uses the library in his `Ludum Dare <https://ldjam.com/>`__ games. There are likely some projects using this library, but none are known at the moment. If you are using this library, let us know!
