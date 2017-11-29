@@ -56,6 +56,8 @@ The process of making a Windows release is entirely automated on [AppVeyor](http
 
 If the build succeeds, you should find a `tiled-...-winXX.msi` file in the build directory.
 
+Make sure to update the [Chocolatey package](https://chocolatey.org/packages/tiled) as well.
+
 ## Making a Linux Release
 
 Since Linux is very fragmented, I'm relying on others to package Tiled for various distributions. I'm personally releasing an [AppImage](http://appimage.org/) on GitHub and [itch.io](https://thorbjorn.itch.io/tiled), which should run on most Linux systems.
