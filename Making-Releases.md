@@ -2,7 +2,7 @@
 
 #### For any release
 
-* Bump the version number in `src/tiled/Info.plist`, `tiled.qbs` and `tiled.pri`
+* Bump the version number in `tiled.qbs`, `tiled.pri` and `appveyor.yml`
 * Update the `NEWS.md` file with the main changes since the last release
 
 #### For new feature releases
