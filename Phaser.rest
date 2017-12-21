@@ -1,0 +1,27 @@
+:Library: `Phaser <http://www.phaser.io/>`__
+:Language: JavaScript or TypeScript
+:Links: `repo <https://github.com/photonstorm/phaser>`__, `documentation <https://phaser.io/docs>`__
+
+Summary
+=======
+
+**Phaser** is a 2D game framework for making HTML5 games for desktop and mobile web browsers. It is very actively developed, as it's one of the most popular HTML5 game framework. It doesn't support reading from a TMX file, but it can load Tilemaps that are exported to json or csv. It supports a lot of tile manipulation funtions, such as swapping tiles, replacing them, and also updating the map in realtime.
+
+It uses a custom build of `Pixi.js <https://github.com/pixijs/pixi.js>`__ for WebGL and Canvas rendering.
+
+Examples
+========
+
+The project alone has lots of examples in their `website <https://phaser.io/examples>`__, there is also a section focusing on `tilemaps <https://phaser.io/examples/v2/category/tilemaps>`__ and `tilesprites <https://phaser.io/examples/v2/category/tile-sprites>`__.
+
+Building From Source
+====================
+
+Phaser is provided ready compiled in the build folder of the repository. There are both plain and minified versions. The plain version is for use during development, and the minified version for production.
+
+To build Phaser, you'll need `Grunt <https://gruntjs.com/>`__ and `Node.js <https://nodejs.org/en/>`__ set up, complete instructions can be found on their `repo page <https://github.com/photonstorm/phaser#building-phaser>`__.
+
+Projects Using This Library
+===========================
+
+Games built using Phaser are added weekly on their `site <http://phaser.io/news/category/game>`__.
