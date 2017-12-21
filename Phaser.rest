@@ -5,7 +5,7 @@
 Summary
 =======
 
-**Phaser** is a 2D game framework for making HTML5 games for desktop and mobile web browsers. It is very actively developed, as it's one of the most popular HTML5 game framework. It doesn't support reading from a TMX file, but it can load Tilemaps that are exported to json or csv. It supports a lot of tile manipulation funtions, such as swapping tiles, replacing them, and also updating the map in realtime.
+**Phaser** is a 2D game framework for making HTML5 games for desktop and mobile web browsers. It is very actively developed, as it's one of the most popular HTML5 game framework. It doesn't support reading from a TMX file, but it can load tilemaps that are exported to JSON or CSV. It supports a lot of tile manipulation functions, such as swapping tiles, replacing them, and also updating the map in realtime.
 
 It uses a custom build of `Pixi.js <https://github.com/pixijs/pixi.js>`__ for WebGL and Canvas rendering.
 
