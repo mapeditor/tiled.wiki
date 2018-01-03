@@ -21,15 +21,16 @@ The project alone has lots of examples in their `website <https://phaser.io/exam
 Important Notes
 ===============
 
-While loading a Tiled map, you should have exported the map into a json or csv file format. The tileset that is used should be embed in the map itself, it only supports the "Based on Tileset Image" type, therefore use the tileset image file as is. Something worth noting here is that it doesn't support animated textures.
+* While loading a Tiled map, you should have exported the map into a json or csv file format. The tileset that is used should be embed in the map itself, it only supports the "Based on Tileset Image" type, therefore use the tileset image file as is.
+* It doesn't support animated textures, the feature can be added using a `plugin <https://www.npmjs.com/package/phaser-tilemap-plus>`__.
 
-Preparing the map (json or csv) and the tileset (as an image) to be used is done in the preload function, the name of the tileset has to be the same with the one embed in the map, should look like this:
+* Preparing the map (json or csv) and the tileset (as an image) to be used is done in the preload function, the name of the tileset has to be the same with the one embed in the map, should look like this:
 ```
     this.load.tilemap('world', 'assets/map.json', null, Phaser.Tilemap.TILED_JSON);
     this.load.image('tileset', 'assets/tileset.png');
 ```
 
-To actually load the map and put it in the world, first you need to add the map, add its tileset, then create the specified layer according to the layer name in the map, as shown below:
+* To actually load the map and put it in the world, first you need to add the map, add its tileset, then create the specified layer according to the layer name in the map, as shown below:
 ```
     this.map = this.game.add.tilemap('world');
     this.map.addTilesetImage('tileset');
@@ -37,7 +38,9 @@ To actually load the map and put it in the world, first you need to add the map,
     this.layer = this.map.createLayer('World1');
 ```
 
-The size of the loaded map will be the same size in pixels as in the tiled editor, if the map needs resizing to fit the screen, the map scale can be set.
+* The size of the loaded map will be the same size in pixels as in the tiled editor, if the map needs resizing to fit the screen, the map scale can be set using the setScale method.
+
+* When specifying which tiles to collide with, the tile ID starts from 1, so it doesn't really match with the Tiled editor.
 
 Building From Source
 ====================
