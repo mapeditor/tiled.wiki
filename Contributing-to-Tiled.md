@@ -30,7 +30,7 @@ As the last command shows, this not only gives you a local copy of the source co
 
 ### Install Qt and zlib
 
-Get Qt from http://www.qt.io/download-open-source/. The default package ships with Qt Creator, which provides an easy way to compile & run Tiled, as well as being a powerful IDE for making changes to Tiled.
+Get Qt from https://www.qt.io/download-qt-installer. The default package ships with Qt Creator, which provides an easy way to compile & run Tiled, as well as being a powerful IDE for making changes to Tiled.
 
 Tiled also depends on [zlib](http://zlib.net/) for supporting compression. On Debian and Ubuntu, zlib can be installed as follows:
 
