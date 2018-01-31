@@ -13,30 +13,30 @@
 
 ## Making a Mac Release
 
-First, make sure you can compile Tiled. See [[Contributing to Tiled]] for instructions on setting up and building.
+First, make sure you can compile Tiled. You can rely on `brew` for installing both `qt` and `qbs`, after which you do a one-time set up of Qbs:
+
+    qbs setup-toolchains --detect
+    qbs setup-qt /usr/local/opt/qt/bin/qmake qt-brew
+    qbs config profiles.qt-brew.baseProfile xcode-macosx
+    qbs config defaultProfile qt-brew
 
 Open the Terminal, and cd into the base folder of your Tiled checkout.
 
-Run `qmake` to set up the release configuration. The following command will set it up to build in release mode:
+Run `qbs` to build Tiled:
 
-    qmake -r CONFIG+=release
+    qbs install --install-root install release
 
-To include the auto-updater feature based on [Sparkle](https://sparkle-project.org/), add `CONFIG+=sparkle`. This requires the `Sparkle.framework` to be installed in `/Library/Frameworks`.
+To include the auto-updater feature based on [Sparkle](https://sparkle-project.org/), add `projects.Tiled.sparkleEnabled:true`. This requires the `Sparkle.framework` to be installed in `/Library/Frameworks`.
 
-Use make to build it. Just in case, you can use `make clean` to make sure any old build files don't interfere with anything.
+If it builds, you should have a `Tiled.app` in the `install` folder. You should run `macdeployqt` on it to copy the relevant Qt libs and plugins into it. Then open it and make sure it works properly:
 
-    make clean
-    make
+    /usr/local/opt/qt/bin/macdeployqt install/Tiled.app
+    open install/Tiled.app
 
-If it builds, you should have a `Tiled.app` in the bin folder. You should open it and make sure it works properly.
+If everything is running smoothly, the `Tiled.app` can be zipped up for distribution:
 
-    open bin/Tiled.app
-
-If everything is running smoothly, invoke the distribution script from the Terminal with the version number of the release. This bundles Qt within the app (so end users don't need Qt installed to run it), and it makes a .dmg file containing the app and related READMEs and examples.
-
-    ./dist/make-dist-mac.rb
-
-The dmg will be placed in the current folder. Make sure you mount and test it in case the distribution script broke. If it works, the dmg is ready to be distributed.
+    cd install
+    zip -r Tiled-$TILED_VERSION-macos.zip Tiled.app
 
 #### Signing the release
 
