@@ -7,6 +7,7 @@ Since I've reached the second milestone on [Patreon](https://www.patreon.com/bjo
 * Editing multiple tile-layers at the same time ([#282](https://github.com/bjorn/tiled/issues/282)) - *WIP*
 * Showing multiple (adjacent) maps at the same time ([#1669](https://github.com/bjorn/tiled/issues/1669)) - *WIP*
 * Polygon editing improvements ([#1487](https://github.com/bjorn/tiled/issues/1487)) - *WIP*
+* Highlight hovered objects ([#1190](https://github.com/bjorn/tiled/issues/1190))
 * Add placement preview to "Insert Tile" tool ([#537](https://github.com/bjorn/tiled/issues/537))
 
 ### Tiled 1.3
