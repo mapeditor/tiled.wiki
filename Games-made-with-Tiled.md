@@ -55,6 +55,18 @@ Dispersio is a retro-styled action platformer. As you progress through the game,
 * **Steam page:** http://store.steampowered.com/app/563180
 * **Trailer:** https://www.youtube.com/watch?v=Jx254GyFb5I
 
+## Don't Be Patchman
+
+<img src="https://i.imgur.com/kP6ZMaE.gif" width="320" align="right"/>
+
+_Help Patchman rescue the Sheeple from enslavement by the Drone army! A pixel-art action/adventure featuring realtime isometric action._  Tiled is used in **staggered isometric** mode on every level, and **orthogonally** in the level select screen.  Tiled is fantastic, runs well in Linux (our dev env), the creator Bjorn is very responsive.  The game uses many Tiled features creatively, like layers for ai waypoints, search areas, triggers, plus to load submaps (smaller Tiled maps like houses) and combine them all into one big map in a procedural/randomized fashion!
+
+* **Website:** http://www.dontbepatchman.com/
+* **Steam:** http://steam.dontbe.ca/
+* **iOS:** http://ios.dontbe.ca
+* **Android:** http://android.dontbe.ca
+* **License:** Proprietary
+
 ## Epicenter
 
 <img src="images/Epicenter.jpg" width="200" align="right"/>
