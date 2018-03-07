@@ -1,6 +1,27 @@
 This page lists games that are known for using Tiled to edit their maps. If you use Tiled to be more productive in producing maps for your game, feel free to add your game! Of course, some mention of the Tiled map editor on your website would be appreciated.
 
 
+
+## Don't Be Patchman
+
+<img src="https://i.imgur.com/kP6ZMaE.gif" width="320" align="right"/>
+
+_Help Patchman rescue the Sheeple from enslavement by the Drone army! A pixel-art action/adventure featuring realtime isometric action._  Tiled is used in **staggered isometric** mode on every level, and **orthogonally** in the level select screen.  Tiled is fantastic, runs well in Linux (our dev env), the creator Bjorn is very responsive.  The game uses many Tiled features creatively, like layers for ai waypoints, search areas, triggers, plus to load submaps (smaller Tiled maps like houses) and combine them all into one big map in a procedural/randomized fashion!
+
+* **Website:** http://www.dontbepatchman.com/
+* **Steam:** http://steam.dontbe.ca/
+* **iOS:** http://ios.dontbe.ca
+* **Android:** http://android.dontbe.ca
+* **License:** Proprietary
+
+## Swipy Ball-E
+<img src="https://indiezex.files.wordpress.com/2017/06/01.png">
+
+Swipy Ball-E is a casual game for Android. The object of the game is very simple - push the ball into a goal. Swipe in any direction across the screen and the ball will follow your finger. The faster you swipe the farther it goes. Avoid obstacles, collect coins for bonuses and complete a total of 64 levels. All levels are made with Tiled.
+
+* **Play Store:** https://play.google.com/store/apps/details?id=com.zex.balle
+* **Video:** https://youtu.be/f5ufhDWMgqo
+
 ## AchBall
 
 <img src="http://cdn.akamai.steamstatic.com/steam/apps/739180/ss_06d3a5602f316c41db14b49fdaa164b7867b3203.jpg" width="200" align="right"/>
@@ -18,15 +39,6 @@ Tiled is used to create the entire Metroidvania world by using around 20 differe
 * **Website:** http://alwasawakening.com
 * **Steam page:** http://store.steampowered.com/app/549260/
 * **Trailer:** https://youtu.be/ijP4WJjSdLg
-
-## Axiom Verge
-
-<img src="http://cdn.edgecast.steamstatic.com/steam/apps/332200/ss_6fa9f9993bd867660e70f42f4e37f66c1359feb1.600x338.jpg?t=1470599074" width="200" align="right"/>
-Explore and uncover the mystery of a surreal alien world by blasting aliens and glitching your environment in this intense retro side-scrolling action/adventure.
-
-* **Steam page:** http://store.steampowered.com/app/332200/Axiom_Verge/
-* **Trailer:** https://youtu.be/AVX8RjtJ7YQ
-* **License:** Proprietary
 
 ## Bounce On
 
@@ -151,15 +163,6 @@ Legend of Kalevala is an exploration/story game in the style of a 2D platform Me
 * **Website:** www.kongregate.com/games/chainedlupine/legend-of-kalevala
 * **License:** Proprietary
 
-## The Mana World
-
-<img src="images/The_Mana_World_Screenshot.png" width="200" align="right"/>
-The Mana World is a free 2D MMORPG implemented using C++ and SDL. It supports the Tiled map format natively, and loads them using libxml2.
-
-* **Website:** http://themanaworld.org/
-* **Video:** http://youtu.be/uKyOxWY7fJE
-* **License:** GPL
-
 ## MegaMan vs CutMan
 
 <img src="http://www.seanba.com/images/mm-vs-cm-screen.png" width="200" align="right"/>
@@ -208,6 +211,16 @@ Levels are made with Tiled, handled using our own engine that blends layers down
 * **Video:** http://www.youtube.com/watch?feature=player_embedded&v=oY4UYnBEttQ
 * **License:** Proprietary
 
+## Freeeq
+
+<img src="images/screen020.png" width="200" align="right"/>
+A remake of the Amiga game "Skweek" in C++. Support the Tiled map format natively with a small library based on tinyxml.
+
+* **Website:** http://home.gna.org/freeeq/
+* **Video:** http://www.youtube.com/watch?v=7213iF7m0k0
+* **License:** GPL
+
+
 ## Shovel Knight
 
 <img src="http://upload.wikimedia.org/wikipedia/en/c/c8/Shovel_knight_cover.jpg" width="200" align="right"/>
@@ -232,6 +245,7 @@ Tiled is used for player's ship and room layouts as well as storing collisions, 
 * **Video:** https://www.youtube.com/watch?v=9TFpIwvHa7s
 * **License:** Proprietary
 
+
 ## Stendhal
 
 <img src="http://stendhalgame.org/wiki/images/6/65/Fado_fairies.png" width="200" align="right"/>
@@ -241,20 +255,14 @@ Stendhal is a free 2D MMORPG in Java. Supports the Tiled map format natively.
 * **Video:** http://www.youtube.com/watch?v=795oXixve64
 * **License:** GPL
 
-## Swipy Ball-E
-<img src="https://indiezex.files.wordpress.com/2017/06/01.png">
+## The Mana World
 
-Swipy Ball-E is a casual game for Android. The object of the game is very simple - push the ball into a goal. Swipe in any direction across the screen and the ball will follow your finger. The faster you swipe the farther it goes. Avoid obstacles, collect coins for bonuses and complete a total of 64 levels. All levels are made with Tiled.
+<img src="images/The_Mana_World_Screenshot.png" width="200" align="right"/>
+The Mana World is a free 2D MMORPG implemented using C++ and SDL. It supports the Tiled map format natively, and loads them using libxml2.
 
-* **Play Store:** https://play.google.com/store/apps/details?id=com.zex.balle
-* **Video:** https://youtu.be/f5ufhDWMgqo
-
-## Titanium Warfare
-
-![](http://www.wailmouse.com/photoblog/wp-content/uploads/2015/01/device-2015-01-01-121224.png)
-Titanium Warfare is 2D turn-based strategy game. It has 21 army units to battle in four epic campaigns and multiplayer.
-* **Website** http://www.wailmouse.com/?page_id=290
-* **Android** https://play.google.com/store/apps/details?id=com.wailmouse.titaniumwarfare&hl=en
+* **Website:** http://themanaworld.org/
+* **Video:** http://youtu.be/uKyOxWY7fJE
+* **License:** GPL
 
 ## Tunnel Shoot
 
@@ -289,3 +297,10 @@ A game that educates about different types of waste while you can score points f
 
 * **Website:** http://vibrantrecycling.ciangames.com/
 * **License:** Proprietary
+
+## Titanium Warfare
+
+![](http://www.wailmouse.com/photoblog/wp-content/uploads/2015/01/device-2015-01-01-121224.png)
+Titanium Warfare is 2D turn-based strategy game. It has 21 army units to battle in four epic campaigns and multiplayer.
+* **Website** http://www.wailmouse.com/?page_id=290
+* **Android** https://play.google.com/store/apps/details?id=com.wailmouse.titaniumwarfare&hl=en
