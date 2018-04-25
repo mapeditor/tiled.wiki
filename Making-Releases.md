@@ -24,7 +24,7 @@ Open the Terminal, and cd into the base folder of your Tiled checkout.
 
 Run `qbs` to build Tiled:
 
-    qbs install --install-root install release
+    qbs install --install-root install config:release
 
 To include the auto-updater feature based on [Sparkle](https://sparkle-project.org/), add `projects.Tiled.sparkleEnabled:true`. This requires the `Sparkle.framework` to be installed in `/Library/Frameworks`.
 
