@@ -15,6 +15,12 @@ Since I've reached the second milestone on [Patreon](https://www.patreon.com/bjo
 * Project Support ([#1665](https://github.com/bjorn/tiled/issues/1665))
 * Add script API / make it scriptable ([#949](https://github.com/bjorn/tiled/issues/949))
 
+### Tiled Quick
+
+This is the "working title" of a new version of Tiled, which the primary goal of making it available on phones and tablets, though it could also become a nicer version of Tiled for the desktop.
+
+* Mobile / Tablet version of Tiled ([#1971](https://github.com/bjorn/tiled/issues/1971))
+
 ### Some Future Release
 
 * Connecting Objects ([#707](https://github.com/bjorn/tiled/issues/707))
