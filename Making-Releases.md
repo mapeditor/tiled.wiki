@@ -17,7 +17,7 @@ First, make sure you can compile Tiled. You can rely on `brew` for installing bo
 
     qbs setup-toolchains --detect
     qbs setup-qt /usr/local/opt/qt/bin/qmake qt-brew
-    qbs config profiles.qt-brew.baseProfile xcode-macosx
+    qbs config profiles.qt-brew.baseProfile xcode-macosx-x86_64
     qbs config defaultProfile qt-brew
 
 Open the Terminal, and cd into the base folder of your Tiled checkout.
@@ -28,10 +28,12 @@ Run `qbs` to build Tiled:
 
 To include the auto-updater feature based on [Sparkle](https://sparkle-project.org/), add `projects.Tiled.sparkleEnabled:true`. This requires the `Sparkle.framework` to be installed in `/Library/Frameworks`.
 
-If it builds, you should have a `Tiled.app` in the `install` folder. You should run `macdeployqt` on it to copy the relevant Qt libs and plugins into it. Then open it and make sure it works properly:
+If it builds, you should have a `Tiled.app` in the `install` folder. You should run `macdeployqt` on it to copy the relevant Qt libs and plugins into it and apply the `fixup-install-names.rb` script to address remaining library loading issues. Then open it and make sure it works properly:
 
     /usr/local/opt/qt/bin/macdeployqt install/Tiled.app
-    open install/Tiled.app
+    cd install
+    ruby ../dist/macos/fixup-install-names.rb
+    open Tiled.app
 
 If everything is running smoothly, the `Tiled.app` can be zipped up for distribution:
 
