@@ -20,6 +20,8 @@ First, make sure you can compile Tiled. You can rely on `brew` for installing bo
     qbs config profiles.qt-brew.baseProfile xcode-macosx-x86_64
     qbs config defaultProfile qt-brew
 
+*Alternatively, you can install any other version of Qt. For Tiled releases I currently use Qt 5.6 LTS, which avoids potential regressions in more recent versions and ensures that Tiled can still run on macOS 10.7.*
+
 Open the Terminal, and cd into the base folder of your Tiled checkout.
 
 Run `qbs` to build Tiled:
