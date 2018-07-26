@@ -1,5 +1,9 @@
 This page lists games that are known for using Tiled to edit their maps. If you use Tiled to be more productive in producing maps for your game, feel free to add your game! Of course, some mention of the Tiled map editor on your website would be appreciated.
 
+## Games published on itch.io
+
+See the [made with Tiled category](https://itch.io/games/made-with-tiled).
+
 
 ## AchBall
 
