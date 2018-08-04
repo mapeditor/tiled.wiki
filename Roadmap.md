@@ -9,7 +9,7 @@ Since I've reached the second milestone on [Patreon](https://www.patreon.com/bjo
 * Polygon editing improvements ([#1487](https://github.com/bjorn/tiled/issues/1487)) - *WIP*
 * Highlight hovered objects ([#1190](https://github.com/bjorn/tiled/issues/1190)) - *DONE*
 * Add placement preview to "Insert Tile" tool ([#537](https://github.com/bjorn/tiled/issues/537)) - *DONE*
-* Option to embed tilesets or templates on export ([#1850](https://github.com/bjorn/tiled/issues/1850))
+* Option to embed tilesets or templates on export ([#1850](https://github.com/bjorn/tiled/issues/1850)) - *DONE*
 * Integrate the itch.io devlog ([#1898](https://github.com/bjorn/tiled/issues/1898))
 
 ### Tiled 1.3
