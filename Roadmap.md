@@ -16,6 +16,7 @@ Since I've reached the second milestone on [Patreon](https://www.patreon.com/bjo
 
 * Project Support ([#1665](https://github.com/bjorn/tiled/issues/1665))
 * Add script API / make it scriptable ([#949](https://github.com/bjorn/tiled/issues/949))
+* Configurable keyboard shortcuts ([#215](https://github.com/bjorn/tiled/issues/215))
 
 ### Tiled Quick
 
