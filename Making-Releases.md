@@ -2,7 +2,7 @@
 
 #### For any release
 
-* Bump the version number in `tiled.qbs`, `tiled.pri` and `appveyor.yml`
+* Bump the version number in `tiled.qbs`, `tiled.pri`, `appveyor.yml` and `docs/conf.py`
 * Update the `NEWS.md` file with the main changes since the last release
 
 #### For new feature releases
