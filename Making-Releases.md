@@ -97,8 +97,8 @@ On https://update.mapeditor.org/ I'm hosting the AppCast files that Tiled uses t
 
 The manual updates are based on AppCast files generated as part of GitHub pages:
 
-* http://www.mapeditor.org/appcast-win64.xml
-* http://www.mapeditor.org/appcast-win32.xml
-* http://www.mapeditor.org/appcast-osx.xml
+* https://www.mapeditor.org/appcast-win64.xml
+* https://www.mapeditor.org/appcast-win32.xml
+* https://www.mapeditor.org/appcast-osx.xml
 
 The macOS AppCast is extended with the DSA signature described above.
