@@ -40,7 +40,7 @@ If it builds, you should have a `Tiled.app` in the `install` folder. You should 
 If everything is running smoothly, the `Tiled.app` can be zipped up for distribution:
 
     cd install
-    zip -r Tiled-$TILED_VERSION-macos.zip Tiled.app
+    ditto -c -k --sequesterRsrc --keepParent Tiled.app Tiled-$TILED_VERSION-macos.zip
 
 #### Signing the release
 
@@ -48,6 +48,9 @@ For the Sparkle auto-updater to work, the release needs to be signed. The signat
 
     openssl dgst -sha1 -binary tiled-0.16.2.dmg | openssl dgst -dss1 -sign $TILED_PRIVATE_KEY_FILE | openssl enc -base64
 
+Or using the tool shipping with Sparkle:
+
+    Sparkle/bin/sign_update Tiled-$TILED_VERSION-macos.zip <private_key>
 
 ## Making a Windows Release
 
