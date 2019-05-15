@@ -2,13 +2,18 @@ Since I've reached the second milestone on [Patreon](https://www.patreon.com/bjo
 
 *Please vote & comment on issues if you'd like to see them on the roadmap.*
 
-### Tiled 1.3
+### Tiled 1.3 (Q2 2019)
 
-* Project Support ([#1665](https://github.com/bjorn/tiled/issues/1665))
 * Add script API / make it scriptable ([#949](https://github.com/bjorn/tiled/issues/949))
 * Configurable keyboard shortcuts ([#215](https://github.com/bjorn/tiled/issues/215))
+* Render tile collision shapes to the main map ([#799](https://github.com/bjorn/tiled/issues/799))
 
-### Tiled Quick
+### Tiled 1.4 (Q4 2019)
+
+* Project Support ([#1665](https://github.com/bjorn/tiled/issues/1665))
+* Connecting Objects ([#707](https://github.com/bjorn/tiled/issues/707))
+
+### Tiled Quick (2020)
 
 This is the "working title" of a new version of Tiled, which the primary goal of making it available on phones and tablets, though it could also become a nicer version of Tiled for the desktop.
 
@@ -16,7 +21,6 @@ This is the "working title" of a new version of Tiled, which the primary goal of
 
 ### Some Future Release
 
-* Connecting Objects ([#707](https://github.com/bjorn/tiled/issues/707))
 * Tile sheet with different sized tiles ([#1008](https://github.com/bjorn/tiled/issues/1008))
 * Added tools to create and modify bezier objects ([#776](https://github.com/bjorn/tiled/issues/776))
 * Enable custom grid sizes or guidelines ([#368](https://github.com/bjorn/tiled/issues/368))
