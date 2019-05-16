@@ -39,7 +39,6 @@ If it builds, you should have a `Tiled.app` in the `install` folder. You should 
 
 If everything is running smoothly, the `Tiled.app` can be zipped up for distribution:
 
-    cd install
     ditto -c -k --sequesterRsrc --keepParent Tiled.app Tiled-$TILED_VERSION-macos.zip
 
 #### Signing the release
