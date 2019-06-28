@@ -12,10 +12,6 @@ It uses a custom build of `Pixi.js <https://github.com/pixijs/pixi.js>`__ for We
 Examples
 ========
 
-.. image:: https://i.imgur.com/kTiZx4l.png
-    :alt: kTiZx4l
-An example of a Tiled map loaded into the world, check out the project `here <https://github.com/pamtdoh/PhaserTest>`__.
-
 The project alone has lots of examples in their `website <https://phaser.io/examples>`__, there is also a section focusing on `tilemaps <https://phaser.io/examples/v2/category/tilemaps>`__.
 
 Important Notes
