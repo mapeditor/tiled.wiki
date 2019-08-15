@@ -1,3 +1,3 @@
-# Tiled Editor Download link #
+## Quick Links ##
 
-https://thorbjorn.itch.io/tiled
+[Download on itch.io](https://thorbjorn.itch.io/tiled) • [Tiled Manual](https://doc.mapeditor.org) • [Support on Patreon](https://www.patreon.com/bjorn)
