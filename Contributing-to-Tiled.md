@@ -55,6 +55,6 @@ Note that on some systems the `qmake` command is not available (or may default t
 
 ## Contributing to Tiled
 
-The main purpose of this page, as the title indicates, was to get you contributing patches back to Tiled. There used to be a short introduction to git command line here, but I don't think that's very helpful anymore. Please read the following page if you're new to contributing to projects hosted on GitHub:
+The main purpose of this page, as the title indicates, was to get you contributing patches back to Tiled. There used to be a short introduction to git command line here, but I don't think that's very helpful anymore. Please read the following page to learn about opening pull requests on GitHub:
 
-https://guides.github.com/activities/contributing-to-open-source/#contributing
+https://opensource.guide/how-to-contribute/#opening-a-pull-request
