@@ -8,7 +8,7 @@ Installing Git is going to be a bit different depending on your operating system
 
 ### Checking out Tiled
 
-While you can use the Git gui to check out the repository, I'm only going to show you the way of the command line here. The Git repository is located here on [github.com](http://github.com/). You'll find Tiled at [http://github.com/bjorn/tiled](http://github.com/bjorn/tiled).
+While you can use the Git gui to check out the repository, I'm only going to show you the way of the command line here. The Git repository is located here on [github.com](http://github.com/). You'll find Tiled at [https://github.com/bjorn/tiled](https://github.com/bjorn/tiled).
 
 To make a local copy of this repository, use the command advertised there:
 
@@ -41,17 +41,9 @@ On Windows there is no need to install zlib because Tiled can rely on the functi
 
 ### Compile and Run
 
-Once you have everything installed, you should be able to just open `tiled.qbs` in Qt Creator. If Qt Creator did not auto-detect your Qt libraries, set those up in the preferences (under Build & Run -> Qt Versions, and then set up a Kit for it and add this kit in the 'Projects' mode). Then, make sure the run target is set to 'tiled' and not one of the other applications shipping with Tiled. Finally you can press the Run button to have it compile and run the application.
+Once you have everything installed, you should be able to just open `tiled.qbs` in Qt Creator. If Qt Creator did not auto-detect your Qt libraries, set those up in the preferences (see Tools -> Options -> Kits -> Qt Versions, and then set up a Kit for it and select this kit in the 'Projects' mode). You can press the Run button to have it compile and run the application.
 
-If you prefer to stick with the command line, you'll find that you can compile and run Tiled using the following commands:
-
-```sh
-qmake        # Generate the Makefiles
-make         # Compile Tiled
-bin/tiled    # Run Tiled
-```
-
-Note that on some systems the `qmake` command is not available (or may default to Qt 3, which Tiled does not compile against). In that case, use `qmake-qt4`, `qmake-qt5` or whatever else is appropriate for your system.
+If you prefer to stick with the command line, please see [the instructions in the README](https://github.com/bjorn/tiled#compiling).
 
 ## Contributing to Tiled
 
