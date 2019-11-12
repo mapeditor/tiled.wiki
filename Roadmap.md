@@ -4,9 +4,9 @@ Since I've reached the second milestone on [Patreon](https://www.patreon.com/bjo
 
 ### Tiled 1.3 (<s>Q2</s> Q4 2019)
 
-* <s>Add script API / make it scriptable</s> ([#949](https://github.com/bjorn/tiled/issues/949))
-* <s>Configurable keyboard shortcuts</s> ([#215](https://github.com/bjorn/tiled/issues/215))
-* <s>Render tile collision shapes to the main map</s> ([#799](https://github.com/bjorn/tiled/issues/799))
+* Add script API / make it scriptable :heavy_check_mark: ([#949](https://github.com/bjorn/tiled/issues/949))
+* Configurable keyboard shortcuts :heavy_check_mark: ([#215](https://github.com/bjorn/tiled/issues/215))
+* Render tile collision shapes to the main map :heavy_check_mark: ([#799](https://github.com/bjorn/tiled/issues/799))
 
 ### Tiled 1.4 (<s>Q4 2019</s> Q1 2020)
 
