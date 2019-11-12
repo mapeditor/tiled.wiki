@@ -2,13 +2,13 @@ Since I've reached the second milestone on [Patreon](https://www.patreon.com/bjo
 
 *Please vote & comment on issues if you'd like to see them on the roadmap.*
 
-### Tiled 1.3 (Q2 2019)
+### Tiled 1.3 (<s>Q2</s> Q4 2019)
 
-* Add script API / make it scriptable ([#949](https://github.com/bjorn/tiled/issues/949))
-* Configurable keyboard shortcuts ([#215](https://github.com/bjorn/tiled/issues/215))
-* Render tile collision shapes to the main map ([#799](https://github.com/bjorn/tiled/issues/799))
+* <s>Add script API / make it scriptable</s> ([#949](https://github.com/bjorn/tiled/issues/949))
+* <s>Configurable keyboard shortcuts</s> ([#215](https://github.com/bjorn/tiled/issues/215))
+* <s>Render tile collision shapes to the main map</s> ([#799](https://github.com/bjorn/tiled/issues/799))
 
-### Tiled 1.4 (Q4 2019)
+### Tiled 1.4 (<s>Q4 2019</s> Q1 2020)
 
 * Project Support ([#1665](https://github.com/bjorn/tiled/issues/1665))
 * Connecting Objects ([#707](https://github.com/bjorn/tiled/issues/707))
