@@ -11,7 +11,9 @@
 * Update the translation files (by running `make ts` in the `translations` folder)
 * Announce the string freeze to the translators
 
-## Making a Mac Release
+## Making a macOS Release
+
+The process of making a macOS release is entirely automated on [Travis CI](https://travis-ci.org/bjorn/tiled). It is triggered when a tag is pushed. The following steps are required for manual creation of an installer:
 
 First, make sure you can compile Tiled. You can rely on `brew` for installing both `qt` and `qbs`, after which you do a one-time set up of Qbs:
 
@@ -20,15 +22,13 @@ First, make sure you can compile Tiled. You can rely on `brew` for installing bo
     qbs config profiles.qt-brew.baseProfile xcode-macosx-x86_64
     qbs config defaultProfile qt-brew
 
-*Alternatively, you can install any other version of Qt. For Tiled releases I currently use Qt 5.6 LTS, which avoids potential regressions in more recent versions and ensures that Tiled can still run on macOS 10.7.*
+*Alternatively, you can install any other version of Qt. For Tiled releases I currently use Qt 5.12 LTS, which avoids potential regressions in more recent versions and ensures that Tiled can still run on macOS 10.12.*
 
 Open the Terminal, and cd into the base folder of your Tiled checkout.
 
 Run `qbs` to build Tiled:
 
     qbs install --install-root install config:release
-
-To include the auto-updater feature based on [Sparkle](https://sparkle-project.org/), add `projects.Tiled.sparkleEnabled:true`. This requires the `Sparkle.framework` to be installed in `/Library/Frameworks`.
 
 If it builds, you should have a `Tiled.app` in the `install` folder. You should run `macdeployqt` on it to copy the relevant Qt libs and plugins into it and apply the `fixup-install-names.rb` script to address remaining library loading issues. Then open it and make sure it works properly:
 
