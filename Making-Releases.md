@@ -41,16 +41,6 @@ If everything is running smoothly, the `Tiled.app` can be zipped up for distribu
 
     ditto -c -k --sequesterRsrc --keepParent Tiled.app Tiled-$TILED_VERSION-macos.zip
 
-#### Signing the release
-
-For the Sparkle auto-updater to work, the release needs to be signed. The signature should be included in the AppCast file as the `sparkle:dsaSignature` attribute. It is created from the release as follows:
-
-    openssl dgst -sha1 -binary tiled-0.16.2.dmg | openssl dgst -dss1 -sign $TILED_PRIVATE_KEY_FILE | openssl enc -base64
-
-Or using the tool shipping with Sparkle:
-
-    Sparkle/bin/sign_update Tiled-$TILED_VERSION-macos.zip <private_key>
-
 ## Making a Windows Release
 
 The process of making a Windows release is entirely automated on [AppVeyor](https://ci.appveyor.com/project/bjorn/tiled). It is triggered when a tag is pushed. The following steps are required for manual creation of an installer:
