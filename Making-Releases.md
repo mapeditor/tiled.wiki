@@ -90,14 +90,8 @@ butler push --userversion=$TILED_VERSION Tiled-$TILED_VERSION-macos.zip thorbjor
 butler push --userversion=$TILED_VERSION linux-64bit thorbjorn/tiled:linux-64bit
 ```
 
-## Updating the AppCasts
+## Notifying Existing Installs
 
-On https://update.mapeditor.org/ I'm hosting the AppCast files that Tiled uses to check for updates on MacOS and Windows. For snapshot builds these files are updated automatically from their respective CI system, but for releases they need to be updated manually.
+Tiled checks https://www.mapeditor.org/versions.json for new versions. If the checked version is more recent that the installed version, a notification about the new version appears in the status bar.
 
-The manual updates are based on AppCast files generated as part of GitHub pages:
-
-* https://www.mapeditor.org/appcast-win64.xml
-* https://www.mapeditor.org/appcast-win32.xml
-* https://www.mapeditor.org/appcast-osx.xml
-
-The macOS AppCast is extended with the DSA signature described above.
+The `versions.json` file can be [edited on the `gh-pages` branch](https://github.com/bjorn/tiled/blob/gh-pages/versions.json).
