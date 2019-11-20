@@ -64,6 +64,14 @@ The Tiled AppImage is built on Travis CI and uploaded to GitHub releases. You ca
 
 Remember to flag the [Arch Linux package](https://www.archlinux.org/packages/community/x86_64/tiled/) as Out-of-Date.
 
+### snap
+
+Tiled is available as a snap on https://snapcraft.io/tiled. A snap is built automatically for each new commit at https://build.snapcraft.io/user/bjorn/tiled and published to the "edge" channel.
+
+Once the release has been built, promote it to the appropriate channel on https://snapcraft.io/tiled/releases. Or on the command-line as follows:
+
+    snapcraft release tiled <revision> beta,candidate,stable
+
 ## Publishing the release on Itch.io
 
 While snapshot builds are pushed to itch.io automatically, releases are done manually as follows:
