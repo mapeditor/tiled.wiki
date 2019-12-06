@@ -30,10 +30,6 @@ The easiest method is probably by using Qt Linguist, but it's up to you. The mos
 
 ## Things to Keep in Mind
 
-### Don't Translate Shortcut Key Names
-
-Names of keys in shortcuts should not be translated, since the code will no longer recognize them otherwise. They are only translatable strings because in some cases the default shortcut for a certain action may need to be changed, but in most cases the shortcut should be left the same. The key names will be translated dynamically within Qt.
-
 ### Singular Plural Form
 
 When translating the singular plural form, for most languages the `%n` can be left out of the translation entirely. It will always be 1 and including it will generally make the text look a bit silly.
