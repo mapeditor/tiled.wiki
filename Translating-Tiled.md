@@ -16,17 +16,17 @@ Keep in mind that shortcuts should generally not be translated, unless they are 
 
 ## Updating a Translation
 
-When the string freeze for the next release starts, I update the translation files in the repository and the source file on Transifex. I then send an e-mail to all current translators to notify them about the freeze.
+When the string freeze for the next release starts, I update the translation files in the repository, which also makes them available for translation on Weblate. I then send an e-mail to all current translators to notify them about the freeze.
 
 The translation files can be found here:
 
 https://github.com/bjorn/tiled/tree/master/translations
 
-Making updates on Weblate is also an option:
+Updates can also be made on Weblate:
 
 https://hosted.weblate.org/projects/tiled/translations/
 
-The easiest method is probably by using Qt Linguist, but it's up to you. The most convenient way for me to receive a translation update is by pull request. Alternatively, translations can be sent back to me by mail or by updating/uploading on weblate.org (and notifying me when to pull it from there).
+I'd recommend doing the translations using Qt Linguist, but it's up to you. The most convenient way for me to receive a translation update is by pull request. Alternatively, translations can be sent back to me by mail or by updating/uploading on weblate.org (and notifying me when to pull it from there).
 
 ## Things to Keep in Mind
 
