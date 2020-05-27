@@ -10,9 +10,7 @@ If you've got Qt installed then you can:
 Alternatively, the translation can be made on Weblate:
 
 * Go to https://hosted.weblate.org/projects/tiled/translations/
-* Start a new translation using the box on the right
-
-Keep in mind that shortcuts should generally not be translated, unless they are commonly different in your language. But even then, don't translate the names of the keys.
+* Start a new translation using the button at the bottom
 
 ## Updating a Translation
 
