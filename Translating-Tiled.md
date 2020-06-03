@@ -31,3 +31,36 @@ I'd recommend doing the translations using Qt Linguist, but it's up to you. The 
 ### Singular Plural Form
 
 When translating the singular plural form, for most languages the `%n` can be left out of the translation entirely. It will always be 1 and including it will generally make the text look a bit silly.
+
+## Current Translations
+
+| Language              | Code    | State         |
+|-----------------------|---------|---------------|
+| Arabic (Algeria)      | ar_DZ   |               |
+| Bulgarian             | bg      |               |
+| Chinese (Simplified)  | zh_Hans |               |
+| Chinese (Traditional) | zh_Hant |               |
+| Czech                 | cs      |               |
+| Dutch                 | nl      |               |
+| English               | en      |               |
+| Finnish               | fi      |               |
+| French                | fr      |               |
+| German                | de      |               |
+| Hebrew                | he      |               |
+| Hindi                 | hi      |               |
+| Hungarian             | hu      |               |
+| Italian               | it      |               |
+| Japanese              | ja      |               |
+| Korean                | ko      |               |
+| Latvian               | lv      |               |
+| Marathi               | mr      |               |
+| Norwegian Bokmål      | nb_NO   |               |
+| Polish                | pl      |               |
+| Portuguese            | pt      |               |
+| Portuguese (Portugal) | pt_PT   |               |
+| Russian               | ru      |               |
+| Spanish               | es      |               |
+| Swedish               | sv      |               |
+| Thai                  | th      |               |
+| Turkish               | tr      |               |
+| Ukrainian             | uk      |               |
