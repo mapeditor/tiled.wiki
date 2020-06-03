@@ -34,33 +34,34 @@ When translating the singular plural form, for most languages the `%n` can be le
 
 ## Current Translations
 
-| Language              | Code    | State         |
-|-----------------------|---------|---------------|
-| Arabic (Algeria)      | ar_DZ   |               |
-| Bulgarian             | bg      |               |
-| Chinese (Simplified)  | zh_Hans |               |
-| Chinese (Traditional) | zh_Hant |               |
-| Czech                 | cs      |               |
-| Dutch                 | nl      |               |
-| English               | en      |               |
-| Finnish               | fi      |               |
-| French                | fr      |               |
-| German                | de      |               |
-| Hebrew                | he      |               |
-| Hindi                 | hi      |               |
-| Hungarian             | hu      |               |
-| Italian               | it      |               |
-| Japanese              | ja      |               |
-| Korean                | ko      |               |
-| Latvian               | lv      |               |
-| Marathi               | mr      |               |
-| Norwegian Bokmål      | nb_NO   |               |
-| Polish                | pl      |               |
-| Portuguese            | pt      |               |
-| Portuguese (Portugal) | pt_PT   |               |
-| Russian               | ru      |               |
-| Spanish               | es      |               |
-| Swedish               | sv      |               |
-| Thai                  | th      |               |
-| Turkish               | tr      |               |
-| Ukrainian             | uk      |               |
+
+| Language              | Code    | State         | Translator(s)  |
+|-----------------------|---------|---------------|----------------|
+| Arabic (Algeria)      | ar_DZ   | 0.12          | loursbourg     |
+| Bulgarian             | bg      | 1.3           | Lyubomir Vasilev |
+| Chinese (Simplified)  | zh_CN   | 1.3           | HonestQiao |
+| Chinese (Traditional) | zh_TW   | 0.17 (74%)    | Bilge Theall |
+| Czech                 | cs      | 1.3           | Petr Viktorin  |
+| Dutch                 | nl      | 1.2           | Thorbjørn Lindeijer |
+| English               | en      | -             | - |
+| Finnish               | fi      | 1.3           | Tuomas Lähteenmäki |
+| French                | fr      | 1.2           | Rhenaud Dubois |
+| German                | de      | 1.2           | Erik Schilling               |
+| Hebrew                | he      | 0.18          | tomerdaniel, Sibiot |
+| Hindi                 | hi      | _Disabled_    | Prachi Joshi |
+| Hungarian             | hu      | 1.1           | Balázs Úr |
+| Italian               | it      | 1.0           | Marco Fras (Omnomnobot) |
+| Japanese              | ja      | 0.18          | monolifed |
+| Korean                | ko      | 1.0           | 송태섭 |
+| Latvian               | lv      | _Disabled_    | Ansis Māliņš |
+| Marathi               | mr      | _Disabled_    | Prachi Joshi |
+| Norwegian Bokmål      | nb      | 1.3 (43%)     | Allan Nordhøy |
+| Polish                | pl      | 1.1           | UnknownSkyrimPasserby |
+| Portuguese            | pt      | 1.0           | CaptainCrumble |
+| Portuguese (Portugal) | pt_PT   | 1.3           | João Lopes |
+| Russian               | ru      | 1.2           | Tripolis777 (Weblate), Rafael Osipov (GitHub) |
+| Spanish               | es      | 1.1           | Mauricio Muñoz Lucero (email) |
+| Swedish               | sv      | 1.3 (42%)     | Mattias Münster |
+| Thai                  | th      | _Disabled_    | Thanachart Monpassorn |
+| Turkish               | tr      | 1.2           | monolifed |
+| Ukrainian             | uk      | 1.2           | Olexandr Nesterenko |
