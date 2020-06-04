@@ -44,16 +44,16 @@ Before updating a translation, please make sure you're not causing conflicts or 
 | Chinese (Traditional) | `zh_TW` | 0.17 (74%)    | Bilge Theall |
 | Czech                 | `cs`    | 1.3           | Petr Viktorin  |
 | Dutch                 | `nl`    | 1.2           | Thorbjørn Lindeijer |
-| English               | `en`    | -             | - |
+| English               | `en`    | _Source_      | _n/a_ |
 | Finnish               | `fi`    | 1.3           | Tuomas Lähteenmäki |
 | French                | `fr`    | 1.2           | Yohann Ferreira, Rhenaud Dubois |
 | German                | `de`    | 1.2           | Erik Schilling               |
 | Hebrew                | `he`    | 0.18          | Tomer Daniel, Sibiot |
 | Hindi                 | `hi`    | _Disabled_    | Prachi Joshi |
 | Hungarian             | `hu`    | 1.1           | Balázs Úr |
-| Italian               | `it`    | 1.0           | <s>Marco Fras</s> |
+| Italian               | `it`    | 1.0           | - |
 | Japanese              | `ja`    | 0.18          | Hiroki Utsunomiya (email), monolifed (Weblate) |
-| Korean                | `ko`    | 1.0           | 송태섭 |
+| Korean                | `ko`    | 1.0           | - |
 | Latvian               | `lv`    | _Disabled_    | Ansis Māliņš |
 | Marathi               | `mr`    | _Disabled_    | Prachi Joshi |
 | Norwegian Bokmål      | `nb`    | 1.3 (43%)     | Allan Nordhøy |
