@@ -39,14 +39,14 @@ Before updating a translation, please make sure you're not causing conflicts or 
 | Language              | Code    | State         | Translator(s)  |
 |-----------------------|---------|---------------|----------------|
 | Arabic (Algeria)      | `ar_DZ` | 0.12          | loursbourg     |
-| Bulgarian             | `bg`    | 1.3           | Lyubomir Vasilev |
-| Chinese (Simplified)  | `zh_CN` | 1.3           | HonestQiao |
+| Bulgarian             | `bg`    | 1.4           | Lyubomir Vasilev (@lyubomirv) |
+| Chinese (Simplified)  | `zh_CN` | 1.4           | HonestQiao (@theall) |
 | Chinese (Traditional) | `zh_TW` | 0.17 (74%)    | Bilge Theall |
 | Czech                 | `cs`    | 1.3           | Petr Viktorin  |
 | Dutch                 | `nl`    | 1.2           | Thorbjørn Lindeijer |
 | English               | `en`    | _Source_      | _n/a_ |
-| Finnish               | `fi`    | 1.3           | Tuomas Lähteenmäki |
-| French                | `fr`    | 1.2           | Yohann Ferreira, Rhenaud Dubois |
+| Finnish               | `fi`    | 1.4           | Tuomas Lähteenmäki (@lahtis) |
+| French                | `fr`    | 1.4           | Rhenaud Dubois (@RhenaudTheLukark) |
 | German                | `de`    | 1.2           | Erik Schilling               |
 | Hebrew                | `he`    | 0.18          | Tomer Daniel, Sibiot |
 | Hindi                 | `hi`    | _Disabled_    | Prachi Joshi |
@@ -56,13 +56,13 @@ Before updating a translation, please make sure you're not causing conflicts or 
 | Korean                | `ko`    | 1.0           | - |
 | Latvian               | `lv`    | _Disabled_    | Ansis Māliņš |
 | Marathi               | `mr`    | _Disabled_    | Prachi Joshi |
-| Norwegian Bokmål      | `nb`    | 1.3 (43%)     | Allan Nordhøy |
+| Norwegian Bokmål      | `nb`    | 1.4 (50%)     | Allan Nordhøy (@comradekingu) |
 | Polish                | `pl`    | 1.1           | UnknownSkyrimPasserby |
 | Portuguese            | `pt`    | 1.0           | Laete Meireles (email), CaptainCrumble (Weblate) |
-| Portuguese (Portugal) | `pt_PT` | 1.3           | João Lopes |
+| Portuguese (Portugal) | `pt_PT` | 1.4           | Caldas Lopes (@linux-man) |
 | Russian               | `ru`    | 1.2           | Igor (Weblate), Tripolis777 (Weblate), Rafael Osipov (GitHub) |
 | Spanish               | `es`    | 1.1           | Mauricio Muñoz Lucero (email) |
-| Swedish               | `sv`    | 1.3 (42%)     | Mattias Münster |
+| Swedish               | `sv`    | 1.4 (43%)     | Mattias Münster (@mattiasmun) |
 | Thai                  | `th`    | _Disabled_    | Thanachart Monpassorn |
-| Turkish               | `tr`    | 1.2           | monolifed |
-| Ukrainian             | `uk`    | 1.2           | Olexandr Nesterenko |
+| Turkish               | `tr`    | 1.4           | @monolifed |
+| Ukrainian             | `uk`    | 1.4 (67%)     | Olexandr Nesterenko (@burunduk) |
