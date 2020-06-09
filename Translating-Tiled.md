@@ -40,8 +40,8 @@ Before updating a translation, please make sure you're not causing conflicts or 
 |-----------------------|---------|---------------|----------------|
 | Arabic (Algeria)      | `ar_DZ` | 0.12          | loursbourg     |
 | Bulgarian             | `bg`    | 1.4           | Lyubomir Vasilev (@lyubomirv) |
-| Chinese (Simplified)  | `zh_CN` | 1.4           | HonestQiao (@theall) |
-| Chinese (Traditional) | `zh_TW` | 0.17 (74%)    | Bilge Theall |
+| Chinese (Simplified)  | `zh_CN` | 1.4           | Bilge Theall (@theall) |
+| Chinese (Traditional) | `zh_TW` | 0.17 (74%)    | Bilge Theall (@theall) |
 | Czech                 | `cs`    | 1.4           | Petr Viktorin (@encukou) |
 | Dutch                 | `nl`    | 1.2           | Thorbjørn Lindeijer |
 | English               | `en`    | _Source_      | _n/a_ |
