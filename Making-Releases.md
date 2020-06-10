@@ -52,7 +52,7 @@ The process of making a Windows release is entirely automated on [AppVeyor](http
 
 If the build succeeds, you should find a `tiled-...-winXX.msi` file in the build directory.
 
-Make sure to update the [Chocolatey package](https://chocolatey.org/packages/tiled) as well.
+Make sure to update the [Chocolatey](https://chocolatey.org/packages/tiled) and the [WinGet](https://github.com/microsoft/winget-pkgs/tree/master/manifests/Tiled/Tiled) packages as well.
 
 ## Making a Linux Release
 
