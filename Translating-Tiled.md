@@ -45,7 +45,7 @@ Before updating a translation, please make sure you're not causing conflicts or 
 | Czech                 | `cs`    | 1.4           | Petr Viktorin (@encukou) |
 | Dutch                 | `nl`    | 1.2           | Thorbjørn Lindeijer |
 | English               | `en`    | _Source_      | _n/a_ |
-| Finnish               | `fi`    | 1.4           | Tuomas Lähteenmäki (@lahtis) |
+| Finnish               | `fi`    | 1.4           | Tuomas Lähteenmäki (@lahtis), odamite |
 | French                | `fr`    | 1.4           | Rhenaud Dubois (@RhenaudTheLukark) |
 | German                | `de`    | 1.2           | Erik Schilling               |
 | Hebrew                | `he`    | 0.18          | Tomer Daniel, Sibiot |
