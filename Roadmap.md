@@ -8,10 +8,14 @@ Since I've reached the second milestone on [Patreon](https://www.patreon.com/bjo
 * Configurable keyboard shortcuts :heavy_check_mark: ([#215](https://github.com/bjorn/tiled/issues/215))
 * Render tile collision shapes to the main map :heavy_check_mark: ([#799](https://github.com/bjorn/tiled/issues/799))
 
-### Tiled 1.4 (<s>Q4 2019</s> Q1 2020)
+### Tiled 1.4 (<s>Q4 2019</s> <s>Q1 2020</s> Q2 2020)
 
-* Project Support ([#1665](https://github.com/bjorn/tiled/issues/1665))
-* Connecting Objects ([#707](https://github.com/bjorn/tiled/issues/707))
+* Project Support :heavy_check_mark: ([#1665](https://github.com/bjorn/tiled/issues/1665))
+* Connecting Objects :heavy_check_mark: ([#707](https://github.com/bjorn/tiled/issues/707))
+
+### Tiled 1.5 (2020)
+
+Currently being planned on the [Tiled 1.5 milestone](https://github.com/bjorn/tiled/milestone/18).
 
 ### Tiled Quick (2020)
 
