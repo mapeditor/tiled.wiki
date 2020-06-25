@@ -8,7 +8,7 @@
 #### For new feature releases
 
 * Make sure copyright year in About Dialog is up-to-date
-* Update the translation files (by running `make ts` in the `translations` folder)
+* Update the translation files (by running `dist/update-translations.sh` from the root folder)
 * Announce the string freeze to the translators
 
 ## Making a macOS Release
