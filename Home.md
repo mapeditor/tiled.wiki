@@ -8,7 +8,7 @@ Welcome to the Tiled wiki! This wiki supplements the [Tiled Documentation](http:
 ## External articles
 
 * [Tiled starters tutorial by Pokefans.net](http://fanart.pokefans.net/tutorials/mapping/tiled) (German)
-* [Introduction to Tiled Map Editor: A Great, Platform-Agnostic Tool for Making Level Maps] (http://gamedev.tutsplus.com/tutorials/level-design/introduction-to-tiled-map-editor/)
+* [Introduction to Tiled Map Editor: A Great, Platform-Agnostic Tool for Making Level Maps](http://gamedev.tutsplus.com/tutorials/level-design/introduction-to-tiled-map-editor/)
 
 ## Related tools
 
