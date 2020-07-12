@@ -25,7 +25,7 @@ As the last command shows, this not only gives you a local copy of the source co
 ### Install a C++ compiler
 
 * On Linux, make sure `g++` is installed.
-* On Windows, I'd recommend getting the Qt package that includes MinGW (available since Qt 5.0.1).
+* On Windows, I'd recommend getting the Qt package that includes MinGW.
 * On MacOS X, I believe you need to install Xcode.
 
 ### Install Qt and zlib
