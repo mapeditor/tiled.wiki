@@ -34,35 +34,42 @@ When translating the singular plural form, for most languages the `%n` can be le
 
 ## Current Translations
 
-Before updating a translation, please make sure you're not causing conflicts or duplicating effort. The following table lists the last translator for a given language and the Tiled version for which the translation was last updated.
+Here's the status of the translations on Weblate:
 
-| Language              | Code    | State         | Translator(s)  |
-|-----------------------|---------|---------------|----------------|
-| Arabic (Algeria)      | `ar_DZ` | 0.12          | loursbourg     |
-| Bulgarian             | `bg`    | 1.4           | Lyubomir Vasilev (@lyubomirv) |
-| Chinese (Simplified)  | `zh_CN` | 1.4           | Bilge Theall (@theall) |
-| Chinese (Traditional) | `zh_TW` | 0.17 (74%)    | Bilge Theall (@theall) |
-| Czech                 | `cs`    | 1.4           | Petr Viktorin (@encukou) |
-| Dutch                 | `nl`    | 1.2           | Thorbjørn Lindeijer |
-| English               | `en`    | _Source_      | _n/a_ |
-| Finnish               | `fi`    | 1.4           | Tuomas Lähteenmäki (@lahtis), odamite |
-| French                | `fr`    | 1.4           | Rhenaud Dubois (@RhenaudTheLukark) |
-| German                | `de`    | 1.2           | Erik Schilling               |
-| Hebrew                | `he`    | 0.18          | Tomer Daniel, Sibiot |
-| Hindi                 | `hi`    | _Disabled_    | Prachi Joshi |
-| Hungarian             | `hu`    | 1.1           | Balázs Úr |
-| Italian               | `it`    | 1.0           | - |
-| Japanese              | `ja`    | 0.18          | Hiroki Utsunomiya (email), monolifed (Weblate) |
-| Korean                | `ko`    | 1.0           | - |
-| Latvian               | `lv`    | _Disabled_    | Ansis Māliņš |
-| Marathi               | `mr`    | _Disabled_    | Prachi Joshi |
-| Norwegian Bokmål      | `nb`    | 1.4 (50%)     | Allan Nordhøy (@comradekingu) |
-| Polish                | `pl`    | 1.1           | UnknownSkyrimPasserby |
-| Portuguese            | `pt`    | 1.0           | Laete Meireles (email), CaptainCrumble (Weblate) |
-| Portuguese (Portugal) | `pt_PT` | 1.4           | Caldas Lopes (@linux-man) |
-| Russian               | `ru`    | 1.2           | Igor (Weblate), Tripolis777 (Weblate), Rafael Osipov (GitHub) |
-| Spanish               | `es`    | 1.1           | Mauricio Muñoz Lucero (email) |
-| Swedish               | `sv`    | 1.4 (43%)     | Mattias Münster (@mattiasmun) |
-| Thai                  | `th`    | _Disabled_    | Thanachart Monpassorn |
-| Turkish               | `tr`    | 1.4           | @monolifed |
-| Ukrainian             | `uk`    | 1.4 (67%)     | Olexandr Nesterenko (@burunduk) |
+<a href="https://hosted.weblate.org/projects/tiled/translations/">
+<img src="https://hosted.weblate.org/widgets/tiled/-/translations/multi-auto.svg" alt="Translation status" />
+</a>
+
+Before updating a translation, please make sure you're not causing conflicts or duplicating effort. Some translations have a current owner, who will get notified each time there is a String Freeze. Please get in touch if you want to become an owner (or when you no longer wish to be one). The current (but outdated) list of translators is below:
+
+| Language              | Code    | Translator(s)  |
+|-----------------------|---------|----------------|
+| Arabic (Algeria)      | `ar_DZ` | loursbourg     |
+| Bulgarian             | `bg`    | Lyubomir Vasilev (@lyubomirv) |
+| Chinese (Simplified)  | `zh_CN` | Bilge Theall (@theall) |
+| Chinese (Traditional) | `zh_TW` | Bilge Theall (@theall) |
+| Czech                 | `cs`    | Petr Viktorin (@encukou) |
+| Dutch                 | `nl`    | Thorbjørn Lindeijer |
+| English               | `en`    | _n/a_ |
+| Finnish               | `fi`    | Tuomas Lähteenmäki (@lahtis), odamite |
+| French                | `fr`    | Rhenaud Dubois (@RhenaudTheLukark) |
+| German                | `de`    | Erik Schilling               |
+| Hebrew                | `he`    | Tomer Daniel, Sibiot |
+| Hindi                 | `hi`    | Prachi Joshi |
+| Hungarian             | `hu`    | Balázs Úr |
+| Italian               | `it`    | - |
+| Japanese              | `ja`    | Hiroki Utsunomiya (email), monolifed (Weblate) |
+| Korean                | `ko`    | - |
+| Latvian               | `lv`    | Ansis Māliņš |
+| Marathi               | `mr`    | Prachi Joshi |
+| Norwegian Bokmål      | `nb`    | Allan Nordhøy (@comradekingu) |
+| Polish                | `pl`    | UnknownSkyrimPasserby |
+| Portuguese            | `pt`    | Laete Meireles (email), CaptainCrumble (Weblate) |
+| Portuguese (Portugal) | `pt_PT` | Caldas Lopes (@linux-man) |
+| Russian               | `ru`    | Igor (Weblate), Tripolis777 (Weblate), Rafael Osipov (GitHub) |
+| Spanish               | `es`    | Mauricio Muñoz Lucero (email) |
+| Swedish               | `sv`    | Mattias Münster (@mattiasmun) |
+| Thai                  | `th`    | Thanachart Monpassorn |
+| Turkish               | `tr`    | @monolifed |
+| Ukrainian             | `uk`    | Olexandr Nesterenko (@burunduk) |
+
