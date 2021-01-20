@@ -59,6 +59,14 @@ Dispersio is a retro-styled action platformer. As you progress through the game,
 * **Steam page:** http://store.steampowered.com/app/563180
 * **Trailer:** https://www.youtube.com/watch?v=Jx254GyFb5I
 
+## Dispersio 2
+
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1489850/ss_b974caf6d6f624fad14f707463a1af5cdb6e179d.600x338.jpg" width="200" align="right"/>
+Dispersio 2 is a retro-styled metroidvania. As you progress through the game, you will gain new abilities, such as dashing, wall-jumping and more. There's even a hard mode for hardcore players. Can you beat the game with only 1 HP? 
+
+* **Steam page:** https://store.steampowered.com/app/1489850
+* **Trailer:** https://www.youtube.com/watch?v=iLgFlBSh7y0
+
 ## Don't Be Patchman
 
 <img src="https://i.imgur.com/kP6ZMaE.gif" width="320" align="right"/>
