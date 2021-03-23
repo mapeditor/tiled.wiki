@@ -78,12 +78,15 @@ While snapshot builds are pushed to itch.io automatically, releases are done man
 
 ```
 mkdir windows-64bit
+mkdir windows-32bit
 mkdir linux-64bit
 
 mv Tiled-$TILED_VERSION-win64.msi windows-64bit
+mv Tiled-$TILED_VERSION-win32.msi windows-32bit
 mv Tiled-$TILED_VERSION-x86_64.AppImage linux-64bit
 
 butler push --userversion=$TILED_VERSION windows-64bit thorbjorn/tiled:windows-64bit
+butler push --userversion=$TILED_VERSION windows-32bit thorbjorn/tiled:windows-32bit
 butler push --userversion=$TILED_VERSION Tiled-$TILED_VERSION-macos.zip thorbjorn/tiled:macos
 butler push --userversion=$TILED_VERSION linux-64bit thorbjorn/tiled:linux-64bit
 ```
