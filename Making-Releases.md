@@ -45,7 +45,7 @@ If everything is running smoothly, the `Tiled.app` can be zipped up for distribu
 
 The process of making a Windows release is entirely automated on [AppVeyor](https://ci.appveyor.com/project/bjorn/tiled). It is triggered when a tag is pushed. The following steps are required for manual creation of an installer:
 
-* Install Qt. Releases can be made based on either MinGW 4.9 (32-bit) or Visual Studio 2013 (32-bit or 64-bit).
+* Install Qt. Releases can be made based on either MinGW 8.1 (32-bit or 64-bit) or Visual Studio 2013 (32-bit or 64-bit).
 * Install the [WiX toolset](http://wixtoolset.org/).
 * Set either the `TILED_SNAPSHOT` or `TILED_RELEASE` environment variable to `true`.
 * Build Tiled using Qbs (`tiled.qbs`), with the property `projects.Tiled.windowsInstaller:true` to enable building of the installer (when building from Qt Creator, put this in the Properties field in the Qbs build step).
