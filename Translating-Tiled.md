@@ -48,7 +48,7 @@ Before updating a translation, please make sure you're not causing conflicts or 
 | Bulgarian             | `bg`    | Lyubomir Vasilev (@lyubomirv) |
 | Chinese (Simplified)  | `zh_CN` | Bilge Theall (@theall) |
 | Chinese (Traditional) | `zh_TW` | Bilge Theall (@theall) |
-| Czech                 | `cs`    | Petr Viktorin (@encukou) |
+| Czech                 | `cs`    | Petr Viktorin (@encukou, [encukou@gmail.com](mailto:encukou@gmail.com)) |
 | Dutch                 | `nl`    | Thorbjørn Lindeijer |
 | English               | `en`    | _n/a_ |
 | Finnish               | `fi`    | Tuomas Lähteenmäki (@lahtis), odamite |
