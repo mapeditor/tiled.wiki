@@ -37,9 +37,20 @@ If it builds, you should have a `Tiled.app` in the `install` folder. You should 
     ruby ../dist/macos/fixup-install-names.rb
     open Tiled.app
 
-If everything is running smoothly, the `Tiled.app` can be zipped up for distribution:
+### Code Signing, Notarization and Stapling
+
+    codesign --deep --force --verify --verbose --sign "<your_developer_ID>" --options runtime Tiled.app
+
+After signing, the `Tiled.app` can be zipped up and submitted for notarization:
 
     ditto -c -k --sequesterRsrc --keepParent Tiled.app Tiled-$TILED_VERSION-macos.zip
+    xcrun altool -type osx --notarize-app --primary-bundle-id "org.mapeditor.Tiled" --username "<developer_email>" --password "<app_password>" --file Tiled-$TILED_VERSION-macos.zip
+
+If the notarization was successful, we can staple the app:
+
+    xcrun stapler staple -v Tiled.app
+
+Now we can zip up the app again for distribution!
 
 ## Making a Windows Release
 
