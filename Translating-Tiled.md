@@ -24,7 +24,7 @@ Updates can also be made on Weblate:
 
 https://hosted.weblate.org/projects/tiled/translations/
 
-I'd recommend doing the translations using Qt Linguist, but it's up to you. The most convenient way for me to receive a translation update is by pull request. Alternatively, translations can be sent back to me by mail or by updating/uploading on weblate.org (and notifying me when to pull it from there).
+I'd recommend doing the translations using Qt Linguist, but it's up to you. The most convenient way for me to receive a translation update is by pull request or by submitting at Weblate. Alternatively, translations can be sent back to me by mail.
 
 ## Things to Keep in Mind
 
