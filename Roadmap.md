@@ -2,15 +2,11 @@ Since I've reached the second milestone on [Patreon](https://www.patreon.com/bjo
 
 *Please vote & comment on issues if you'd like to see them on the roadmap.*
 
-### Tiled 1.5 (Q4 2020)
+### Custom Property Enhancements (Q4 2021)
 
-Currently being planned on the [Tiled 1.5 milestone](https://github.com/bjorn/tiled/milestone/18).
+Currently being planned on [this milestone](https://github.com/bjorn/tiled/milestone/19), some of these are expected to go into the Tiled 1.8 release.
 
-### Tiled 1.6 (Q1 2021)
-
-Currently being planned on the [Tiled 1.6 milestone](https://github.com/bjorn/tiled/milestone/19).
-
-### Tiled Quick (2021)
+### Tiled Quick (2022)
 
 This is the "working title" of a new version of Tiled, which the primary goal of making it available on phones and tablets, though it could also become a nicer version of Tiled for the desktop.
 
