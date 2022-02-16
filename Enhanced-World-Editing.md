@@ -24,4 +24,4 @@ If no world is set up, this currently disables the "World Tool" entirely. Instea
 
 ### Shared Map View
 
-Currently, switching between different maps in the same world is implemented by opening the other map and synchronizing the position and scale of the view. The experience would be a lot better if only the "active" map in the current view would change, and in addition this would avoid opening a new tab for every selected map.
+Currently, switching between different maps in the same world is implemented by opening the other map and synchronizing the position and scale of the view. The experience would be a lot better if only the "active" map in the current view would change, since this could be much faster and in addition it would avoid opening a new tab for every selected map.
