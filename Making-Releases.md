@@ -2,8 +2,8 @@
 
 #### For any release
 
-* Bump the version number in `tiled.qbs`, `tiled.pri`, `appveyor.yml` and `docs/conf.py`
-* Update the `NEWS.md` file with the main changes since the last release
+* Bump the version number in `tiled.qbs`, `tiled.pri`, `appveyor.yml`, `docs/conf.py` and `org.mapeditor.Tiled.appdata.xml`
+* Update the `NEWS.md` and `org.mapeditor.Tiled.appdata.xml` files with the main changes since the last release
 
 #### For new feature releases
 
@@ -13,7 +13,7 @@
 
 ## Making a macOS Release
 
-The process of making a macOS release is entirely automated on [Travis CI](https://travis-ci.org/bjorn/tiled). It is triggered when a tag is pushed. The following steps are required for manual creation of an installer:
+The process of making a macOS release is entirely automated on GitHub Actions. It is triggered on every push, and automatically uploaded to a new release when a tag is pushed. The following steps are required for manual creation of an installer:
 
 First, make sure you can compile Tiled. You can rely on `brew` for installing both `qt` and `qbs`, after which you do a one-time set up of Qbs:
 
@@ -22,9 +22,9 @@ First, make sure you can compile Tiled. You can rely on `brew` for installing bo
     qbs config profiles.qt-brew.baseProfile xcode-macosx-x86_64
     qbs config defaultProfile qt-brew
 
-*Alternatively, you can install any other version of Qt. For Tiled releases I currently use Qt 5.12 LTS, which avoids potential regressions in more recent versions and ensures that Tiled can still run on macOS 10.12.*
+*Alternatively, you can install any other version of Qt. For Tiled releases I currently use Qt 5.15 LTS, which ensures that Tiled can run on macOS 10.13+.*
 
-Open the Terminal, and cd into the base folder of your Tiled checkout.
+Open the Terminal, and `cd` into the base folder of your Tiled checkout.
 
 Run `qbs` to build Tiled:
 
@@ -39,14 +39,16 @@ If it builds, you should have a `Tiled.app` in the `install` folder. You should 
 
 ### Code Signing, Notarization and Stapling
 
+The following steps are automated as part of the GitHub Actions workflow as well.
+
     codesign --deep --force --verify --verbose --sign "<your_developer_ID>" --options runtime Tiled.app
 
-After signing, the `Tiled.app` can be zipped up and submitted for notarization:
+After signing, the `Tiled.app` is zipped up and submitted for notarization:
 
     ditto -c -k --sequesterRsrc --keepParent Tiled.app Tiled-$TILED_VERSION-macos.zip
     xcrun altool -type osx --notarize-app --primary-bundle-id "org.mapeditor.Tiled" --username "<developer_email>" --password "<app_password>" --file Tiled-$TILED_VERSION-macos.zip
 
-If the notarization was successful, we can staple the app:
+If the notarization was successful, the app can be stapled:
 
     xcrun stapler staple -v Tiled.app
 
@@ -63,13 +65,16 @@ The process of making a Windows release is entirely automated on [AppVeyor](http
 
 If the build succeeds, you should find a `tiled-...-winXX.msi` file in the build directory.
 
-Make sure to update the [Chocolatey](https://chocolatey.org/packages/tiled) and the [WinGet](https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tiled/Tiled) packages as well.
+Other packages to update:
+
+* The [Chocolatey package](https://chocolatey.org/packages/tiled), at https://github.com/mapeditor/chocolatey-tiled
+* The [WinGet package](https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tiled/Tiled) (might be taken care of by an automated system already)
 
 ## Making a Linux Release
 
-Since Linux is very fragmented, I'm relying on others to package Tiled for various distributions. I'm personally releasing an [AppImage](http://appimage.org/) on GitHub and [itch.io](https://thorbjorn.itch.io/tiled), which should run on most Linux systems.
+Tiled is being packaged by others for various distributions. In addition, we are releasing an [AppImage](http://appimage.org/) on GitHub and [itch.io](https://thorbjorn.itch.io/tiled), as well as maintaining a [snap](https://snapcraft.io/tiled) and a [Flatpak](https://flathub.org/apps/details/org.mapeditor.Tiled) package, which covers most Linux systems.
 
-The Tiled AppImage is built on Travis CI and uploaded to GitHub releases. You can find the commands in the `.travis.yml` file in the repository.
+The Tiled AppImage is built on GitHub Actions and uploaded to GitHub releases. You can find the commands in `.github/workflows/packages.yml` file in the repository.
 
 ### Arch Linux
 
@@ -77,11 +82,15 @@ Remember to flag the [Arch Linux package](https://www.archlinux.org/packages/com
 
 ### snap
 
-Tiled is available as a snap on https://snapcraft.io/tiled. A snap is built automatically for each new commit at https://build.snapcraft.io/user/bjorn/tiled and published to the "edge" channel.
+Tiled is available as a snap on https://snapcraft.io/tiled. A snap is built automatically for each new commit at https://build.snapcraft.io/user/bjorn/tiled and published to the "edge" channel. Tagged releases are built for 64-bit Linux on GitHub Actions and published to the "candidate" channel.
 
 Once the release has been built, promote it to the appropriate channel on https://snapcraft.io/tiled/releases. Or on the command-line as follows:
 
     snapcraft release tiled <revision> beta,candidate,stable
+
+### Flatpak
+
+Update download link and sha256 at https://github.com/flathub/org.mapeditor.Tiled.
 
 ## Publishing the release on Itch.io
 
