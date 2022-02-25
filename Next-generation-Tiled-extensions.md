@@ -1,6 +1,10 @@
 Tiled can be extended by using JavaScript, using either plain .js files or JavaScript modules (.mjs). However, Qt provides [QML](https://doc.qt.io/qt-6/qmlapplications.html), a powerful declarative language. It would be great if we could use it to declare custom actions, file formats, tools, etc. Additionally, we could ship the necessary QML modules to enable extensions to implement custom UI.
 
-**Required skills:** Qt, C++ (optional: JavaScript, Qt Quick)
+**Expected outcome:** Tiled extensions can be written in a convenient declarative language and can define custom UI.\
+**Required skills:** Qt, C++ (preferred: JavaScript, Qt Quick)\
+**Possible mentors:** bjorn, Ablu, Leonidax\
+**Expected size:** 175 hours when excluding UI work, or 350 hours for the full project\
+**Difficulty:** Medium
 
 ### General Idea
 
