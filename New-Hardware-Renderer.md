@@ -1,5 +1,10 @@
-**Summary:** Modernize the rendering engine to use the [Qt Scene Graph](https://doc.qt.io/qt-6/qtquick-visualcanvas-scenegraph.html) instead of [`QPainter`](https://doc.qt.io/qt-6/qpainter.html).\
-**Required skills:** Qt, C++ (optional: Qt Quick, experience with modern graphics APIs)
+Modernize the rendering engine to use the [Qt Scene Graph](https://doc.qt.io/qt-6/qtquick-visualcanvas-scenegraph.html) instead of [`QPainter`](https://doc.qt.io/qt-6/qpainter.html).
+
+**Expected outcome:** Tiled performs better and is more flexible thanks to a new renderer based on a modern graphics API.\
+**Required skills:** Qt, C++ (preferred: Qt Quick, experience with modern graphics APIs)\
+**Possible mentors:** bjorn, Ablu, Leonidax\
+**Expected size:** 350 hours\
+**Difficulty:** Medium
 
 ### Limitations of the Current Renderer
 
