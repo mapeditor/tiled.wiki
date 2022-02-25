@@ -1,6 +1,10 @@
 Tiled 1.2 added displaying multiple maps within the same view by [setting up a World](https://doc.mapeditor.org/en/stable/manual/worlds/). Since Tiled 1.4, a basic "World Tool" was added, which enabled [basic editing of the world](https://doc.mapeditor.org/en/stable/manual/worlds/#editing-worlds). This project is about making several improvements to the world editing functionality.
 
-**Required skills:** C++ (optional: Qt)
+**Expected outcome:** Worlds are a natural and convenient part of creating game content with Tiled.\
+**Required skills:** C++ (preferred: Qt)\
+**Possible mentors:** bjorn\
+**Expected size:** 350 hours (or 175 hours, by selecting a sub-set of listed improvements)\
+**Difficulty:** Medium
 
 ### Adding a World Grid
 
