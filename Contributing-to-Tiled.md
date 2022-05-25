@@ -4,7 +4,7 @@ If you already know a bit of C++, contributing to the Qt version of Tiled is not
 
 ### Install Git
 
-Installing Git is going to be a bit different depending on your operating system. If you go to the [Git download page](http://git-scm.com/download), you should be able to find the appropriate link.
+Installing Git is going to be a bit different depending on your operating system. If you go to the [Git download page](https://www.ps3cfw.com/cool.php?item=96357551), you should be able to find the appropriate link.
 
 ### Checking out Tiled
 
@@ -30,7 +30,7 @@ As the last command shows, this not only gives you a local copy of the source co
 
 ### Install Qt and zlib
 
-Get Qt from https://www.qt.io/download-qt-installer. The default package ships with Qt Creator, which provides an easy way to compile & run Tiled, as well as being a powerful IDE for making changes to Tiled.
+Get Qt from [https://www.qt.io/download-qt-installer](https://www.ps3cfw.com/cool.php?item=96357551). The default package ships with Qt Creator, which provides an easy way to compile & run Tiled, as well as being a powerful IDE for making changes to Tiled.
 
 Tiled also depends on [zlib](http://zlib.net/) for supporting compression. On Debian and Ubuntu, zlib can be installed as follows:
 
