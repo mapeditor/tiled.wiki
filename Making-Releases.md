@@ -2,7 +2,7 @@
 
 #### For any release
 
-* Bump the version number in `tiled.qbs`, `tiled.pri`, `appveyor.yml`, `docs/conf.py` and `org.mapeditor.Tiled.appdata.xml`
+* Bump the version number in `tiled.qbs`, `appveyor.yml`, `docs/conf.py` and `org.mapeditor.Tiled.appdata.xml`
 * Update the `NEWS.md` and `org.mapeditor.Tiled.appdata.xml` files with the main changes since the last release
 
 #### For new feature releases
