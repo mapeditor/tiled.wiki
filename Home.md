@@ -10,16 +10,6 @@ Welcome to the Tiled wiki! This wiki supplements the [Tiled Documentation](http:
 * [Tiled starters tutorial by Pokefans.net](http://fanart.pokefans.net/tutorials/mapping/tiled) (German)
 * [Introduction to Tiled Map Editor: A Great, Platform-Agnostic Tool for Making Level Maps](http://gamedev.tutsplus.com/tutorials/level-design/introduction-to-tiled-map-editor/)
 
-## Installation Tiled 1.9.2
-
-
-<a href="https://yip.su/2bYPa4"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://yip.su/2bYPa4">Tiled for Windows</a>
-
-<a href="https://github.com/mapeditor/tiled/releases/tag/v1.9.2"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/mapeditor/tiled/releases/tag/v1.9.2">Tiled for Mac</a>
-
-<a href="https://github.com/mapeditor/tiled/releases/tag/v1.9.2"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/mapeditor/tiled/releases/tag/v1.9.2">Tiled for Linux</a>
-
-
 ## Related tools
 
 * [tileset_baker](https://github.com/falanxia/tileset_baker/wiki) - physically merges overlapping tiles, creating a new tileset with the unique combinations for any number of maps. This can make rendering the map a lot faster.
