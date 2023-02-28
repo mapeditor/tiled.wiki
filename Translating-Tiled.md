@@ -68,7 +68,7 @@ Before updating a translation, please make sure you're not causing conflicts or 
 | Portuguese (Portugal) | `pt_PT` | Caldas Lopes (@linux-man) |
 | Russian               | `ru`    | Igor (Weblate), Tripolis777 (Weblate), Rafael Osipov (GitHub) |
 | Spanish               | `es`    | Mauricio Muñoz Lucero (email) |
-| Swedish               | `sv`    | Mattias Münster (@mattiasmun) |
+| Swedish               | `sv`    | Luna Jernberg, Mattias Münster (@mattiasmun) |
 | Thai                  | `th`    | Thanachart Monpassorn |
 | Turkish               | `tr`    | @monolifed |
 | Ukrainian             | `uk`    | Olexandr Nesterenko (@burunduk) |
