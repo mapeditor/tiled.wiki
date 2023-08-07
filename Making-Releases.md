@@ -78,7 +78,7 @@ The Tiled AppImage is built on GitHub Actions and uploaded to GitHub releases. Y
 
 ### Arch Linux
 
-Remember to flag the [Arch Linux package](https://www.archlinux.org/packages/community/x86_64/tiled/) as Out-of-Date.
+Remember to flag the [Arch Linux package](https://archlinux.org/packages/extra/x86_64/tiled/) as Out-of-Date.
 
 ### snap
 
