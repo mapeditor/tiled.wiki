@@ -1,1 +1,1 @@
-Moved to https://doc.mapeditor.org/manual/using-the-terrain-tool/
+Moved to https://doc.mapeditor.org/manual/terrain/
