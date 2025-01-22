@@ -82,7 +82,7 @@ Remember to flag the [Arch Linux package](https://archlinux.org/packages/extra/x
 
 ### snap
 
-Tiled is available as a snap on https://snapcraft.io/tiled. A snap is built automatically for each new commit at https://build.snapcraft.io/user/bjorn/tiled and published to the "edge" channel. Tagged releases are built for 64-bit Linux on GitHub Actions and published to the "candidate" channel.
+Tiled is available as a snap on https://snapcraft.io/tiled. A snap is built automatically for each new commit at https://snapcraft.io/tiled/builds and published to the "edge" channel. Tagged releases are built for 64-bit Linux on GitHub Actions and published to the "candidate" channel.
 
 Once the release has been built, promote it to the appropriate channel on https://snapcraft.io/tiled/releases. Or on the command-line as follows:
 
