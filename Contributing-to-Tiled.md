@@ -8,12 +8,12 @@ Installing Git is going to be a bit different depending on your operating system
 
 ### Checking out Tiled
 
-While you can use the Git gui to check out the repository, I'm only going to show you the way of the command line here. The Git repository is located here on [github.com](http://github.com/). You'll find Tiled at [https://github.com/bjorn/tiled](https://github.com/bjorn/tiled).
+While you can use the Git gui to check out the repository, I'm only going to show you the way of the command line here. The Git repository is located here on [github.com](http://github.com/). You'll find Tiled at [https://github.com/mapeditor/tiled](https://github.com/mapeditor/tiled).
 
 To make a local copy of this repository, use the command advertised there:
 
 ```sh
-git clone git://github.com/bjorn/tiled.git
+git clone https://github.com/mapeditor/tiled.git
 cd tiled
 git log
 ```
@@ -43,7 +43,7 @@ On Windows there is no need to install zlib because Tiled can rely on the functi
 
 Once you have everything installed, you should be able to just open `tiled.qbs` in Qt Creator. If Qt Creator did not auto-detect your Qt libraries, set those up in the preferences (see Tools -> Options -> Kits -> Qt Versions, and then set up a Kit for it and select this kit in the 'Projects' mode). You can press the Run button to have it compile and run the application.
 
-If you prefer to stick with the command line, please see [the instructions in the README](https://github.com/bjorn/tiled#compiling).
+If you prefer to stick with the command line, please see [the instructions in the README](https://github.com/mapeditor/tiled#compiling).
 
 ## Contributing to Tiled
 
