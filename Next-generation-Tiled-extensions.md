@@ -2,7 +2,7 @@ Tiled can be extended by using JavaScript, using either plain .js files or JavaS
 
 **Expected outcome:** Tiled extensions can be written in a convenient declarative language and can define custom UI.\
 **Required skills:** Qt, C++ (preferred: JavaScript, Qt Quick)\
-**Possible mentors:** bjorn, Ablu, Leonidax\
+**Possible mentors:** bjorn, dogboydog\
 **Expected size:** 175 hours when excluding UI work, or 350 hours for the full project\
 **Difficulty:** Medium
 
