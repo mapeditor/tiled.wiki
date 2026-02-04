@@ -2,7 +2,7 @@ Tiled 1.2 added displaying multiple maps within the same view by [setting up a W
 
 **Expected outcome:** Worlds are a natural and convenient part of creating game content with Tiled.\
 **Required skills:** C++ (preferred: Qt)\
-**Possible mentors:** bjorn\
+**Possible mentors:** bjorn, dogboydog\
 **Expected size:** 350 hours (or 175 hours, by selecting a sub-set of listed improvements)\
 **Difficulty:** Medium
 
