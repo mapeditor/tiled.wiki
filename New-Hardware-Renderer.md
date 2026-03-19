@@ -2,7 +2,7 @@ Modernize the rendering engine to use the [Qt Scene Graph](https://doc.qt.io/qt-
 
 **Expected outcome:** Tiled performs better and is more flexible thanks to a new renderer based on a modern graphics API.\
 **Required skills:** Qt, C++ (preferred: Qt Quick, experience with modern graphics APIs)\
-**Possible mentors:** bjorn, Ablu, Leonidax\
+**Possible mentors:** bjorn
 **Expected size:** 350 hours\
 **Difficulty:** Medium
 
