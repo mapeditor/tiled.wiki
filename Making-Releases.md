@@ -88,6 +88,22 @@ Once the release has been built, promote it to the appropriate channel on https:
 
     snapcraft release tiled <revision> beta,candidate,stable
 
+#### Additional architectures via remote-build
+
+GitHub Actions builds the snap only for amd64 and arm64. The remaining architectures published to the store (currently s390x and ppc64el) are built with `snapcraft remote-build`, which runs the builds on Launchpad's build farm. Run this from the root of the Tiled checkout:
+
+    snapcraft login
+    snapcraft remote-build --launchpad-accept-public-upload --build-for s390x,ppc64el
+
+* `--launchpad-accept-public-upload` is required, since remote builds are publicly visible on Launchpad.
+* The architecture list comes from the `platforms` declaration in `snap/snapcraft.yaml`. `qaseprite` is skipped on s390x and ppc64el (it does not build there); armhf is currently blocked by Qt 5 on Ubuntu noble.
+* If a remote build hangs or fails in a confusing way, removing `~/.cache/snapcraft` (or just its `remote-build` subdirectory) and retrying usually clears it.
+
+When the builds finish you get one `.snap` per architecture. Upload each to the store, then release the resulting revisions to the appropriate channels as above:
+
+    snapcraft upload tiled_<version>_<arch>.snap
+    snapcraft release tiled <revision> beta,candidate,stable
+
 ### Flatpak
 
 Update download link and sha256 at https://github.com/flathub/org.mapeditor.Tiled.
